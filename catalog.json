@@ -1,6 +1,6 @@
 {
  "version": "20261129.57c705db",
- "generatedAt": "2026-11-29T00:10:50+00:00",
+ "generatedAt": "2026-11-29T23:50:54+00:00",
  "count": 1181,
  "items": [
   {
@@ -7178,8 +7178,8 @@
    "releaseDate": "2026年11月",
    "firstSeen": "2611",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810062486.jpg"
+   "imageURL": "images/4904810062486.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810064046",
