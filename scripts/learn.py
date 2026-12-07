@@ -18,7 +18,7 @@
 カタログにない名前（custom）は、カタログ全体（過去分含む）から名前検索して一致すれば JAN に付け替える。
 一致しなければ community 項目として扱い、2端末以上が登録したらカタログへ公開する。
 """
-import json, os, re, sys, glob, math, unicodedata, difflib, datetime, shutil
+import json, os, re, sys, glob, math, unicodedata, difflib, datetime, shutil, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INBOX = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "inbox")
@@ -47,6 +47,18 @@ def save(path, obj):
     json.dump(obj, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 
+# このリポジトリは公開なので、ここに残す学習の状態には「利用者の写真から読めた文字そのもの」と
+# 「端末の識別子そのもの」を置かない（2026-12-08）。
+#  - 端末の識別子は、元に戻せない短い印に変えてから使う（同じ端末かどうかの見分けには足りる）。
+#  - 読み取り文字は、採点に要る結果（番号が読めたか・車名が読めたか）だけを残して捨てる。
+# 届いたままのデータは、投函口（Google のシート。林さんのアカウントの中）に残っている。
+def anon_device(device):
+    d = str(device or "")
+    if not d or re.fullmatch(r"d_[0-9a-f]{16}", d):
+        return d
+    return "d_" + hashlib.sha256(d.encode("utf-8")).hexdigest()[:16]
+
+
 def normalize(s):
     s = unicodedata.normalize("NFKC", s or "")
     return re.sub(r"[\s・\-‐－/／()（）]", "", s).upper()
@@ -73,6 +85,13 @@ def main():
     pending = load(PENDING, {})       # id -> submission
     rejected = load(REJECTED, {})     # id -> reason
     community = load(COMMUNITY, {})   # code -> {name, series, devices:[...], count}
+    # 以前の形で残っている端末の識別子を、印に置き換える
+    for rec in list(accepted.values()) + list(pending.values()):
+        if isinstance(rec, dict) and rec.get("device"):
+            rec["device"] = anon_device(rec["device"])
+    for c in community.values():
+        if isinstance(c, dict) and c.get("devices"):
+            c["devices"] = sorted({anon_device(d) for d in c["devices"]})
 
     # ── 投函口（Google Apps Script）から取り出してファイル化する。行番号カーソルで差分だけ読む。
     inbox_url = os.environ.get("INBOX_URL", "").strip()
@@ -124,6 +143,7 @@ def main():
            any(len(v) != 768 for v in sub["vectors"]) or len(sub["vectors"]) > 6:
             rejected[sid] = "bad vectors"
             continue
+        sub["device"] = anon_device(sub.get("device"))
         pending[sid] = sub
         new += 1
 
@@ -185,15 +205,22 @@ def main():
                     rejected[sid] = f"barcode mismatch ({barcode})"
                     del pending[sid]
                     continue
-            ocr = normalize(" ".join(sub.get("ocr") or []))
-            number = label.get("number") or by_code.get(label.get("productCode", ""), {}).get("number")
-            raw_lines = [str(l).strip() for l in (sub.get("ocr") or [])]
-            if number and (re.search(r"NO\.?0*%d(?!\d)" % number, ocr)
-                           or any(unicodedata.normalize("NFKC", l) == str(number) for l in raw_lines)):
+            # 読み取り文字は、最初の採点のときに結果だけを残して捨てる（公開の場所に文字そのものを置かない）
+            flags = sub.get("ocrFlags")
+            if not isinstance(flags, dict):
+                ocr = normalize(" ".join(sub.get("ocr") or []))
+                number = label.get("number") or by_code.get(label.get("productCode", ""), {}).get("number")
+                raw_lines = [str(l).strip() for l in (sub.get("ocr") or [])]
                 # 箱の表紙は「No.」なしの大きな数字だけ、のことが多い
+                has_number = bool(number and (re.search(r"NO\.?0*%d(?!\d)" % number, ocr)
+                                              or any(unicodedata.normalize("NFKC", l) == str(number) for l in raw_lines)))
+                name = names.get(label.get("productCode", ""), label.get("name", ""))
+                flags = {"number": has_number, "name": bool(any(t in ocr for t in tokens(name)))}
+                sub["ocrFlags"] = flags
+            sub.pop("ocr", None)
+            if flags.get("number"):
                 score += 0.6; reasons.append("ocr-number")
-            name = names.get(label.get("productCode", ""), label.get("name", ""))
-            if any(t in ocr for t in tokens(name)):
+            if flags.get("name"):
                 score += 0.4; reasons.append("ocr-name")
             rank = sub.get("selfRank")
             if rank == 1:

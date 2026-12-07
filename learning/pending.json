@@ -2312,7 +2312,7 @@
 0.007865906
 ]
 ],
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "selfRank": 1,
 "appBuild": "14",
 "createdAt": "2026-09-10T11:37:20Z",
@@ -2324,16 +2324,17 @@
 "productCode": "4904810102373",
 "name": "トヨタ ダイナ レッカー車"
 },
-"ocr": [
-"L3LLLDAN"
-],
 "source": "attach",
-"selfDistance": 0
+"selfDistance": 0,
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "461eff82-76a2-44d7-9670-72570f461538": {
 "selfRank": 2,
 "selfDistance": 0.24783498,
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "source": "owned",
 "createdAt": "2026-09-10T11:40:44Z",
 "label": {
@@ -2343,16 +2344,6 @@
 "series": "レギュラー",
 "name": "コベルコ ラフテレーンクレーン パンサーX 250"
 },
-"ocr": [
-"Q！",
-"KOBEICO",
-"SEBX",
-"O）138OX",
-"AV OTOH",
-"KOBEICO",
-"Hello Kit",
-"KOBHICO"
-],
 "id": "461eff82-76a2-44d7-9670-72570f461538",
 "vectors": [
 [
@@ -4666,11 +4657,15 @@
 0.005973816
 ]
 ],
-"appBuild": "14"
+"appBuild": "14",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "4f6dfd3d-3a9f-46d8-a699-66a07244631d": {
 "selfRank": 1,
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "label": {
 "name": "トヨタ クラウン コンフォート タクシー",
 "series": "レギュラー",
@@ -6993,18 +6988,12 @@
 "createdAt": "2026-09-10T11:36:45Z",
 "source": "attach",
 "selfDistance": 0,
-"ocr": [
-"トミカ交通",
-"TAXI",
-"mm",
-"トミカ交",
-"TAXI",
-"③",
-"トミカ交",
-"TAXI"
-],
 "id": "4f6dfd3d-3a9f-46d8-a699-66a07244631d",
-"appBuild": "14"
+"appBuild": "14",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "5bd73271-c141-4e50-89de-a173d99157b9": {
 "vectors": [
@@ -9319,19 +9308,9 @@
 0.005973816
 ]
 ],
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "selfRank": 1,
 "selfDistance": 0,
-"ocr": [
-"Q！",
-"KOBEICO",
-"SEBX",
-"O）138OX",
-"AV OTOH",
-"KOBEICO",
-"Hello Kit",
-"KOBHICO"
-],
 "source": "attach",
 "appBuild": "14",
 "createdAt": "2026-09-10T11:40:45Z",
@@ -9342,6 +9321,10 @@
 "isCustom": false,
 "productCode": "4904810392354",
 "number": 73
+},
+"ocrFlags": {
+"number": false,
+"name": false
 }
 },
 "a46c17b4-aaf2-4053-82ff-06acebbbed14": {
@@ -11659,7 +11642,7 @@
 ]
 ],
 "source": "owned",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "appBuild": "14",
 "selfDistance": 0.19944489,
 "id": "a46c17b4-aaf2-4053-82ff-06acebbbed14",
@@ -11670,19 +11653,15 @@
 "series": "カーズ トミカ",
 "isCustom": false
 },
-"ocr": [
-"0J0Na7",
-"Bieeo",
-"IDINOCO",
-"DINOCO",
-"DINOCO",
-"IDINOCO"
-]
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "b70b0906-c505-4dd2-bb98-4a850deffe1b": {
 "selfRank": 2,
 "appBuild": "14",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "selfDistance": 0.28587633,
 "label": {
 "name": "トヨタ ダイナ レッカー車",
@@ -14004,11 +13983,12 @@
 0.007865906
 ]
 ],
-"ocr": [
-"L3LLLDAN"
-],
 "id": "b70b0906-c505-4dd2-bb98-4a850deffe1b",
-"createdAt": "2026-09-10T11:37:18Z"
+"createdAt": "2026-09-10T11:37:18Z",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "dae9774b-073a-4af0-a909-7035c784676e": {
 "label": {
@@ -16332,27 +16312,13 @@
 -0.043151855
 ]
 ],
-"ocr": [
-"トヨカ",
-"NISSAN X-TRAIL POLICE CAR",
-"日産 エクストレイルバトロールカー",
-"SCALE 1/63",
-"NEW！",
-"2026",
-"トミカの日",
-"76",
-"TAKARA",
-"TOMY",
-"や",
-"北淳道/察察",
-"POLICE",
-"サスペンション",
-"を",
-"X"
-],
 "createdAt": "2026-09-06T21:58:15Z",
 "source": "auto-box",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D"
+"device": "d_ce849d4790bffb9e",
+"ocrFlags": {
+"number": false,
+"name": true
+}
 },
 "f7cfede6-16ab-45d0-bd0d-1aecdff4414f": {
 "label": {
@@ -18679,22 +18645,16 @@
 "id": "f7cfede6-16ab-45d0-bd0d-1aecdff4414f",
 "selfRank": 2,
 "appBuild": "14",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "source": "owned",
-"ocr": [
-"トミカ交通",
-"TAXI",
-"mm",
-"トミカ交",
-"TAXI",
-"③",
-"トミカ交",
-"TAXI"
-]
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "010ccb14-cb32-4fd3-ab4a-921190d8d54d": {
 "id": "010ccb14-cb32-4fd3-ab4a-921190d8d54d",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "vectors": [
 [
 0.0019083023,
@@ -21012,31 +20972,19 @@
 "appBuild": "14",
 "selfRank": 3,
 "selfDistance": 0.2560491,
-"ocr": [
-"カンガルー便",
-"SEING",
-"カンガルー便",
-"SEING",
-"カンガルー便",
-"SEING",
-"カンガルー便"
-],
 "label": {
 "productCode": "4904810917496",
 "series": "レギュラー",
 "name": "西濃運輸 カンガルー便トラック",
 "isCustom": false,
 "number": 106
+},
+"ocrFlags": {
+"number": false,
+"name": false
 }
 },
 "0d4b90f6-7b95-4878-949e-444ee5db45e3": {
-"ocr": [
-"mister Donut",
-"mister Donut",
-"⑧",
-"mister Donut",
-"mister Donut"
-],
 "selfRank": 1,
 "selfDistance": 0,
 "source": "owned",
@@ -23352,7 +23300,7 @@
 0.02822876
 ]
 ],
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "label": {
 "number": 39,
 "name": "三菱 デリカＤ:５",
@@ -23362,13 +23310,16 @@
 },
 "id": "0d4b90f6-7b95-4878-949e-444ee5db45e3",
 "createdAt": "2026-09-11T00:23:11Z",
-"appBuild": "14"
+"appBuild": "14",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "21d9a0b7-1ec1-4806-9334-231bf270c8b6": {
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "source": "attach",
 "id": "21d9a0b7-1ec1-4806-9334-231bf270c8b6",
-"ocr": [],
 "vectors": [
 [
 -0.005897522,
@@ -25691,12 +25642,16 @@
 "createdAt": "2026-09-11T00:16:09Z",
 "selfRank": 1,
 "appBuild": "14",
-"selfDistance": 0
+"selfDistance": 0,
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "23c8cae1-ca7a-4289-9664-3c4a926443f7": {
 "selfRank": 6,
 "selfDistance": 0.27000976,
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "vectors": [
 [
 -0.008895874,
@@ -28020,7 +27975,10 @@
 "series": "ロングタイプ"
 },
 "source": "correct",
-"ocr": []
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "24c9d551-e10b-4248-8425-7bdc2664c7b4": {
 "selfDistance": 0.24084371,
@@ -30346,16 +30304,13 @@
 "productCode": "4904810859864"
 },
 "appBuild": "14",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
-"ocr": [
-"⑨",
-"⑨",
-"®",
-"③",
-"⑧"
-],
+"device": "d_ce849d4790bffb9e",
 "selfRank": 4,
-"id": "24c9d551-e10b-4248-8425-7bdc2664c7b4"
+"id": "24c9d551-e10b-4248-8425-7bdc2664c7b4",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "285fe98c-7bed-4d8f-87df-8ebbf77fc557": {
 "label": {
@@ -30370,13 +30325,7 @@
 "createdAt": "2026-09-11T00:11:10Z",
 "source": "owned",
 "selfDistance": 0.25264543,
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
-"ocr": [
-"7 日本郵像",
-"お日本郵場",
-"2 日本郵便",
-"③"
-],
+"device": "d_ce849d4790bffb9e",
 "vectors": [
 [
 0.005065918,
@@ -32689,7 +32638,11 @@
 -0.015426636
 ]
 ],
-"selfRank": 2
+"selfRank": 2,
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "308c2bd3-3a90-4ead-b7a0-9355c8d33204": {
 "label": {
@@ -35011,14 +34964,17 @@
 -0.0053634644
 ]
 ],
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "source": "owned",
-"ocr": [],
 "appBuild": "14",
 "selfRank": 2,
 "selfDistance": 0.20936012,
 "id": "308c2bd3-3a90-4ead-b7a0-9355c8d33204",
-"createdAt": "2026-09-11T00:14:56Z"
+"createdAt": "2026-09-11T00:14:56Z",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "321afafb-acac-447e-b6da-4979286da4bc": {
 "label": {
@@ -37340,18 +37296,21 @@
 0.0143585205
 ]
 ],
-"ocr": [],
 "id": "321afafb-acac-447e-b6da-4979286da4bc",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "selfDistance": 0,
 "source": "attach",
 "selfRank": 1,
 "appBuild": "14",
-"createdAt": "2026-09-11T00:16:35Z"
+"createdAt": "2026-09-11T00:16:35Z",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "4e9f7584-4c4b-4504-b609-425782d7bbd2": {
 "id": "4e9f7584-4c4b-4504-b609-425782d7bbd2",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "appBuild": "14",
 "createdAt": "2026-09-11T00:11:40Z",
 "vectors": [
@@ -39667,13 +39626,6 @@
 ]
 ],
 "selfRank": 1,
-"ocr": [
-"⑨",
-"⑨",
-"®",
-"③",
-"⑧"
-],
 "source": "attach",
 "label": {
 "series": "レギュラー",
@@ -39682,7 +39634,11 @@
 "number": 101,
 "name": "いすゞ ギガ ダンプカー"
 },
-"selfDistance": 0
+"selfDistance": 0,
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "575aa304-fa5d-487f-a96c-216dfa23e5cd": {
 "id": "575aa304-fa5d-487f-a96c-216dfa23e5cd",
@@ -39693,11 +39649,8 @@
 "name": "ランボルギーニ ウラカン STO",
 "series": "レギュラー"
 },
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "selfDistance": 0,
-"ocr": [
-"131"
-],
 "createdAt": "2026-09-11T00:13:21Z",
 "vectors": [
 [
@@ -42013,7 +41966,11 @@
 ],
 "selfRank": 1,
 "source": "attach",
-"appBuild": "14"
+"appBuild": "14",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "7648331c-a1fe-45f3-a049-cd39e5f5d95f": {
 "label": {
@@ -42025,7 +41982,7 @@
 "selfRank": 1,
 "selfDistance": 0,
 "id": "7648331c-a1fe-45f3-a049-cd39e5f5d95f",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "appBuild": "14",
 "source": "attach",
 "createdAt": "2026-09-11T00:28:24Z",
@@ -44341,14 +44298,12 @@
 -0.0063209534
 ]
 ],
-"ocr": [
-"TOPUERRY",
-"TOEUERRY",
-"TOEUERRY"
-]
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "b1e42591-4f73-4490-92e6-56d366617b9a": {
-"ocr": [],
 "appBuild": "14",
 "id": "b1e42591-4f73-4490-92e6-56d366617b9a",
 "label": {
@@ -46674,18 +46629,15 @@
 -0.0053634644
 ]
 ],
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D"
+"device": "d_ce849d4790bffb9e",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "e2a60030-457f-45bd-a45d-f065b3a6e01d": {
 "appBuild": "14",
 "source": "attach",
-"ocr": [
-"mister Donut",
-"mister Donut",
-"⑧",
-"mister Donut",
-"mister Donut"
-],
 "id": "e2a60030-457f-45bd-a45d-f065b3a6e01d",
 "label": {
 "productCode": "4904810798590",
@@ -46697,7 +46649,7 @@
 "selfDistance": 0,
 "selfRank": 1,
 "createdAt": "2026-09-11T00:23:06Z",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "vectors": [
 [
 -0.0146102905,
@@ -49009,7 +48961,11 @@
 0.006275177,
 0.02822876
 ]
-]
+],
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "f056b5bc-1ad4-49c1-b7ed-692908df0524": {
 "vectors": [
@@ -51334,18 +51290,18 @@
 "selfDistance": 0.26510227,
 "createdAt": "2026-09-11T00:13:20Z",
 "source": "owned",
-"ocr": [
-"131"
-],
 "appBuild": "14",
 "id": "f056b5bc-1ad4-49c1-b7ed-692908df0524",
 "selfRank": 2,
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D"
+"device": "d_ce849d4790bffb9e",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "f0776eb4-9fee-497a-bf2e-b04f8769b0cc": {
 "id": "f0776eb4-9fee-497a-bf2e-b04f8769b0cc",
 "appBuild": "14",
-"ocr": [],
 "vectors": [
 [
 0.019317627,
@@ -53668,8 +53624,12 @@
 "isCustom": false,
 "series": "ロングタイプ"
 },
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
-"selfRank": 2
+"device": "d_ce849d4790bffb9e",
+"selfRank": 2,
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "f40bb92f-0a4e-4a1c-acae-0d2319c50327": {
 "selfDistance": 0.2533031,
@@ -53682,12 +53642,8 @@
 "isCustom": false
 },
 "createdAt": "2026-09-11T00:23:35Z",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "source": "correct",
-"ocr": [
-"⑨",
-"らい"
-],
 "vectors": [
 [
 -0.0154418945,
@@ -56001,18 +55957,15 @@
 ]
 ],
 "appBuild": "14",
-"selfRank": 8
+"selfRank": 8,
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "f7a242fc-d059-4de9-824d-301b92efa001": {
 "id": "f7a242fc-d059-4de9-824d-301b92efa001",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
-"ocr": [
-"mister Donut",
-"mister Donut",
-"⑧",
-"mister Donut",
-"mister Donut"
-],
+"device": "d_ce849d4790bffb9e",
 "label": {
 "name": "三菱 デリカＤ:５",
 "number": 39,
@@ -58336,17 +58289,15 @@
 ],
 "selfRank": 5,
 "selfDistance": 0.3260513,
-"appBuild": "14"
+"appBuild": "14",
+"ocrFlags": {
+"number": false,
+"name": false
+}
 },
 "fe0e9749-8ff7-4566-b6bf-93b93d1d1be0": {
 "appBuild": "14",
 "source": "attach",
-"ocr": [
-"7 日本郵像",
-"お日本郵場",
-"2 日本郵便",
-"③"
-],
 "id": "fe0e9749-8ff7-4566-b6bf-93b93d1d1be0",
 "label": {
 "productCode": "4904810333456",
@@ -58358,7 +58309,7 @@
 "selfDistance": 0,
 "selfRank": 1,
 "createdAt": "2026-09-11T00:11:12Z",
-"device": "351873BB-6690-4CCF-959D-123FEF101B0D",
+"device": "d_ce849d4790bffb9e",
 "vectors": [
 [
 0.005065918,
@@ -60670,6 +60621,10 @@
 0.009124756,
 -0.015426636
 ]
-]
+],
+"ocrFlags": {
+"number": false,
+"name": false
+}
 }
 }
