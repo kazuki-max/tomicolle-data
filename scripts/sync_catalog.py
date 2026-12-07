@@ -4,6 +4,7 @@
 収集元:
   - レギュラー/ロングタイプ現行ラインナップ: lineup/regular/ , 021-040.htm … 141-150.htm
   - ドリームトミカ現行ラインナップ:          lineup/dream/
+  - トミカワールド（トミカタウン等）現行:     lineup/world/
   - 月別新製品ページ（2020年1月〜）:           new/YYMM.htm  （全シリーズ・入れ替え前商品も含む）
 
 方針:
@@ -248,6 +249,24 @@ def main():
             dream_current.add(it["productCode"])
             fill(store, it["productCode"], name=it["name"], series="ドリームトミカ", images=it["images"])
     log.append(f"dream lineup: {len(dream_current)}")
+
+    # ── 2b. トミカワールド（トミカタウン・大型セット・ケースなど）現行ラインナップ
+    #    月別の新製品ページ（2020年〜）には出てこない、前からある定番も拾う。
+    #    シリーズ名は「トミカワールド」のまま入れる（アプリ v1.7 が、名前に「トミカタウン」とある物を
+    #    「トミカタウン」の棚に分けて見せる。v1.6 までの判定は「トミカワールド」を車体の候補から下げている）。
+    url = BASE + "lineup/world/"
+    h = fetch(url)
+    world_current = set()
+    if h:
+        for it in parse_blocks(h, url, "lineup-box"):
+            if not it["productCode"]:
+                continue
+            world_current.add(it["productCode"])
+            known = store.get(it["productCode"], {})
+            fill(store, it["productCode"], name=it["name"],
+                 series=known.get("series") or "トミカワールド", images=it["images"])
+            store[it["productCode"]]["lineupImage"] = it["images"][0] if it["images"] else ""
+    log.append(f"world lineup: {len(world_current)}")
 
     # ── 3. 月別新製品ページ（過去分含む）
     replacements = []  # (yymm, new_jan, old_jan, old_name)
