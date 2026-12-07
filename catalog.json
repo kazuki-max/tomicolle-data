@@ -1,7 +1,7 @@
 {
- "version": "20261207.7330352d",
- "generatedAt": "2026-12-07T00:51:00+00:00",
- "count": 1187,
+ "version": "20261207.b52f7eb3",
+ "generatedAt": "2026-12-07T15:17:14+00:00",
+ "count": 1203,
  "items": [
   {
    "number": 1,
@@ -1549,9 +1549,9 @@
    "firstSeen": "2101",
    "isCurrent": false,
    "imageURL": "images/4904810156710.jpg",
-   "status": "discontinued",
    "discontinuedDate": "2026年12月",
-   "replacedBy": "4904810092162"
+   "replacedBy": "4904810092162",
+   "status": "discontinued"
   },
   {
    "productCode": "4904810092162",
@@ -2352,9 +2352,9 @@
    "isCurrent": false,
    "replaces": "4904810843290",
    "imageURL": "images/4904810229261.jpg",
-   "status": "discontinued",
    "discontinuedDate": "2026年12月",
-   "replacedBy": "4904810092179"
+   "replacedBy": "4904810092179",
+   "status": "discontinued"
   },
   {
    "number": 89,
@@ -3421,9 +3421,9 @@
    "isCurrent": false,
    "replaces": "4904810798316",
    "imageURL": "images/4904810189404.jpg",
-   "status": "discontinued",
    "discontinuedDate": "2026年12月",
-   "replacedBy": "4904810092001"
+   "replacedBy": "4904810092001",
+   "status": "discontinued"
   },
   {
    "productCode": "4904810092001",
@@ -4245,6 +4245,15 @@
    "status": "current"
   },
   {
+   "productCode": "4904810114437",
+   "source": "official",
+   "name": "2スピードでコントロール！ トミカアクション高速どうろ",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810114437.jpg"
+  },
+  {
    "productCode": "4904810270751",
    "source": "official",
    "name": "30 スバル インプレッサ WRX タイプR STi バージョン",
@@ -5038,6 +5047,15 @@
    "status": "current"
   },
   {
+   "productCode": "4904810808985",
+   "source": "official",
+   "name": "おでかけレジャーマップ",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810808985.jpg"
+  },
+  {
    "productCode": "4904810905554",
    "source": "official",
    "name": "かんたんおかたづけ！ ショッピングモール（どうろ付き）",
@@ -5047,6 +5065,15 @@
    "isCurrent": true,
    "imageURL": "images/4904810905554.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810112327",
+   "source": "official",
+   "name": "かんたんおかたづけ！にぎやかサウンドタウン",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810112327.jpg"
   },
   {
    "productCode": "4904810298519",
@@ -5135,6 +5162,15 @@
    "status": "current"
   },
   {
+   "productCode": "4904810169031",
+   "source": "official",
+   "name": "たくさんはこぼう！トミカフェリー",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810169031.jpg"
+  },
+  {
    "productCode": "4904810228844",
    "source": "official",
    "name": "たべっ子どうぶつ",
@@ -5156,6 +5192,15 @@
    "isCurrent": true,
    "imageURL": "images/4904810936497.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810457817",
+   "source": "official",
+   "name": "どんどんでてくる！でるでるバケツ",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810457817.jpg"
   },
   {
    "productCode": "4904810186670",
@@ -5335,6 +5380,15 @@
    "status": "current"
   },
   {
+   "productCode": "4904810399148",
+   "source": "official",
+   "name": "カーゴジェット ANA",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810399148.jpg"
+  },
+  {
    "productCode": "4904810189503",
    "source": "official",
    "name": "カーズ トミカ C-03 メーター（ケイブタイプ）",
@@ -5498,8 +5552,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810077459.jpg"
+   "imageURL": "images/4904810077459.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810939788",
@@ -5520,8 +5574,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810077466.jpg"
+   "imageURL": "images/4904810077466.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810227984",
@@ -5553,8 +5607,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810077480.jpg"
+   "imageURL": "images/4904810077480.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810933458",
@@ -5597,8 +5651,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810077497.jpg"
+   "imageURL": "images/4904810077497.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810077473",
@@ -5608,8 +5662,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810077473.jpg"
+   "imageURL": "images/4904810077473.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810227977",
@@ -6757,6 +6811,15 @@
    "isCurrent": true,
    "imageURL": "images/4904810912712.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810153092",
+   "source": "official",
+   "name": "ダブルアクショントミカビル",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810153092.jpg"
   },
   {
    "productCode": "4904810915393",
@@ -8063,6 +8126,15 @@
    "status": "current"
   },
   {
+   "productCode": "4904810613572",
+   "source": "official",
+   "name": "トミカと走ろう！ ぐるぐるバスタウン！",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810613572.jpg"
+  },
+  {
    "productCode": "4904810916871",
    "source": "official",
    "name": "トミカを運転！ハンドルドライバー",
@@ -8315,6 +8387,15 @@
    "status": "current"
   },
   {
+   "productCode": "4904810152859",
+   "source": "official",
+   "name": "トミカタウン サウンドライトふみきり",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810152859.jpg"
+  },
+  {
    "productCode": "4904810209669",
    "source": "official",
    "name": "トミカタウン セブン-イレブン（トミカ付き）",
@@ -8392,6 +8473,15 @@
    "status": "current"
   },
   {
+   "productCode": "4904810978350",
+   "source": "official",
+   "name": "トミカタウン マルチトレーラー",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810978350.jpg"
+  },
+  {
    "productCode": "4904810228813",
    "source": "official",
    "name": "トミカタウン ミスタードーナツ",
@@ -8434,6 +8524,15 @@
    "isCurrent": true,
    "imageURL": "images/4904810209638.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810595861",
+   "source": "official",
+   "name": "トミカタウン 光る信号機",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810595861.jpg"
   },
   {
    "productCode": "4904810209683",
@@ -9794,6 +9893,17 @@
    "isCurrent": true,
    "imageURL": "images/4904810946588.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810059035",
+   "source": "official",
+   "name": "トミカプレミアムｕｎｌｉｍｉｔｅｄ 爆走兄弟レッツ＆ゴー!! ミニ四駆 TRFビクトリーズセット",
+   "series": "タカラトミーモールオリジナル",
+   "releaseDate": "2027年1月",
+   "firstSeen": "2701",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810059035.jpg"
   },
   {
    "productCode": "4904810990703",
@@ -12482,8 +12592,8 @@
    "releaseDate": "2027年1月",
    "firstSeen": "2701",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/8000000207705.jpg"
+   "imageURL": "images/8000000207705.jpg",
+   "status": "current"
   },
   {
    "productCode": "8000000207346",
@@ -13011,6 +13121,24 @@
    "status": "current"
   },
   {
+   "productCode": "4904810820932",
+   "source": "official",
+   "name": "パノラマケース",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810820932.jpg"
+  },
+  {
+   "productCode": "4904810494775",
+   "source": "official",
+   "name": "パーキングケース24",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810494775.jpg"
+  },
+  {
    "productCode": "4904810996675",
    "source": "official",
    "name": "パーキングトレイ10",
@@ -13020,6 +13148,15 @@
    "isCurrent": true,
    "imageURL": "images/4904810996675.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810121763",
+   "source": "official",
+   "name": "ビッグに変形！デカパトロールカー",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810121763.jpg"
   },
   {
    "productCode": "4904810170556",
@@ -13534,6 +13671,15 @@
    "isCurrent": true,
    "imageURL": "images/4904810298564.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810257103",
+   "source": "official",
+   "name": "建設現場",
+   "series": "トミカワールド",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810257103.jpg"
   },
   {
    "productCode": "4904810079842",
