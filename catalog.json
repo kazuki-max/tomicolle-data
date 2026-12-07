@@ -1,7 +1,7 @@
 {
- "version": "20261206.57c705db",
- "generatedAt": "2026-12-06T00:42:25+00:00",
- "count": 1181,
+ "version": "20261206.7330352d",
+ "generatedAt": "2026-12-07T00:01:31+00:00",
+ "count": 1187,
  "items": [
   {
    "number": 1,
@@ -1547,9 +1547,11 @@
    "source": "seed",
    "releaseDate": "2021年1月",
    "firstSeen": "2101",
-   "isCurrent": true,
+   "isCurrent": false,
    "imageURL": "images/4904810156710.jpg",
-   "status": "current"
+   "status": "discontinued",
+   "discontinuedDate": "2026年12月",
+   "replacedBy": "4904810092162"
   },
   {
    "productCode": "4904810092162",
@@ -1563,7 +1565,7 @@
    "isCurrent": true,
    "replaces": "4904810156710",
    "imageURL": "images/4904810092162.jpg",
-   "status": "upcoming"
+   "status": "current"
   },
   {
    "number": 59,
@@ -2335,7 +2337,7 @@
    "isCurrent": true,
    "replaces": "4904810229261",
    "imageURL": "images/4904810092179.jpg",
-   "status": "upcoming"
+   "status": "current"
   },
   {
    "number": 88,
@@ -2347,10 +2349,12 @@
    "source": "seed",
    "releaseDate": "2024年2月",
    "firstSeen": "2402",
-   "isCurrent": true,
+   "isCurrent": false,
    "replaces": "4904810843290",
    "imageURL": "images/4904810229261.jpg",
-   "status": "current"
+   "status": "discontinued",
+   "discontinuedDate": "2026年12月",
+   "replacedBy": "4904810092179"
   },
   {
    "number": 89,
@@ -3414,10 +3418,12 @@
    "source": "seed",
    "releaseDate": "2023年3月",
    "firstSeen": "2303",
-   "isCurrent": true,
+   "isCurrent": false,
    "replaces": "4904810798316",
    "imageURL": "images/4904810189404.jpg",
-   "status": "current"
+   "status": "discontinued",
+   "discontinuedDate": "2026年12月",
+   "replacedBy": "4904810092001"
   },
   {
    "productCode": "4904810092001",
@@ -3431,7 +3437,7 @@
    "isCurrent": true,
    "replaces": "4904810189404",
    "imageURL": "images/4904810092001.jpg",
-   "status": "upcoming"
+   "status": "current"
   },
   {
    "productCode": "4904810798316",
@@ -5485,6 +5491,17 @@
    "status": "current"
   },
   {
+   "productCode": "4904810077459",
+   "source": "official",
+   "name": "カーズ トミカ C-22 ライトニング・マックィーン(JVМタイプ)",
+   "series": "カーズ トミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810077459.jpg"
+  },
+  {
    "productCode": "4904810939788",
    "source": "official",
    "name": "カーズ トミカ C-23 グイド（救急車タイプ）",
@@ -5494,6 +5511,17 @@
    "isCurrent": true,
    "imageURL": "images/4904810939788.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810077466",
+   "source": "official",
+   "name": "カーズ トミカ C-24 メーター(JVМタイプ)",
+   "series": "カーズ トミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810077466.jpg"
   },
   {
    "productCode": "4904810227984",
@@ -5516,6 +5544,17 @@
    "isCurrent": true,
    "imageURL": "images/4904810227991.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810077480",
+   "source": "official",
+   "name": "カーズ トミカ C-25 日産 スカイライン GT-R ケンタ(JVМタイプ)",
+   "series": "カーズ トミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810077480.jpg"
   },
   {
    "productCode": "4904810933458",
@@ -5549,6 +5588,28 @@
    "isCurrent": true,
    "imageURL": "images/4904810228011.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "4904810077497",
+   "source": "official",
+   "name": "カーズ トミカ C-29 トヨタ スープラ ショウタ(JVМタイプ)",
+   "series": "カーズ トミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810077497.jpg"
+  },
+  {
+   "productCode": "4904810077473",
+   "source": "official",
+   "name": "カーズ トミカ C-30 ホンダ NSX-R タツヤ(JVМタイプ)",
+   "series": "カーズ トミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810077473.jpg"
   },
   {
    "productCode": "4904810227977",
@@ -12411,6 +12472,18 @@
    "isCurrent": true,
    "imageURL": "images/8000000999999.jpg",
    "status": "current"
+  },
+  {
+   "productCode": "8000000207705",
+   "source": "official",
+   "name": "ドリームトミカ サンエックスユニバース コレクション",
+   "series": "ドリームトミカ",
+   "action": "サスペンション",
+   "releaseDate": "2027年1月",
+   "firstSeen": "2701",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/8000000207705.jpg"
   },
   {
    "productCode": "8000000207346",
