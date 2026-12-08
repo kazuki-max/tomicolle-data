@@ -10,6 +10,7 @@
 方針:
   - JAN(productCode) をキーに「一度取得した商品は決して消さない」（過去分・廃盤も残す）
   - seed/catalog_seed.json（アプリ同梱の解説付きカタログ）の内容を優先し、空欄だけを埋める
+  - seed/details.json（商品番号 → 説明文。人が書いて足していく）を、説明文の正本として合わせる
   - レギュラーの isCurrent は現行ラインナップと入れ替え情報から自動判定
 """
 import json, re, sys, os, time, html, datetime, hashlib, io
@@ -23,6 +24,7 @@ CACHE = os.path.join(ROOT, ".cache")
 OUT = os.path.join(ROOT, "catalog.json")
 IMG_DIR = os.path.join(ROOT, "images")
 SEED = os.path.join(ROOT, "seed", "catalog_seed.json")
+DETAILS = os.path.join(ROOT, "seed", "details.json")
 TODAY = datetime.date.today()
 
 os.makedirs(CACHE, exist_ok=True)
@@ -206,6 +208,52 @@ def merge_community(store, log):
     log.append(f"community items: {len(published)}")
 
 
+def detail_mark(text):
+    """説明文の目印（FNV-1a 64bit を36進で）。アプリの DetailLedger.mark と同じ計算。"""
+    h = 0xcbf29ce484222325
+    for b in text.encode("utf-8"):
+        h ^= b
+        h = (h * 0x100000001b3) & 0xFFFFFFFFFFFFFFFF
+    digits = "0123456789abcdefghijklmnopqrstuvwxyz"
+    out = ""
+    while True:
+        h, r = divmod(h, 36)
+        out = digits[r] + out
+        if h == 0:
+            return out
+
+
+def merge_details(store, log):
+    """seed/details.json（商品番号 → 説明文）を合わせる。ここに書いた文が catalog.json の説明の正本。
+
+    アプリ（1.7 から）は、利用者が書き換えていない説明だけをこの文に差し替える（CatalogSeeder.syncDetail）。
+    1.6 は空欄を埋めるだけで、いちど入った説明は差し替わらない。
+    説明がまだ無い商品は、件数と名前をログに出す（新商品が増えたら details.json に書き足す）。
+    """
+    details = {}
+    if os.path.exists(DETAILS):
+        details = json.load(open(DETAILS, encoding="utf-8"))
+    applied = 0
+    for jan, text in details.items():
+        text = (text or "").strip()
+        if text and jan in store and store[jan].get("detail") != text:
+            old = store[jan].get("detail")
+            if old:
+                # 直す前の文の目印を残す。アプリは、利用者が書き換えていない説明（＝この目印と同じ文）だけを
+                # 新しい文に差し替える。
+                marks = store[jan].get("detailOld") or []
+                m = detail_mark(old)
+                if m not in marks:
+                    marks.append(m)
+                store[jan]["detailOld"] = marks[-8:]
+            store[jan]["detail"] = text
+            applied += 1
+    missing = [it for it in store.values() if not it.get("detail") and it.get("series") != "みんなの登録"]
+    log.append(f"details: {len(details)} in details.json, applied now {applied}, items without detail {len(missing)}")
+    for it in sorted(missing, key=lambda x: x.get("releaseDate", ""), reverse=True)[:40]:
+        log.append(f"  no detail: {it.get('productCode')} {it.get('series', '')} / {it.get('name', '')}")
+
+
 def main():
     store = load_store()
     log = []
@@ -216,6 +264,7 @@ def main():
         for it in store.values():
             it.setdefault("isCurrent", True)
             it.setdefault("status", "current" if it.get("isCurrent") else "discontinued")
+        merge_details(store, log)
         write_output(store, log)
         return
 
@@ -369,6 +418,7 @@ def main():
     log.append(f"images mirrored now: {mirrored}, total: {len(os.listdir(IMG_DIR))}")
 
     merge_community(store, log)
+    merge_details(store, log)
     write_output(store, log)
 
 
