@@ -1,0 +1,2450 @@
+{
+ "4904810059912": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026112516328.html",
+  "name": "トミカ・プラレールブロック フリースタイル エアプレインセット"
+ },
+ "4904810059929": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026112516329.html",
+  "name": "トミカ・プラレールブロック フリースタイル モンスタートラックセット"
+ },
+ "4904810061311": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0HPDMV763",
+  "name": "トミカでわたろう！ ロング大鉄橋セット(トミカ付き)"
+ },
+ "4904810061984": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://kakaku.com/item/S0001047897/",
+  "name": "トミカ クロスレスキュー クロスレーザー"
+ },
+ "4904810062004": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810062004/",
+  "name": "トミカ クロスレスキュー クロスホバー"
+ },
+ "4904810062042": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810062042/",
+  "name": "トミカ クロスレスキュー クロスドクター"
+ },
+ "4904810062059": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810062059/",
+  "name": "トミカ クロスレスキュー クロスグリッター"
+ },
+ "4904810062318": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810062318/",
+  "name": "トミカ クロスレスキュー クロスコプター"
+ },
+ "4904810062387": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://kakaku.com/item/S0001047902/",
+  "name": "トミカ クロスレスキュー XR01 クロスレスキュードラゴン"
+ },
+ "4904810062479": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810062479/",
+  "name": "トミカ クロスレスキュー クロスレスキュー タイガーチーム トミカセット"
+ },
+ "4904810062486": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810062486/",
+  "name": "トミカ クロスレスキュー クロスレスキュー ドラゴン＆タイガーチーム トミカセット"
+ },
+ "4904810064046": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "ドリルは、手で転がすのに合わせて回ります。",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810064046/",
+  "name": "トミカ クロスレスキュー クロスレスキュードラゴン＆タイガー DXセット"
+ },
+ "4904810064053": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "ドリルは、手で転がすのに合わせて回ります。",
+  "source": "retail",
+  "ref": "https://kakaku.com/item/S0001047906/",
+  "name": "トミカ クロスレスキュー XR02 クロスレスキュータイガー"
+ },
+ "4904810073994": {
+  "power": "motor",
+  "battery": "本体：単3形アルカリ乾電池 3本／コントローラー：単4形アルカリ乾電池 1本（どちらも別売）",
+  "switch": "",
+  "note": "シャッターが電池で開閉し、室内のライトが6色に光ります。付属のコントローラーで操作します。",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/release/product/2026/15887.html",
+  "name": "tomica GARAGE Smart PREMIUM BLACK Standard Edition"
+ },
+ "4904810074601": {
+  "power": "motor",
+  "battery": "単2形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "回転駐車場が電池で回ります。サウンドボタンを押すと指令のサウンドが流れます。",
+  "source": "retail",
+  "ref": "https://joshinweb.jp/toy/5238/4904810074601.html",
+  "name": "スクランブルポリスステーション"
+ },
+ "4904810074625": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "店内と看板のLEDライトが電池で光ります。ゆっくり明るくなる演出があります。",
+  "source": "official",
+  "ref": "https://prtimes.jp/main/html/rd/p/000000022.000185432.html",
+  "name": "tomica VIEW コンビニエンスストア セブン-イレブン"
+ },
+ "4904810074632": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 1本（別売）",
+  "switch": "",
+  "note": "自動販売機のLEDライトが電池で光ります。ゆっくり明るくなる演出があります。",
+  "source": "official",
+  "ref": "https://prtimes.jp/main/html/rd/p/000000022.000185432.html",
+  "name": "tomica VIEW 小型駐車場（自動販売機付）"
+ },
+ "4904810080206": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026111116305.html",
+  "name": "トミカ・プラレールブロック フリースタイル ショベルカーセット"
+ },
+ "4904810080817": {
+  "power": "motor",
+  "battery": "本体：単3形アルカリ乾電池 3本／コントローラー：単4形アルカリ乾電池 1本（どちらも別売）",
+  "switch": "",
+  "note": "シャッターが電池で開閉し、室内のライトが6色に光ります。付属のコントローラーで操作します。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/release/product/2026/15887.html",
+  "name": "tomica GARAGE Smart STONE GRAY Standard edition"
+ },
+ "4904810086826": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810086826.html",
+  "name": "トミカタウン ヤマト運輸営業所（トミカ、配達員、小物付き）"
+ },
+ "4904810088844": {
+  "power": "motor",
+  "battery": "単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとライトが点灯します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025122415611.html",
+  "name": "ｔｏｍｉｃａ ＧＡＲＡＧＥ ＰＲＥＭＩＵＭ ＢＬＡＣＫ Ｓｔａｎｄａｒｄ Ｅｄｉｔｉｏｎ"
+ },
+ "4904810088998": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/disney/cars/cars_tomica_world.html",
+  "name": "カーズ トミカ でるでるバケツ ライトニング・マックィーンver."
+ },
+ "4904810089353": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "電源を入れるとライトが光り、サウンドが鳴ります。変形はスイッチを押して行い、閉じるのは手です。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026101416249.html",
+  "name": "変形出動！スクランブルデカパトロールカー"
+ },
+ "4904810095958": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/tomica_plarail_block/lineup/patrol_set/",
+  "name": "トミカ・プラレールブロック パトロールセット"
+ },
+ "4904810095965": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/tomica_plarail_block/lineup/patrol_set/",
+  "name": "トミカ・プラレールブロック ファイヤーレスキューセット"
+ },
+ "4904810098478": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0FY4QJBLM",
+  "name": "トミカ&タウン にぎやか牧場セット"
+ },
+ "4904810098492": {
+  "power": "motor",
+  "battery": "単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとガレージ内のライトが点きます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025122415611.html",
+  "name": "ｔｏｍｉｃａ ＧＡＲＡＧＥ ＳＩＬＶＥＲ ＷＨＩＴＥ Ｓｔａｎｄａｒｄ Ｅｄｉｔｉｏｎ"
+ },
+ "4904810098515": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0GJXG8FRN",
+  "name": "きんきゅうしゃりょうだいしゅうごう！ はじめてトミカのギフトセット"
+ },
+ "4904810112327": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "サウンドユニットのスイッチを押すと、音やおしゃべり、メロディが流れます。エレベーターは手で持ち上げます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313371.html",
+  "name": "かんたんおかたづけ！にぎやかサウンドタウン"
+ },
+ "4904810114437": {
+  "power": "motor",
+  "battery": "単2形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "電動スロープのベルトが電池で動きます。スイッチで高速オート・切・低速（ボタンを押す間だけ動く）を選べます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021412718.html",
+  "name": "2スピードでコントロール！ トミカアクション高速どうろ"
+ },
+ "4904810121763": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "電源を入れるとライトが光り、サウンドが鳴ります。変形はスイッチを押して行い、閉じるのは手です。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021412703.html",
+  "name": "ビッグに変形！デカパトロールカー"
+ },
+ "4904810135197": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512750.html",
+  "name": "アースグランナー GG01 ガオグランナーレオ"
+ },
+ "4904810135203": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512751.html",
+  "name": "アースグランナー GG02 ガオグランナーイーグル"
+ },
+ "4904810135210": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512753.html",
+  "name": "アースグランナー GG03 ガオグランナーチータ"
+ },
+ "4904810135227": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512794.html",
+  "name": "アースグランナー GG04 ガオグランナーシャーク"
+ },
+ "4904810135234": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512795.html",
+  "name": "アースグランナー ＧＧ０５ ガオグランナーバッファロー"
+ },
+ "4904810135418": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512796.html",
+  "name": "アースグランナー ＧＧ０６ ガオグランナーアリゲータ"
+ },
+ "4904810135425": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "本体は電池を使いません。別売りのコアグランナートミカを組み込むと、対応サウンドが鳴ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー EG01 アースグランナーレオチータ"
+ },
+ "4904810135432": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "本体は電池を使いません。別売りのコアグランナートミカを組み込むと、対応サウンドが鳴ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー EG02 アースグランナーイーグルシャーク"
+ },
+ "4904810135449": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512797.html",
+  "name": "アースグランナー EG03 アースグランナーサーベルパンサー"
+ },
+ "4904810135456": {
+  "power": "sound",
+  "battery": "コアグランナーゴッドレオトミカ：LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "電池を使うのは付属のコアグランナーゴッドレオトミカです。ボタンを押すと音が鳴り、紋章が光ります。変形は手で行います。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021612846.html",
+  "name": "ＥＧ０６ アースグランナーゴッドレオチータ （コアグランナーゴッドレオトミカ付き）"
+ },
+ "4904810135463": {
+  "power": "sound",
+  "battery": "コアグランナーゴッドイーグルトミカ：LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "電池を使うのは付属のコアグランナーゴッドイーグルトミカです。ボタンを押すと音が鳴り、紋章が光ります。変形は手で行います。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021612847.html",
+  "name": "ＥＧ０７ アースグランナーゴッドイーグルシャーク （コアグランナーゴッドイーグルトミカ付き）"
+ },
+ "4904810135494": {
+  "power": "sound",
+  "battery": "アースブレス：単4形アルカリ乾電池 2本（別売）／コアグランナーレオトミカ：LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "アースブレスは音が鳴ってメーターが光り、付属のトミカは音が鳴って紋章が光ります。動かすのは手です。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512798.html",
+  "name": "アースグランナー ヒーローチェンジギア アースブレス"
+ },
+ "4904810135500": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512808.html",
+  "name": "ＥＧ０５ アースグランナー ティラノトプス フルカスタムＤＸセット"
+ },
+ "4904810135517": {
+  "power": "sound",
+  "battery": "アースブレス：単4形アルカリ乾電池 2本（別売）／アースハンドル：単4形アルカリ乾電池 2本（別売）／コアグランナーイーグルトミカ：LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "アースブレスは音と光、アースハンドルは音が出ます。付属のトミカは音が鳴って紋章が光ります。動かすのは手です。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313381.html",
+  "name": "アースグランナー アースブレス＆アースハンドル シフトチェンジDXセット"
+ },
+ "4904810135524": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "トリガーを押すと、走行音やクラクション音などが鳴ります。変形は手で行います。スイッチで電源の入・切ができます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021612914.html",
+  "name": "アースグランナー トリプルチェンジギア アースハンドル"
+ },
+ "4904810135548": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG03 コアグランナーレオ ターボファイヤートミカ"
+ },
+ "4904810135555": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG04 コアグランナーイーグル エアロトルネードトミカ"
+ },
+ "4904810135562": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG05 コアグランナーレオ トルクロックトミカ"
+ },
+ "4904810135579": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG06 コアグランナーイーグル スクリューウェーブトミカ"
+ },
+ "4904810135586": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG09 コアグランナーサーベル ドリフトサンダートミカ"
+ },
+ "4904810135593": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "ＣＧ０８ コアグランナーバッファロートミカ"
+ },
+ "4904810135609": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "ＣＧ１１ コアグランナーサーベル グリップブリザードトミカ"
+ },
+ "4904810135616": {
+  "power": "sound",
+  "battery": "1台につき LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "2台とも、天井のボタンを押すとセリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "ＣＧ１５ コアグランナーレオ レッドカスタムトミカ＆ コアグランナーイーグル ブルーカスタムトミカ"
+ },
+ "4904810143031": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B09DL7M4DN",
+  "name": "スーパースピードトミカ SST-08 TEAM TSR NISSAN GT-R [PROJECT-Σ]"
+ },
+ "4904810144229": {
+  "power": "motor",
+  "battery": "単2形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "電動スロープが電池で動き、トミカが自動でのぼってコースを回ります。メインスイッチで入・切します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512755.html",
+  "name": "トンネルくぐって！やまのぼりドライブ"
+ },
+ "4904810144281": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー アースグランナーソフビシリーズ02 グランナーK"
+ },
+ "4904810144298": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー アースグランナーソフビシリーズ01 グランナーR"
+ },
+ "4904810146520": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "押し込むとエンジン音が鳴り、手で転がすと警光灯が光ってサイレン音やセリフが流れます。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2001.htm",
+  "name": "光るよ！鳴るよ！ ライト＆サウンドトミカ トヨタ クラウン パトロールカー"
+ },
+ "4904810146537": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "押し込むとエンジン音が鳴り、手で転がすと警光灯が光ってサイレン音やセリフが流れます。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2001.htm",
+  "name": "光るよ！鳴るよ！ ライト＆サウンドトミカ ポンプ消防車"
+ },
+ "4904810146544": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "押し込むとエンジン音が鳴り、手で転がすとヘッドライトが光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2001.htm",
+  "name": "光るよ！鳴るよ！ ライト＆サウンドトミカ ランボルギーニ ウラカン ペルフォルマンテ (Rosso Mars)"
+ },
+ "4904810146551": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "押し込むとエンジン音が鳴り、手で転がすとヘッドライトが光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2001.htm",
+  "name": "光るよ！鳴るよ！ ライト＆サウンドトミカ ランボルギーニ ウラカン ペルフォルマンテ (Blu Le Mans)"
+ },
+ "4904810146650": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B09DL7G42B",
+  "name": "スーパースピードトミカ SST-07 TEAM WING TOYOTA GR SUPRA [concept Falcon]"
+ },
+ "4904810149149": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナーソフビシリーズ03 グランナーX"
+ },
+ "4904810152859": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "ボタンを押すと遮断機が下がり、カンカンと音が鳴ってライトが点滅します。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/tokiwaya/4904810-152859.html",
+  "name": "トミカタウン サウンドライトふみきり"
+ },
+ "4904810153092": {
+  "power": "motor",
+  "battery": "単2形アルカリ乾電池 2本（別売）",
+  "switch": "both",
+  "note": "エレベーターが電池で回ります。スイッチで電動と手動を切り替えでき、電池がなくても手動で遊べます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023022113188.html",
+  "name": "ダブルアクショントミカビル"
+ },
+ "4904810154167": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024052214267.html",
+  "name": "ＥＧ０４ アースグランナーバッファゲータ"
+ },
+ "4904810154655": {
+  "power": "sound",
+  "battery": "デジタルラップカウンター：単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "電池はデジタルラップカウンターの実況の音・光・表示に使います。トミカはアクセルボタンを連打して走らせます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023022113138.html",
+  "name": "トミカスピードウェイ 実況サウンド！デジタルアクセルサーキット"
+ },
+ "4904810155522": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313384.html",
+  "name": "トミカで観光！ はとバスおかたづけカバン"
+ },
+ "4904810155546": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG01 コアグランナーレオトミカ"
+ },
+ "4904810155553": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG02 コアグランナーイーグルトミカ"
+ },
+ "4904810161462": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG07 コアグランナーサーベルトミカ"
+ },
+ "4904810161479": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "アースグランナー CG10 コアグランナーレオ GT-Rトミカ"
+ },
+ "4904810161486": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "ＣＧ１２ コアグランナーイーグル ス―プラトミカ"
+ },
+ "4904810161493": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "ＣＧ１３ コアグランナーサーベル ＮＳＸトミカ"
+ },
+ "4904810161714": {
+  "power": "sound",
+  "battery": "コアグランナーレオトミカ：LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "電池を使うのは付属のコアグランナーレオトミカです。ボタンを押すと音が鳴り、紋章が光ります。変形は手で行います。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021512752.html",
+  "name": "アースグランナー レオ イーグル チータ 絆合体DXセット"
+ },
+ "4904810162223": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://kakaku.com/item/S0000915758/",
+  "name": "ドライブセーバー／ディズニー ＤＳ－０７ レーダーポリス／ミニーマウス"
+ },
+ "4904810163138": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://kakaku.com/item/S0000915757/",
+  "name": "ドライブセーバー／ディズニー ＤＳ－０６ シャドーポリス／ミッキーマウス"
+ },
+ "4904810166429": {
+  "power": "sound",
+  "battery": "LR44 ボタン電池 2個（テスト用が付属）",
+  "switch": "",
+  "note": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。長押しで音声モードが切り替わります。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/earthgranner/item.htm",
+  "name": "ＣＧ１４ コアグランナーティラノトミカ"
+ },
+ "4904810169031": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313385.html",
+  "name": "たくさんはこぼう！トミカフェリー"
+ },
+ "4904810170846": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021612929.html",
+  "name": "ぴゅぴゅっと消火！おしごと変形消防署"
+ },
+ "4904810175988": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313386.html",
+  "name": "トミカポリス出動！ポリスキャリアカーセット"
+ },
+ "4904810176084": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021612930.html",
+  "name": "ぶるっと給油！おしごと変形ガソリンスタンドENEOS"
+ },
+ "4904810177036": {
+  "power": "motor",
+  "battery": "電動ドライバー：単3形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "電動ドライバーのビットが電池で回ります。スイッチで回る向き（しめる・ゆるめる）と切を選び、組み立てと発車に使います。",
+  "source": "manual",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/tomicaworld/tomicadiy/pdf/DIY_CCandCJ_set_WEBMa_finplus.pdf",
+  "name": "くみかえアクション！ キャリアカー＆カーゴジェットセット"
+ },
+ "4904810177401": {
+  "power": "motor",
+  "battery": "単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "変形スイッチを押すと中央コアが電池で回って変形し、サウンドとボイスが流れます。パネルやスロープは手で閉じます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021713133.html",
+  "name": "ぐるっと変形！DXポリスステーション"
+ },
+ "4904810178477": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "スイッチを入れるとLEDライトが電池で光ります。明るさは2段階から選べます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021713005.html",
+  "name": "ｔｏｍｉｃａ ライトアップシアター ソリッドブラック"
+ },
+ "4904810178903": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313387.html",
+  "name": "２ＷＡＹでなが～くあそべる はじめてトミカ ちゅうしゃじょうセット"
+ },
+ "4904810186236": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021713115.html",
+  "name": "トミカ ジョブレイバー JB01 ポリスブレイバー 日産 NISSAN GT-R パトロールカー"
+ },
+ "4904810186274": {
+  "power": "motor",
+  "battery": "本体：単3形アルカリ乾電池 3本／コントローラー：単4形アルカリ乾電池 2本（どちらも別売）",
+  "switch": "",
+  "note": "コントローラーで走らせます。スイッチを押すと上フロアが回転し、積んだトミカが一斉に発車します。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/lineup/world/",
+  "name": "大回転発車！リモコンビッグキャリアカー"
+ },
+ "4904810186670": {
+  "power": "motor",
+  "battery": "電動ドライバー：単3形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "電動ドライバーのビットが電池で回り、差し込むとターンテーブル・ジャッキ・洗車機・エレベーターが動きます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313388.html",
+  "name": "にぎやか４アクション！トミカ整備基地ボックス"
+ },
+ "4904810189091": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/rcmdse/w7-4904810189091.html",
+  "name": "まちやどうろがいっぱい！トミカタウンセット（トミカ付き）"
+ },
+ "4904810189107": {
+  "power": "motor",
+  "battery": "コマンドステーション：単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "建物ユニットが電池で自動開閉し、セリフや音が鳴ってライトが光ります。ビッグファイヤー以外のトミカは手で発車します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313389.html",
+  "name": "変形出動！ビッグファイヤー＆コマンドステーション"
+ },
+ "4904810189114": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "ボタンを押したり、シャッターやつまみを上げたりすると、トミカが出動します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023062113448.html",
+  "name": "トミカタウン 事件解決！DXポリスベース"
+ },
+ "4904810189121": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0HBVK6HH2",
+  "name": "トミカ アドベントカレンダー2026"
+ },
+ "4904810189718": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021713117.html",
+  "name": "トミカ ジョブレイバー JB03 メディブレイバー トヨタ ハイメディック救急車"
+ },
+ "4904810189725": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024022914035.html",
+  "name": "トミカ ジョブレイバー JB06 ポリスブレイバー Honda VFR 白バイ"
+ },
+ "4904810189732": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810189732/",
+  "name": "トミカ ジョブレイバー JB04 ファイヤブレイバー 川崎重工 BK117 D-3 消防ヘリ"
+ },
+ "4904810189749": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023022113147.html",
+  "name": "トミカ ジョブレイバー 警察消防救急 DXセット"
+ },
+ "4904810199823": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B09P543R2N",
+  "name": "はじめてトミカ パトロールカー"
+ },
+ "4904810199830": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0GJXG8FRN",
+  "name": "はじめてトミカ 消防車"
+ },
+ "4904810199847": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B09P543R2N",
+  "name": "はじめてトミカ 日産 NISSAN GT-R"
+ },
+ "4904810199854": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B09P543R2N",
+  "name": "はじめてトミカ ホイールローダー"
+ },
+ "4904810199861": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B09P543R2N",
+  "name": "はじめてトミカ 清掃車"
+ },
+ "4904810199878": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0GJXG8FRN",
+  "name": "はじめてトミカ 救急車"
+ },
+ "4904810203827": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "スイッチを入れるとLEDライトが電池で光ります。明るさは2段階から選べます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021713005.html",
+  "name": "ｔｏｍｉｃａ ライトアップシアター クールホワイト"
+ },
+ "4904810206934": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021713130.html",
+  "name": "トミカ ジョブレイバー ポリスブレイバーゼロ パーフェクトセット"
+ },
+ "4904810206941": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025030314993.html",
+  "name": "トミカ ジョブレイバー JB10 ビルドブレイバー コマツ 油圧ショベル PC200"
+ },
+ "4904810207030": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023022113141.html",
+  "name": "トミカ ジョブレイバー デッキアップ＆出動！ＤＸブレイバートランスポーター"
+ },
+ "4904810207047": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "/support/manual/tomica/2025102215504.html",
+  "name": "トミカ ジョブレイバー JB09 キャリーブレイバー サカイ引越センター 引越トラック"
+ },
+ "4904810207122": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "/support/manual/tomica/2025082015391.html",
+  "name": "トミカ ジョブレイバー JB08 キャリーブレイバー ヤマト運輸 集配トラック"
+ },
+ "4904810209256": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021713116.html",
+  "name": "トミカ ジョブレイバー JB02 ファイヤブレイバー モリタ CD-Ⅰ型 ポンプ消防車"
+ },
+ "4904810209577": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209577.html",
+  "name": "トミカタウン 踏切・陸橋・交差点どうろセット"
+ },
+ "4904810209584": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209584.html",
+  "name": "トミカタウン 回転寿司スシロー"
+ },
+ "4904810209614": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209614.html",
+  "name": "トミカタウン バス停（トミカ付き）"
+ },
+ "4904810209638": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209638.html",
+  "name": "トミカタウン 交番（警官付き）"
+ },
+ "4904810209645": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209645.html",
+  "name": "トミカタウン 郵便局（トミカ付き）"
+ },
+ "4904810209652": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "洗車機が前後に動いて洗車遊びができます。電池は使いません。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209652.html",
+  "name": "トミカタウン ドライブスルー洗車場 ENEOS EneJet"
+ },
+ "4904810209669": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209669.html",
+  "name": "トミカタウン セブン-イレブン（トミカ付き）"
+ },
+ "4904810209676": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "トミカが通るとゲートバーが開閉します。電池は使いません。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810209676.html",
+  "name": "トミカタウン タイムズパーキング"
+ },
+ "4904810209683": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023022113184.html",
+  "name": "トミカタウン 出動！ 消火！ レスキューベース"
+ },
+ "4904810210856": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313383.html",
+  "name": "キミが運転！トミカわくわくドライブ"
+ },
+ "4904810213598": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://search.kakaku.com/4904810213598/",
+  "name": "トミカ ジョブレイバー JB11 ポリスブレイバーエターナル 日産 NISSAN GT-R 覆面パトロールカー"
+ },
+ "4904810213635": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://kakaku.com/item/S0000953269/",
+  "name": "トミカ ジョブレイバー JB05 メディブレイバー 川崎重工 BK117 D-3 ドクターヘリ"
+ },
+ "4904810228783": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0BBZB3TCG",
+  "name": "トミカタウン クリスマスＤＸセット （サンタクロース、トナカイバス付き）"
+ },
+ "4904810228790": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "エレベーターやスロープなどは手で動かして遊びます。",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0BWLM97ZZ",
+  "name": "ひろげてあそぼう！おかたづけプレイパーク"
+ },
+ "4904810228813": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810228813.html",
+  "name": "トミカタウン ミスタードーナツ"
+ },
+ "4904810228820": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://item.rakuten.co.jp/r-style-ra/20240104132158_67/",
+  "name": "トミカタウン Cafēレストラン ガスト（トミカ付き）"
+ },
+ "4904810229070": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023051013280.html",
+  "name": "トミカ ジョブレイバー ギガントポリスブレイバー KOBANアーマーDXセット"
+ },
+ "4904810229087": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024013113900.html",
+  "name": "トミカ ジョブレイバー JB12 ポリスブレイバーNULL 日産 フェアレディＺ 覆面パトロールカー"
+ },
+ "4904810229094": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023051013281.html",
+  "name": "トミカ ジョブレイバー KOBANアーマー 警察犬ワンワンマル"
+ },
+ "4904810229100": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024013113901.html",
+  "name": "トミカ ジョブレイバー ギガントファイヤブレイバー 消防署アーマーDXセット"
+ },
+ "4904810229117": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024013113902.html",
+  "name": "トミカ ジョブレイバー 消防署アーマー 消防龍クロスニクス"
+ },
+ "4904810229124": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "乾電池は使いません。上部のボタンを押すと、格納したコンテナやアーマートミカが発射されます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024013013820.html",
+  "name": "トミカ ジョブレイバー DXスカイブレイバー ＡＮＡジェット旅客機"
+ },
+ "4904810229131": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024072514417.html",
+  "name": "トミカ ジョブレイバー JB01 ポリスブレイバー トヨタ クラウン パトロールカー"
+ },
+ "4904810229148": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024042414183.html",
+  "name": "トミカ ジョブレイバー ギガントポリスブレイバーZERO OVER DRIVE DXセット"
+ },
+ "4904810229155": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "/support/manual/tomica/2023022113147.html",
+  "name": "トミカ ジョブレイバー 警察消防救急ＤＸエントリーセット"
+ },
+ "4904810229162": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024072514418.html",
+  "name": "トミカ ジョブレイバー JB03 メディブレイバー トヨタ ハイメディック救急車"
+ },
+ "4904810229186": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024032114090.html",
+  "name": "トミカ ジョブレイバー JB03 メディブレイバーカスタム トヨタ ハイメディック救急車"
+ },
+ "4904810229193": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024032114091.html",
+  "name": "トミカ ジョブレイバー JB04 キャリーブレイバー セブン-イレブン 配送トラック"
+ },
+ "4904810229216": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024013013822.html",
+  "name": "トミカ ジョブレイバー レースブレイバー 日産 ＮＩＳＳＡＮ ＧＴ-Ｒ ＆ フェアレディＺ Wセット"
+ },
+ "4904810257103": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810257103.html",
+  "name": "建設現場"
+ },
+ "4904810298496": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024013113904.html",
+  "name": "トミカ スライダーパーキング50"
+ },
+ "4904810298564": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "ダイヤルを回すと土砂玉が上がり、ハンドルを回すとクレーンのバケットが上下します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024070814376.html",
+  "name": "岩がゴロゴロ！ビッグ工事現場"
+ },
+ "4904810399148": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313391.html",
+  "name": "カーゴジェット ANA"
+ },
+ "4904810457817": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313394.html",
+  "name": "どんどんでてくる！でるでるバケツ"
+ },
+ "4904810494775": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810494775.html",
+  "name": "パーキングケース24"
+ },
+ "4904810595861": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "車両用と歩行者用の信号が光り、自動で切り替わります。ボタンでも切り替えできます。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/lineup/world/",
+  "name": "トミカタウン 光る信号機"
+ },
+ "4904810613572": {
+  "power": "motor",
+  "battery": "バス：単3形アルカリ乾電池 1本（別売）",
+  "switch": "both",
+  "note": "付属のバスが電池で走り、スロープベルトも動きます。バスは手で転がしても遊べ、スロープはダイヤルを手で回せます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021312649.html",
+  "name": "トミカと走ろう！ ぐるぐるバスタウン！"
+ },
+ "4904810617136": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/product_release/pdf/p210420.pdf",
+  "name": "スーパースピードトミカ SST-02 TEAM SHINOBI NISSAN GT-R [翔EDITION]"
+ },
+ "4904810617143": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/product_release/pdf/p210420.pdf",
+  "name": "スーパースピードトミカ SST-03 TEAM WING Honda CIVIC TYPE R [concept Eagle]"
+ },
+ "4904810617150": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/product_release/pdf/p210420.pdf",
+  "name": "スーパースピードトミカ SST-01 TEAM TSR TOYOTA GR SUPRA [PROJECT-α]"
+ },
+ "4904810617167": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/product_release/pdf/p210420.pdf",
+  "name": "スーパースピードトミカ SST-04 TEAM MONSTER SUBARU WRX STI [T-REX CUSTOM]"
+ },
+ "4904810617174": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B09DL9CJ16",
+  "name": "スーパースピードトミカ SST-06 TEAM SHINOBI Lamborghini Huracán Performante [颯EDITION]"
+ },
+ "4904810617280": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "NFCチップ内蔵ですが、車本体に電池は使いません。",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B09DLBPXRH",
+  "name": "スーパースピードトミカ SST-05 TEAM MONSTER Lamborghini Huracán Performante [WOLF CUSTOM]"
+ },
+ "4904810820932": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023052313398.html",
+  "name": "パノラマケース"
+ },
+ "4904810902157": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "付属のシューターでカートを発射します。パワーは3段階です。",
+  "source": "series",
+  "ref": "/support/manual/tomica/2024122514832.html",
+  "name": "ドリフトトミカ マリオカート ドリフトスターターセット マリオ&スタンダードカート"
+ },
+ "4904810902164": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
+  "source": "series",
+  "ref": "/support/manual/tomica/2024122514833.html",
+  "name": "ドリフトトミカ マリオカート ドリフトスターターセット ルイージ&スタンダードカート"
+ },
+ "4904810902171": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
+  "source": "series",
+  "ref": "/support/manual/tomica/2024122514833.html",
+  "name": "ドリフトトミカ マリオカート ドリフトスターターセット ヨッシー&スタンダードカート"
+ },
+ "4904810902188": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024032114086.html",
+  "name": "ドリフトトミカ マリオカート ドリフトチャレンジDXセット"
+ },
+ "4904810902218": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024122514832.html",
+  "name": "ドリフトトミカ マリオカート ドリフトスターターセット キノピオ&スタンダードカート"
+ },
+ "4904810902225": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024122514833.html",
+  "name": "ドリフトトミカ マリオカート ドリフトスターターセット ピーチ&スタンダードカート"
+ },
+ "4904810902614": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2601.htm",
+  "name": "トミカ・プラレールブロック エントリーセット"
+ },
+ "4904810902621": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915023.html",
+  "name": "トミカ・プラレールブロック 飛行機"
+ },
+ "4904810902645": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915024.html",
+  "name": "トミカ・プラレールブロック ９２３形ドクターイエロー"
+ },
+ "4904810902652": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915025.html",
+  "name": "トミカ・プラレールブロック トヨタ GR スープラ"
+ },
+ "4904810902683": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915026.html",
+  "name": "トミカ・プラレールブロック ホンダ シビック TYPE R"
+ },
+ "4904810902690": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915027.html",
+  "name": "トミカ・プラレールブロック パトロールカー"
+ },
+ "4904810902706": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915028.html",
+  "name": "トミカ・プラレールブロック ヘリコプター"
+ },
+ "4904810903598": {
+  "power": "sound",
+  "battery": "リチウムイオン電池 1個（内蔵・充電式）",
+  "switch": "",
+  "note": "内蔵の充電池で、画面の表示と音が出ます。充電は付属のUSBケーブルか、別売のACアダプターを使います。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024071614388.html",
+  "name": "あそび・まなびをアクティブに！トミカ・プラレールパッド"
+ },
+ "4904810903871": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0BKK35C85",
+  "name": "トミカタウン ガソリンスタンド ENEOS"
+ },
+ "4904810905554": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0BT4G3RQY",
+  "name": "かんたんおかたづけ！ ショッピングモール（どうろ付き）"
+ },
+ "4904810906629": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810906629.html",
+  "name": "トミカタウン ピザーラ（トミカ付き）"
+ },
+ "4904810907183": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "トミカを手で転がして踏切を通すと遮断機が上がります。電池は使いません。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810907183.html",
+  "name": "トミカタウン 踏切どうろ"
+ },
+ "4904810908753": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0CD1KSQ6G",
+  "name": "トミカ アドベントカレンダー"
+ },
+ "4904810910763": {
+  "power": "motor",
+  "battery": "単2形アルカリ乾電池 2本（別売）",
+  "switch": "both",
+  "note": "エレベーターが電池で回り、トミカを頂上へ運びます。スイッチを切れば山頂を手で回して遊べ、電池がなくても遊べます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024072514420.html",
+  "name": "2つのコースをいったりきたり！ ツインコースやまみちドライブ"
+ },
+ "4904810913207": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0CD1HJZLF",
+  "name": "トミカタウン どうろ工事現場（トミカ＆情景パーツ付き）"
+ },
+ "4904810913337": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "ターンテーブルは、ダイヤルを手で回して動かします。",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0CLQZM96Y",
+  "name": "トミカタウン NISSANカーディーラー（トミカ付き）"
+ },
+ "4904810914440": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024072514434.html",
+  "name": "トミカ ジョブレイバー JB02 ファイヤブレイバー モリタ 多目的消防ポンプ自動車 MVF"
+ },
+ "4904810916598": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/other/2025042315121.html",
+  "name": "ゴー！ゴー！びーくるずー スターターミナル"
+ },
+ "4904810916871": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "電池で声や音が鳴り、画面に指示が出ます。ハンドルとシフトレバーは手で操作します。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024042414185.html",
+  "name": "トミカを運転！ハンドルドライバー"
+ },
+ "4904810916956": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810916956.html",
+  "name": "トミカタウン 吉野家（トミカ付き）"
+ },
+ "4904810919063": {
+  "power": "motor",
+  "battery": "本体：単2形アルカリ乾電池 4本／コントローラー：単4形アルカリ乾電池 2本（どちらも別売）",
+  "switch": "",
+  "note": "コントローラーの操作で、トミカの入庫・出庫が電池で自動で動きます。LEDのライトも光ります。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026092916225.html",
+  "name": "Automated tomica PARKING with showroom"
+ },
+ "4904810919070": {
+  "power": "motor",
+  "battery": "単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとガレージ内のライトが点きます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025021914951.html",
+  "name": "ｔｏｍｉｃａ ＧＡＲＡＧＥ ＰＲＥＭＩＵＭ ＢＬＡＣＫ Ｅｄｉｔｉｏｎ"
+ },
+ "4904810919087": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810919087.html",
+  "name": "トミカワールドとつながるどうろセット（マイホーム付き）"
+ },
+ "4904810919230": {
+  "power": "motor",
+  "battery": "単2形アルカリ乾電池 2本（別売）",
+  "switch": "both",
+  "note": "らせんエレベーターが電池で動きます。メインスイッチの入・切で自動と手動を切り替えでき、手動でも遊べます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025072315307.html",
+  "name": "グランドモールトミカビル （トミカ55周年記念特別仕様）"
+ },
+ "4904810919247": {
+  "power": "motor",
+  "battery": "単2形アルカリ乾電池 2本（別売）",
+  "switch": "both",
+  "note": "エスカレーターが電池で動きます。スイッチを切れば、つまみを回して手動でも動かせます。電池がなくても手動で遊べます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024112214761.html",
+  "name": "コースがのび～る！2WAYにぎやか高速どうろ"
+ },
+ "4904810921165": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024082114478.html",
+  "name": "トミカ ジョブレイバー グランドビルドブレイバー ダンプトラック＆ブルドーザーDXセット"
+ },
+ "4904810921172": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024071014380.html",
+  "name": "トミカ ジョブレイバー JB12 フードブレイバー スシロー アドトラック"
+ },
+ "4904810921189": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025082015388.html",
+  "name": "トミカ ジョブレイバー TJB04 スタンドブレイバー ENEOS タンクローリー"
+ },
+ "4904810921196": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024102414688.html",
+  "name": "トミカ ジョブレイバー ポリスブレイバー 機動隊＆交通機動隊Ｗセット"
+ },
+ "4904810921202": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515232.html",
+  "name": "トミカ ジョブレイバー TBJDX ユナイトポリスブレイバー パトロールカー＆白バイ 合体セット"
+ },
+ "4904810922001": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515233.html",
+  "name": "トミカ ジョブレイバー TJBDX ユナイトファイヤブレイバー 消防車＆消防艇 合体セット"
+ },
+ "4904810924029": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024042414186.html",
+  "name": "トミカ ジョブレイバー KOBANアーマー 百獣帝王ゼロレオン"
+ },
+ "4904810925330": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024072514423.html",
+  "name": "トミカ ジョブレイバー 警察消防救急スタートダッシュDXセット"
+ },
+ "4904810925347": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515234.html",
+  "name": "トミカ ジョブレイバー TJBDX ユナイトメディブレイバー 救急車＆ドクターヘリ 合体セット"
+ },
+ "4904810933533": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "屋根のボタンを押すとバーが上がり、手を離すと下がります。電池は使いません。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810933533.html",
+  "name": "トミカタウン 料金所"
+ },
+ "4904810933922": {
+  "power": "motor",
+  "battery": "ゴットン（動力車）：単3形乾電池 1本（別売）",
+  "switch": "both",
+  "note": "ゴットン（動力車）が電池で走ります。スイッチをOFFにすれば、手で押して走らせることもできます。",
+  "source": "manual",
+  "ref": "/support/manual/plarail/2024073114451.html",
+  "name": "ゴー！ゴー！びーくるずー びーくるずープラレールといっしょ ゴットンとしゅっぱつ！セット"
+ },
+ "4904810933977": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810933977.html",
+  "name": "トミカタウン バス停（乗客付き）"
+ },
+ "4904810933984": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810933984.html",
+  "name": "トミカタウン 消防署（消防士付き）"
+ },
+ "4904810934035": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "スイッチやボタンを押すと、バスの案内の声やサイレンの音、メロディが流れます。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810934035.html",
+  "name": "バスでしゅっぱつ！おしゃべりサウンドタウン"
+ },
+ "4904810935865": {
+  "power": "motor",
+  "battery": "単4形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "ターンテーブルが電池で回ります。エンジン音やBGMが鳴り、LEDが光り、ミストが出ます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915030.html",
+  "name": "トミカプレミアムｕｎｌｉｍｉｔｅｄ ＤＲＩＦＴ ＴＵＲＮ ＳＴＡＧＥ 頭文字Ｄ"
+ },
+ "4904810936039": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0CW5H5Z1Z",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ レッツとブルン"
+ },
+ "4904810936046": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0CW554M76",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ ミミィとキュルン"
+ },
+ "4904810936053": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0CW5H5Z1Z",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ パオとガルン"
+ },
+ "4904810936206": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024073114452.html",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカといっしょ きょうはなにする？セット"
+ },
+ "4904810936824": {
+  "power": "motor",
+  "battery": "単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとガレージ内のライトが点きます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025021914952.html",
+  "name": "ｔｏｍｉｃａ ＧＡＲＡＧＥ Ｌａｍｂｏｒｇｈｉｎｉ Ｅｄｉｔｉｏｎ"
+ },
+ "4904810937982": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0DB831GJC",
+  "name": "トミカ アドベントカレンダー2024"
+ },
+ "4904810938736": {
+  "power": "sound",
+  "battery": "単4形乾電池 2本（別売）",
+  "switch": "",
+  "note": "スイッチを押すと、番組の歌やボイスが流れます。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/suruga-ya/607218086000.html",
+  "name": "のりのりタイムズ!! サウンドタウン"
+ },
+ "4904810941927": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "電池はサウンドとナレーションに使います。回転ハンドル、発車レバー、シューターは手で動かします。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025042315122.html",
+  "name": "ぐるっとチェンジ！サウンド消火訓練所"
+ },
+ "4904810942467": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0CW5H5Z1Z",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ レッツとブルン パトロールチーム編"
+ },
+ "4904810942474": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0CW554M76",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ ミミィとキュルン おかしのくに編"
+ },
+ "4904810942481": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0CW5H5Z1Z",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ パオとガルン あなほりめいじん編"
+ },
+ "4904810944850": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515236.html",
+  "name": "トミカ ジョブレイバー 救急ユナイトビークル ドクターヘリ"
+ },
+ "4904810944867": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515237.html",
+  "name": "トミカ ジョブレイバー 警察ユナイトビークル 白バイ"
+ },
+ "4904810944874": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515238.html",
+  "name": "トミカ ジョブレイバー 消防ユナイトビークル 消防艇"
+ },
+ "4904810944881": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026081916130.html",
+  "name": "トミカ ジョブレイバー ＴＪＢＤＸ ライジングポリスブレイバーＺＥＲＯ デカライドアーマー黒バイＤＸセット"
+ },
+ "4904810944898": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025072315310.html",
+  "name": "トミカ ジョブレイバー TJBDX ジョブレイバーをはじめよう！ 警察消防救急 DXセット"
+ },
+ "4904810944911": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025072315311.html",
+  "name": "トミカ ジョブレイバー TJBDX 特殊移動基地 DX SEEDトランスポーター"
+ },
+ "4904810944928": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025082015391.html",
+  "name": "トミカ ジョブレイバー TJB05 キャリーブレイバー ヤマト運輸 集配トラック"
+ },
+ "4904810944980": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025111915554.html",
+  "name": "トミカ ジョブレイバー TJBDX ワイルドジョーカーブレイバー DXセット"
+ },
+ "4904810944997": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025042315123.html",
+  "name": "トミカ ジョブレイバー TJBDX ギガントポリスブレイバーエターナル DXセット"
+ },
+ "4904810945086": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515239.html",
+  "name": "トミカ ジョブレイバー TJB01 ポリスブレイバー 日産 NISSAN GT-R パトロールカー"
+ },
+ "4904810945093": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515240.html",
+  "name": "トミカ ジョブレイバー TJB02 ファイヤブレイバー モリタ 多目的消防ポンプ自動車 MVF"
+ },
+ "4904810945130": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025062515242.html",
+  "name": "トミカ ジョブレイバー TJB03 メディブレイバー トヨタ ハイメディック救急車"
+ },
+ "4904810945147": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025082015392.html",
+  "name": "トミカ ジョブレイバー TJBDX ハイパーレスキューブレイバー レッドサラマンダー＆スーパーアンビュランス DXセット"
+ },
+ "4904810946311": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915031.html",
+  "name": "トミカ・プラレールブロック 救急車"
+ },
+ "4904810946328": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025031915032.html",
+  "name": "トミカ・プラレールブロック ブルドーザー"
+ },
+ "4904810948926": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0DKWCWDMK",
+  "name": "トミカタウン ほいくえん（トミカ付き）"
+ },
+ "4904810948988": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0DY753BQ5",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ モコとファイン のりものスター編"
+ },
+ "4904810948995": {
+  "power": "sound",
+  "battery": "単4形アルカリ乾電池 2本（別売）",
+  "switch": "",
+  "note": "注文口にトミカを置いたり屋根のボタンを押したりすると、店員さんやお客さんの声が流れます。",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810948995.html",
+  "name": "トミカタウン ドライブスルーバーガーショップ"
+ },
+ "4904810949435": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025010814873.html",
+  "name": "トミカタウン 水族館（トミカ付き）"
+ },
+ "4904810955795": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026042215861.html",
+  "name": "トミカビークルタウン ビッグに変形 ２階だてバスロータリー（トミカ付き）"
+ },
+ "4904810956914": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2024122514834.html",
+  "name": "ドリフトトミカ マリオカート バラエティステージセット"
+ },
+ "4904810958093": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0CW5H5Z1Z",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ レッツとブルン のりものスター編"
+ },
+ "4904810958109": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0DY753BQ5",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ ミミィとキュルン のりものスター編"
+ },
+ "4904810958116": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0DY753BQ5",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ パオとガルン のりものスター編"
+ },
+ "4904810958123": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0CW5H5Z1Z",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ グータンとゴロン"
+ },
+ "4904810959625": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.amazon.co.jp/dp/B0DY753BQ5",
+  "name": "ゴー！ゴー！びーくるずー びーくるずートミカ モコとファイン"
+ },
+ "4904810959694": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810959694.html",
+  "name": "トミカワールド＆タウン つながるどうろセット （ティーくんのおうち付き）"
+ },
+ "4904810978350": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2023021612935.html",
+  "name": "トミカタウン マルチトレーラー"
+ },
+ "4904810990987": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2601.htm",
+  "name": "トミカ・プラレールブロック ホワイトストリーム"
+ },
+ "4904810990994": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2601.htm",
+  "name": "トミカ・プラレールブロック 路線バス"
+ },
+ "4904810991083": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "/support/manual/tomica/2025031915028.html",
+  "name": "トミカ・プラレールブロック 消防ヘリコプター"
+ },
+ "4904810991090": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2601.htm",
+  "name": "トミカ・プラレールブロック サカイ引越センター 引越トラック"
+ },
+ "4904810991861": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0FD96Y4QX",
+  "name": "トミカ アドベントカレンダー2025"
+ },
+ "4904810993735": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026101416251.html",
+  "name": "トミカ ジョブレイバー ＴＪＢＤＸ ＤＸ スカイブレイバー ＪＡＬ ジェット旅客機"
+ },
+ "4904810993759": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026092916229.html",
+  "name": "トミカ ジョブレイバー ＴＪＢ１１ トリップブレイバー はとバス 観光バス"
+ },
+ "4904810993834": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025100815474.html",
+  "name": "トミカ ジョブレイバー TJBDX DX スカイブレイバー ＡＮＡ ジェット旅客機"
+ },
+ "4904810993841": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025100815475.html",
+  "name": "トミカ ジョブレイバー TJBDX グランドビルドブレイバー ダンプトラック＆ブルドーザー ＤＸセット"
+ },
+ "4904810993858": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025122415613.html",
+  "name": "トミカ ジョブレイバー TJBDX ギガントポリスブレイバーZERO OVER DRIVE DXセット"
+ },
+ "4904810994732": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026042215862.html",
+  "name": "トミカ ジョブレイバー デカライドアーマー白バイ 警察犬ワンワンマル"
+ },
+ "4904810994770": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/tomica_plarail_block/lineup/evmobility_set/",
+  "name": "トミカ・プラレールブロック EVモビリティセット"
+ },
+ "4904810994800": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2601.htm",
+  "name": "トミカ・プラレールブロック タクシー"
+ },
+ "4904810994831": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025072315329.html",
+  "name": "トミカ・プラレールブロック ANA飛行場セット"
+ },
+ "4904810994848": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025072315330.html",
+  "name": "トミカ・プラレールブロック 貨物列車セット"
+ },
+ "4904810994855": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025072315331.html",
+  "name": "トミカ・プラレールブロック 工事現場セット"
+ },
+ "4904810994862": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025102215506.html",
+  "name": "トミカ・プラレールブロック のりものブロックタウンボックス"
+ },
+ "4904810995081": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026042215863.html",
+  "name": "トミカ ジョブレイバー TJBDX ライジングポリスブレイバー デカライドアーマー白バイ ＤＸセット"
+ },
+ "4904810995098": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026062415979.html",
+  "name": "トミカ ジョブレイバー TJB10 ポリスブレイバー スズキ ハスラー ミニパトロールカー"
+ },
+ "4904810995487": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026072216073.html",
+  "name": "トミカ ジョブレイバー TJBEX キャリーブレイバー ハローキティ エクスプレス トラック"
+ },
+ "4904810995494": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026032515794.html",
+  "name": "トミカ ジョブレイバー TJBDX ポリスブレイバー 機動隊&交通機動隊 Wセット"
+ },
+ "4904810995500": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2026062415981.html",
+  "name": "トミカ ジョブレイバー TJBEX アイスブレイバー ガリガリ君 輸送トラック"
+ },
+ "4904810995517": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "/support/manual/tomica/2024071014380.html",
+  "name": "トミカ ジョブレイバー TJBEX フードブレイバー スシロー アドトラック"
+ },
+ "4904810995777": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2601.htm",
+  "name": "トミカ・プラレールブロック 山岳救助車"
+ },
+ "4904810995784": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "series",
+  "ref": "/support/manual/tomica/2025031915027.html",
+  "name": "トミカ・プラレールブロック 高速パトロールカー"
+ },
+ "4904810996477": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "official",
+  "ref": "https://www.takaratomy.co.jp/products/tomica/new/2601.htm",
+  "name": "トミカ・プラレールブロック E5系新幹線はやぶさ"
+ },
+ "4904810996507": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810996507.html",
+  "name": "トミカビークルタウン 変形パトロールカー（トミカ付き）"
+ },
+ "4904810996514": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810996514.html",
+  "name": "トミカビークルタウン 変形はしご消防車（トミカ付き）"
+ },
+ "4904810996521": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810996521.html",
+  "name": "トミカビークルタウン 変形ショベルカー（トミカ付き）"
+ },
+ "4904810996675": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://store.shopping.yahoo.co.jp/toy-manoa/4904810996675.html",
+  "name": "パーキングトレイ10"
+ },
+ "4904810996767": {
+  "power": "none",
+  "battery": "",
+  "switch": "",
+  "note": "",
+  "source": "retail",
+  "ref": "https://www.amazon.co.jp/dp/B0DZXDX4MX",
+  "name": "トミカ のりのりタイムズ のりのりスタジオトラック"
+ },
+ "8000000207371": {
+  "power": "motor",
+  "battery": "単3形アルカリ乾電池 3本（別売）",
+  "switch": "",
+  "note": "変形スイッチを押すと中央コアが電池で回転して変形し、サウンドやボイスも流れます。別売のトミカビームでも変形できます。",
+  "source": "manual",
+  "ref": "/support/manual/tomica/2025043015146.html",
+  "name": "トミカビームで出動！大回転ファイヤーステーション"
+ }
+}

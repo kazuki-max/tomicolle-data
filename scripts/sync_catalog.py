@@ -11,6 +11,9 @@
   - JAN(productCode) をキーに「一度取得した商品は決して消さない」（過去分・廃盤も残す）
   - seed/catalog_seed.json（アプリ同梱の解説付きカタログ）の内容を優先し、空欄だけを埋める
   - seed/details.json（商品番号 → 説明文。人が書いて足していく）を、説明文の正本として合わせる
+  - seed/power.json（商品番号 → 電池・電動の情報。公式の取扱説明書などで確かめて足していく）を合わせる
+    （merge_power。あそび場・ロボなど、電池の有無が大事な商品だけ）
+  - seed/notices.json（商品番号 → メーカーからの大事なお知らせ。自主回収など）を合わせる（merge_notices）
   - レギュラーの isCurrent は現行ラインナップと入れ替え情報から自動判定
   - 公式がページを直したとき・リンク先の番号を付け替えたときは、公式の今の記載に合わせる
     （follow_official・merge_ghosts）。そのとき付く項目：
@@ -35,6 +38,8 @@ OUT = os.path.join(ROOT, "catalog.json")
 IMG_DIR = os.path.join(ROOT, "images")
 SEED = os.path.join(ROOT, "seed", "catalog_seed.json")
 DETAILS = os.path.join(ROOT, "seed", "details.json")
+POWER = os.path.join(ROOT, "seed", "power.json")
+NOTICES = os.path.join(ROOT, "seed", "notices.json")
 TODAY = datetime.date.today()
 
 os.makedirs(CACHE, exist_ok=True)
@@ -413,6 +418,84 @@ def merge_details(store, log):
         log.append(f"  no detail: {it.get('productCode')} {it.get('series', '')} / {it.get('name', '')}")
 
 
+POWER_KINDS = ("motor", "sound", "none")
+
+
+def merge_power(store, log):
+    """seed/power.json（商品番号 → 電池・電動の情報）を合わせる。ここに書いた内容が正本。
+
+    catalog.json に出す項目（アプリ 1.7 ビルド22 から読む。それより前の版は読み飛ばす）：
+      power       … "motor"＝電池で動く（電動）／"sound"＝電池は光・音だけ／"none"＝電池を使わない
+      battery     … 使う電池（例：単3形アルカリ乾電池 3本（別売））。none のときは出さない
+      powerSwitch … "both"＝電動と手動を切り替えできる／"motorOnly"＝電動だけ。motor のときだけ
+      powerNote   … 何が電池で動くか・切り替えのしかたの説明
+    アプリは power がある商品だけ、4つをまとめてこの値にそろえる（利用者が書き換える欄ではない）。
+    power.json から消した・unknown に戻した商品は、power を "" にして配る（アプリが欄を消す）。
+    出どころ（source・ref・evidence）は power.json にだけ残し、catalog.json には出さない。
+    """
+    data = {}
+    if os.path.exists(POWER):
+        data = json.load(open(POWER, encoding="utf-8"))
+    applied = 0
+    for jan, p in data.items():
+        it = store.get(jan)
+        kind = (p or {}).get("power", "")
+        if not it or kind not in POWER_KINDS:
+            continue
+        new = {
+            "power": kind,
+            "battery": "" if kind == "none" else (p.get("battery") or "").strip(),
+            "powerSwitch": (p.get("switch") or "") if kind == "motor" else "",
+            "powerNote": (p.get("note") or "").strip(),
+        }
+        if new["powerSwitch"] not in ("both", "motorOnly"):
+            new["powerSwitch"] = ""
+        if any((it.get(k) or "") != v for k, v in new.items()):
+            applied += 1
+        for k, v in new.items():
+            if v or k == "power":
+                it[k] = v
+            else:
+                it.pop(k, None)
+    cleared = 0
+    for jan, it in store.items():
+        if it.get("power") and (data.get(jan) or {}).get("power") not in POWER_KINDS:
+            it["power"] = ""
+            for k in ("battery", "powerSwitch", "powerNote"):
+                it.pop(k, None)
+            cleared += 1
+    have = sum(1 for it in store.values() if it.get("power"))
+    log.append(f"power: {len(data)} in power.json, applied now {applied}, cleared {cleared}, items with power {have}")
+
+
+def merge_notices(store, log):
+    """seed/notices.json（商品番号 → メーカーからの大事なお知らせ）を合わせる。
+
+    自主回収など、持っている人に知らせたほうがよい公式のお知らせだけを書く（出どころの URL を必ず付ける）。
+    catalog.json には notice（文）と noticeURL（メーカーのページ）を出す。アプリ 1.7 ビルド22 から詳細画面に出る。
+    notices.json から消した商品は、notice を "" にして配る（アプリが欄を消す）。
+    """
+    data = {}
+    if os.path.exists(NOTICES):
+        data = json.load(open(NOTICES, encoding="utf-8"))
+    for jan, n in data.items():
+        it = store.get(jan)
+        text = ((n or {}).get("notice") or "").strip()
+        if not it or not text:
+            continue
+        it["notice"] = text
+        url = (n.get("url") or "").strip()
+        if url:
+            it["noticeURL"] = url
+        else:
+            it.pop("noticeURL", None)
+    for jan, it in store.items():
+        if it.get("notice") and not ((data.get(jan) or {}).get("notice") or "").strip():
+            it["notice"] = ""
+            it.pop("noticeURL", None)
+    log.append(f"notices: {sum(1 for it in store.values() if it.get('notice'))}")
+
+
 def main():
     store = load_store()
     log = []
@@ -424,6 +507,8 @@ def main():
             it.setdefault("isCurrent", True)
             it.setdefault("status", "current" if it.get("isCurrent") else "discontinued")
         merge_details(store, log)
+        merge_power(store, log)
+        merge_notices(store, log)
         write_output(store, log)
         return
 
@@ -592,6 +677,8 @@ def main():
 
     merge_community(store, log)
     merge_details(store, log)
+    merge_power(store, log)
+    merge_notices(store, log)
     write_output(store, log)
 
 
