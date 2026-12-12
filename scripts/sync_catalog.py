@@ -14,6 +14,7 @@
   - seed/power.json（商品番号 → 電池・電動の情報。公式の取扱説明書などで確かめて足していく）を合わせる
     （merge_power。あそび場・ロボなど、電池の有無が大事な商品だけ）
   - seed/notices.json（商品番号 → メーカーからの大事なお知らせ。自主回収など）を合わせる（merge_notices）
+  - この2つの正本は、無い・書きまちがいがあるときはカタログを書き出さずに止まる（check_seed_tables）
   - レギュラーの isCurrent は現行ラインナップと入れ替え情報から自動判定
   - 公式がページを直したとき・リンク先の番号を付け替えたときは、公式の今の記載に合わせる
     （follow_official・merge_ghosts）。そのとき付く項目：
@@ -28,6 +29,7 @@
 """
 import json, re, sys, os, time, html, datetime, hashlib, io, unicodedata
 from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
 from urllib.error import HTTPError, URLError
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -199,7 +201,9 @@ def load_store():
             continue
         cur = store.get(jan, {})
         merged = dict(it)
-        merged.update({k: v for k, v in cur.items() if v not in (None, "", [])})
+        # power / notice の ""（取り消しの印）は残す。消すと、取り消しを受け取りそこねた端末に古い内容が残る
+        merged.update({k: v for k, v in cur.items()
+                       if v not in (None, "", []) or (k in ("power", "notice") and v == "")})
         # seed の解説・仕様など「人が書いた情報」は seed を優先
         for k in ("name", "detail", "action", "color", "releaseDate", "packageSize", "productCode"):
             if it.get(k):
@@ -421,7 +425,55 @@ def merge_details(store, log):
 POWER_KINDS = ("motor", "sound", "none")
 
 
-def merge_power(store, log):
+POWER_SOURCES = ("manual", "official", "retail", "series")
+
+
+def load_seed_table(path, label):
+    """正本のファイル（seed/power.json・seed/notices.json）を読む。無い・形が違うときは止める。
+
+    ファイルが無いまま進めると「全部消した」のと同じ扱いになり、全商品の取り消しを配ってしまうので、
+    カタログを書き出す前に止める（個別に消したいときは、ファイルの中のその商品だけを消す）。
+    """
+    if not os.path.exists(path):
+        raise SystemExit(f"{label} が無い: {path}（消したのでなければ戻す。全部を取り消したいなら空の {{}} を置く）")
+    data = json.load(open(path, encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise SystemExit(f"{label} の形が違う（商品番号 → 内容 の辞書にする）")
+    return data
+
+
+def check_seed_tables(power, notices):
+    """正本の書きまちがいを、カタログを書き出す前に見つけて止める（まちがいを「取り消し」として配らない）。"""
+    bad = []
+    for jan, p in power.items():
+        if not isinstance(p, dict):
+            bad.append(f"power {jan}: 内容が辞書でない"); continue
+        if p.get("power") not in POWER_KINDS:
+            bad.append(f"power {jan}: power が {p.get('power')!r}（motor / sound / none のどれか。取り消すなら、その商品ごと消す）")
+        for k in ("battery", "switch", "note", "source"):
+            if not isinstance(p.get(k, ""), str):
+                bad.append(f"power {jan}: {k} が文字でない")
+        if p.get("switch", "") not in ("", "both", "motorOnly"):
+            bad.append(f"power {jan}: switch が {p.get('switch')!r}")
+        if p.get("source", "") not in ("",) + POWER_SOURCES:
+            bad.append(f"power {jan}: source が {p.get('source')!r}")
+    for jan, n in notices.items():
+        if not isinstance(n, dict):
+            bad.append(f"notices {jan}: 内容が辞書でない"); continue
+        text, url = n.get("notice"), n.get("url", "")
+        if not isinstance(text, str) or not text.strip():
+            bad.append(f"notices {jan}: notice が空（取り消すなら、その商品ごと消す）")
+        if not isinstance(url, str):
+            bad.append(f"notices {jan}: url が文字でない")
+        elif url:
+            u = urlsplit(url.strip())
+            if u.scheme != "https" or not u.netloc:
+                bad.append(f"notices {jan}: url は https:// から始まるメーカーのページにする（{url!r}）")
+    if bad:
+        raise SystemExit("正本の書きまちがい（カタログは書き出していない）:\n  " + "\n  ".join(bad))
+
+
+def merge_power(store, log, notices=None):
     """seed/power.json（商品番号 → 電池・電動の情報）を合わせる。ここに書いた内容が正本。
 
     catalog.json に出す項目（アプリ 1.7 ビルド22 から読む。それより前の版は読み飛ばす）：
@@ -429,27 +481,32 @@ def merge_power(store, log):
       battery     … 使う電池（例：単3形アルカリ乾電池 3本（別売））。none のときは出さない
       powerSwitch … "both"＝電動と手動を切り替えできる／"motorOnly"＝電動だけ。motor のときだけ
       powerNote   … 何が電池で動くか・切り替えのしかたの説明
-    アプリは power がある商品だけ、4つをまとめてこの値にそろえる（利用者が書き換える欄ではない）。
-    power.json から消した・unknown に戻した商品は、power を "" にして配る（アプリが欄を消す）。
-    出どころ（source・ref・evidence）は power.json にだけ残し、catalog.json には出さない。
+      powerSource … 確かめ方（manual＝公式の取扱説明書／official＝メーカーの商品紹介／retail＝販売店／series＝同じ作りの別の商品から）
+    アプリは power がある商品だけ、まとめてこの値にそろえる（利用者が書き換える欄ではない）。
+    power.json から消した商品は、power を "" にして配る（アプリが欄を消す）。この "" は配りつづける。
+    seed/notices.json で hidePower を付けた商品（自主回収など）も、告知があるあいだは "" にする
+    （回収の告知と「手動でも遊べます」を並べて出さない。power.json の中身は残るので、告知を外せば戻る）。
+    出どころの細かい所（ref）は power.json にだけ残し、catalog.json には出さない。
     """
-    data = {}
-    if os.path.exists(POWER):
-        data = json.load(open(POWER, encoding="utf-8"))
+    data = load_seed_table(POWER, "seed/power.json")
+    if notices is None:
+        notices = load_seed_table(NOTICES, "seed/notices.json")
+    check_seed_tables(data, notices)
+    hidden = {jan for jan, n in notices.items() if n.get("hidePower")}
+    keys = ("power", "battery", "powerSwitch", "powerNote", "powerSource")
     applied = 0
     for jan, p in data.items():
         it = store.get(jan)
-        kind = (p or {}).get("power", "")
-        if not it or kind not in POWER_KINDS:
+        if not it or jan in hidden:
             continue
+        kind = p["power"]
         new = {
             "power": kind,
-            "battery": "" if kind == "none" else (p.get("battery") or "").strip(),
-            "powerSwitch": (p.get("switch") or "") if kind == "motor" else "",
-            "powerNote": (p.get("note") or "").strip(),
+            "battery": "" if kind == "none" else p.get("battery", "").strip(),
+            "powerSwitch": p.get("switch", "") if kind == "motor" else "",
+            "powerNote": p.get("note", "").strip(),
+            "powerSource": p.get("source", ""),
         }
-        if new["powerSwitch"] not in ("both", "motorOnly"):
-            new["powerSwitch"] = ""
         if any((it.get(k) or "") != v for k, v in new.items()):
             applied += 1
         for k, v in new.items():
@@ -459,38 +516,41 @@ def merge_power(store, log):
                 it.pop(k, None)
     cleared = 0
     for jan, it in store.items():
-        if it.get("power") and (data.get(jan) or {}).get("power") not in POWER_KINDS:
-            it["power"] = ""
-            for k in ("battery", "powerSwitch", "powerNote"):
-                it.pop(k, None)
+        if jan in data and jan not in hidden:
+            continue
+        if it.get("power"):
             cleared += 1
+        if "power" in it:
+            it["power"] = ""
+            for k in keys[1:]:
+                it.pop(k, None)
     have = sum(1 for it in store.values() if it.get("power"))
-    log.append(f"power: {len(data)} in power.json, applied now {applied}, cleared {cleared}, items with power {have}")
+    log.append(f"power: {len(data)} in power.json, applied now {applied}, cleared {cleared}, "
+               f"hidden by notice {len(hidden & set(data))}, items with power {have}")
 
 
 def merge_notices(store, log):
     """seed/notices.json（商品番号 → メーカーからの大事なお知らせ）を合わせる。
 
     自主回収など、持っている人に知らせたほうがよい公式のお知らせだけを書く（出どころの URL を必ず付ける）。
-    catalog.json には notice（文）と noticeURL（メーカーのページ）を出す。アプリ 1.7 ビルド22 から詳細画面に出る。
-    notices.json から消した商品は、notice を "" にして配る（アプリが欄を消す）。
+    catalog.json には notice（文）と noticeURL（メーカーのページ・https）を出す。アプリ 1.7 ビルド22 から詳細画面に出る。
+    notices.json から消した商品は、notice を "" にして配る（アプリが欄を消す）。この "" は配りつづける。
+    hidePower: true を付けると、告知があるあいだ、その商品の電池・電動の欄を出さない（merge_power が見る）。
     """
-    data = {}
-    if os.path.exists(NOTICES):
-        data = json.load(open(NOTICES, encoding="utf-8"))
+    data = load_seed_table(NOTICES, "seed/notices.json")
+    check_seed_tables({}, data)
     for jan, n in data.items():
         it = store.get(jan)
-        text = ((n or {}).get("notice") or "").strip()
-        if not it or not text:
+        if not it:
             continue
-        it["notice"] = text
-        url = (n.get("url") or "").strip()
+        it["notice"] = n["notice"].strip()
+        url = n.get("url", "").strip()
         if url:
             it["noticeURL"] = url
         else:
             it.pop("noticeURL", None)
     for jan, it in store.items():
-        if it.get("notice") and not ((data.get(jan) or {}).get("notice") or "").strip():
+        if jan not in data and "notice" in it:
             it["notice"] = ""
             it.pop("noticeURL", None)
     log.append(f"notices: {sum(1 for it in store.values() if it.get('notice'))}")
