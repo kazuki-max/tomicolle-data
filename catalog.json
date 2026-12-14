@@ -1,7 +1,7 @@
 {
- "version": "20261213.112f0a48",
- "generatedAt": "2026-12-13T07:49:53+00:00",
- "count": 1346,
+ "version": "20261214.a534e549",
+ "generatedAt": "2026-12-14T07:32:09+00:00",
+ "count": 1355,
  "items": [
   {
    "number": 1,
@@ -716,6 +716,20 @@
    "replacedBy": "4904810228431",
    "detail": "2017年に登場した、タクシー専用の車です。背が高く、大きなスライドドアと低い床で、お年寄りや車いすの人も乗り降りしやすく作られています。深い藍色の車体は、日本の伝統の色から選ばれました。",
    "status": "discontinued"
+  },
+  {
+   "productCode": "4904810092261",
+   "source": "official",
+   "name": "ホンダ CR-V",
+   "number": 27,
+   "series": "レギュラー",
+   "action": "サスペンション",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "upcoming",
+   "replaces": "4904810228431",
+   "imageURL": "images/4904810092261.jpg"
   },
   {
    "productCode": "4904810175360",
@@ -2685,6 +2699,20 @@
    "status": "current"
   },
   {
+   "productCode": "4904810053033",
+   "source": "official",
+   "name": "テスラ モデル S",
+   "number": 98,
+   "series": "レギュラー",
+   "action": "サスペンション",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "upcoming",
+   "replaces": "4904810270089",
+   "imageURL": "images/4904810053033.jpg"
+  },
+  {
    "productCode": "4904810798651",
    "source": "official",
    "name": "大型人員輸送車",
@@ -3969,8 +3997,8 @@
    "firstSeen": "2101",
    "isCurrent": true,
    "imageURL": "images/4904810170488.jpg",
-   "status": "current",
-   "detail": "職人が手作業で仕上げた部品を使う1.8リッターエンジンで、200馬力を発生した初代インテグラ タイプRです。1995年に登場しました。白い車体と赤いシート、大きなリアウイングが特徴で、左右のドアを開けられます。"
+   "detail": "職人が手作業で仕上げた部品を使う1.8リッターエンジンで、200馬力を発生した初代インテグラ タイプRです。1995年に登場しました。白い車体と赤いシート、大きなリアウイングが特徴で、左右のドアを開けられます。",
+   "status": "current"
   },
   {
    "productCode": "4904810298168",
@@ -4020,8 +4048,8 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810131830.jpg",
-   "status": "current",
-   "detail": "市販車をもとにしたレースで勝つために、1987年に7代目スカイライン（R31型）へ加わった限定車です。800台だけが作られ、専用のターボエンジンと大きなリアスポイラーを備えました。ドアの開閉とサスペンションの動きを楽しめます。"
+   "detail": "市販車をもとにしたレースで勝つために、1987年に7代目スカイライン（R31型）へ加わった限定車です。800台だけが作られ、専用のターボエンジンと大きなリアスポイラーを備えました。ドアの開閉とサスペンションの動きを楽しめます。",
+   "status": "current"
   },
   {
    "productCode": "4904810092889",
@@ -4094,8 +4122,8 @@
    "firstSeen": "2012",
    "isCurrent": true,
    "imageURL": "images/4904810162018.jpg",
-   "status": "current",
-   "detail": "トヨタと宇宙航空研究開発機構（JAXA）が研究を進める、人が乗って月面を走るための車です。中は宇宙服なしで過ごせる部屋になっていて、水素で電気を作る燃料電池で走ります。愛称はランドクルーザーにちなんで付けられました。"
+   "detail": "トヨタと宇宙航空研究開発機構（JAXA）が研究を進める、人が乗って月面を走るための車です。中は宇宙服なしで過ごせる部屋になっていて、水素で電気を作る燃料電池で走ります。愛称はランドクルーザーにちなんで付けられました。",
+   "status": "current"
   },
   {
    "productCode": "4904810092513",
@@ -4184,8 +4212,8 @@
    "firstSeen": "2207",
    "isCurrent": true,
    "imageURL": "images/4904810270768.jpg",
-   "status": "current",
-   "detail": "世界ラリー選手権で勝つために鍛えられた三菱の高性能セダン、その6代目です。1999年に登場し、ターボエンジンと四輪駆動、2枚羽根の大きなリアウイングを備えました。トミカプレミアムでは、深い青の車体で作られています。"
+   "detail": "世界ラリー選手権で勝つために鍛えられた三菱の高性能セダン、その6代目です。1999年に登場し、ターボエンジンと四輪駆動、2枚羽根の大きなリアウイングを備えました。トミカプレミアムでは、深い青の車体で作られています。",
+   "status": "current"
   },
   {
    "productCode": "4904810294986",
@@ -4197,8 +4225,8 @@
    "firstSeen": "2210",
    "isCurrent": true,
    "imageURL": "images/4904810294986.jpg",
-   "status": "current",
-   "detail": "くさびのようにとがった鼻先と、使うときだけ起き上がるライトが特徴の、2代目セリカXXです。1981年に登場し、海外ではスープラの名前で売られました。このトミカでも、ライトの出し入れとドアの開閉を楽しめます。"
+   "detail": "くさびのようにとがった鼻先と、使うときだけ起き上がるライトが特徴の、2代目セリカXXです。1981年に登場し、海外ではスープラの名前で売られました。このトミカでも、ライトの出し入れとドアの開閉を楽しめます。",
+   "status": "current"
   },
   {
    "productCode": "4904810936398",
@@ -4312,8 +4340,8 @@
    "firstSeen": "2101",
    "isCurrent": true,
    "imageURL": "images/4904810170464.jpg",
-   "status": "current",
-   "detail": "1986年に登場した2代目ソアラです。当時の先進技術をたくさん盛り込んだ高級クーペで、バブル景気のころのあこがれの車でした。白い車体の下側に帯が入った落ち着いた姿で、ドアの開閉とサスペンションの動きがあります。"
+   "detail": "1986年に登場した2代目ソアラです。当時の先進技術をたくさん盛り込んだ高級クーペで、バブル景気のころのあこがれの車でした。白い車体の下側に帯が入った落ち着いた姿で、ドアの開閉とサスペンションの動きがあります。",
+   "status": "current"
   },
   {
    "productCode": "4904810212362",
@@ -4479,12 +4507,12 @@
    "isCurrent": true,
    "imageURL": "images/4904810910763.jpg",
    "detail": "緑の山をぐるりと巻く坂道を、トミカが次々に下っていく山道のあそび場です。名前のとおり2つのコースがあり、行ったり来たりさせながら走らせて楽しめます。ふもとには車を並べて停められる場所もあります。",
-   "status": "current",
    "power": "motor",
    "battery": "単2形アルカリ乾電池 2本（別売）",
    "powerSwitch": "both",
    "powerNote": "エレベーターが電池で回り、トミカを頂上へ運びます。スイッチを切れば山頂を手で回して遊べ、電池がなくても遊べます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810114437",
@@ -4494,11 +4522,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810114437.jpg",
    "detail": "高架の道路と坂道が立体的に組み合わさった、高速道路のあそび場です。名前にあるとおり2段階のスピードを使い分けながら、トミカの走りをコントロールして遊べます。何台も続けて走らせると、にぎやかな道路になります。",
-   "status": "current",
    "power": "motor",
    "battery": "単2形アルカリ乾電池 2本（別売）",
    "powerNote": "電動スロープのベルトが電池で動きます。スイッチで高速オート・切・低速（ボタンを押す間だけ動く）を選べます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810270751",
@@ -4559,8 +4587,8 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810140566.jpg",
-   "status": "current",
-   "detail": "スーパーレジェーラはイタリア語で「超軽量」の意味。V10エンジンを積むランボルギーニ ガヤルドを、カーボン素材などで軽くした高性能版です。あざやかな緑の車体に、黒いリアウイングがよく映えます。"
+   "detail": "スーパーレジェーラはイタリア語で「超軽量」の意味。V10エンジンを積むランボルギーニ ガヤルドを、カーボン素材などで軽くした高性能版です。あざやかな緑の車体に、黒いリアウイングがよく映えます。",
+   "status": "current"
   },
   {
    "productCode": "4904810149392",
@@ -4572,8 +4600,8 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810149392.jpg",
-   "status": "current",
-   "detail": "「ハコスカ」の愛称で知られる3代目スカイラインの、2ドアハードトップ版GT-Rです。レース用エンジンの技術を受け継ぐ直列6気筒を積み、国内のレースで勝ち星を重ねました。左右のドアが開くこのトミカは、落ち着いた銀色の車体です。"
+   "detail": "「ハコスカ」の愛称で知られる3代目スカイラインの、2ドアハードトップ版GT-Rです。レース用エンジンの技術を受け継ぐ直列6気筒を積み、国内のレースで勝ち星を重ねました。左右のドアが開くこのトミカは、落ち着いた銀色の車体です。",
+   "status": "current"
   },
   {
    "productCode": "4904810140580",
@@ -4585,8 +4613,8 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810140580.jpg",
-   "status": "current",
-   "detail": "イギリスの高級スポーツカーで、1963年に登場しました。映画「007」シリーズで主人公ジェームズ・ボンドの愛車として使われ、世界中で有名になりました。銀色の車体が上品な1台で、左右のドアを開け閉めできます。"
+   "detail": "イギリスの高級スポーツカーで、1963年に登場しました。映画「007」シリーズで主人公ジェームズ・ボンドの愛車として使われ、世界中で有名になりました。銀色の車体が上品な1台で、左右のドアを開け閉めできます。",
+   "status": "current"
   },
   {
    "productCode": "4904810933892",
@@ -4624,8 +4652,8 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810149378.jpg",
-   "status": "current",
-   "detail": "「デイトナ」の愛称で呼ばれるフェラーリの、屋根がないオープン版です。長いボンネットの下にV12エンジンを積み、後ろのタイヤを回して走ります。黒い車体に明るい色の座席がのぞく、大人っぽい仕上がりです。"
+   "detail": "「デイトナ」の愛称で呼ばれるフェラーリの、屋根がないオープン版です。長いボンネットの下にV12エンジンを積み、後ろのタイヤを回して走ります。黒い車体に明るい色の座席がのぞく、大人っぽい仕上がりです。",
+   "status": "current"
   },
   {
    "productCode": "4904810936411",
@@ -4663,8 +4691,8 @@
    "firstSeen": "2008",
    "isCurrent": true,
    "imageURL": "images/4904810162025.jpg",
-   "status": "current",
-   "detail": "初代のシビック タイプRで、1997年に登場しました。軽い車体に、高回転まで気持ちよく回る1.6リッターエンジンを積み、前輪駆動のスポーツカーとして人気を集めました。白い車体に赤いシートという組み合わせを再現し、ドアも左右とも開きます。"
+   "detail": "初代のシビック タイプRで、1997年に登場しました。軽い車体に、高回転まで気持ちよく回る1.6リッターエンジンを積み、前輪駆動のスポーツカーとして人気を集めました。白い車体に赤いシートという組み合わせを再現し、ドアも左右とも開きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810297772",
@@ -4679,6 +4707,18 @@
    "status": "current"
   },
   {
+   "productCode": "4904810065319",
+   "source": "official",
+   "name": "37 日産 フェアレディZ (RZ34)",
+   "series": "トミカプレミアム",
+   "action": "サスペンション、左右ドア開閉",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810065319.jpg"
+  },
+  {
    "productCode": "4904810140573",
    "source": "official",
    "name": "38 マツダ サバンナ RX-7",
@@ -4688,8 +4728,8 @@
    "firstSeen": "2008",
    "isCurrent": true,
    "imageURL": "images/4904810140573.jpg",
-   "status": "current",
-   "detail": "おむすび形のローターが回る、マツダ独自のロータリーエンジンにターボを組み合わせたスポーツカーです。このトミカは1985年登場の2代目（FC3S型）。白い車体で、ライトを起こしたり収めたりでき、左右のドアも開きます。"
+   "detail": "おむすび形のローターが回る、マツダ独自のロータリーエンジンにターボを組み合わせたスポーツカーです。このトミカは1985年登場の2代目（FC3S型）。白い車体で、ライトを起こしたり収めたりでき、左右のドアも開きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810951612",
@@ -4713,8 +4753,8 @@
    "firstSeen": "2011",
    "isCurrent": true,
    "imageURL": "images/4904810162063.jpg",
-   "status": "current",
-   "detail": "ワンエイティの車体に、シルビアの顔を付けた車がシルエイティです。2台は中身が共通の兄弟車なので顔を入れ替えられ、車好きの持ち主たちの改造から広まりました。左右のドアが開くこのトミカは、青い車体に金色のホイールがよく似合います。"
+   "detail": "ワンエイティの車体に、シルビアの顔を付けた車がシルエイティです。2台は中身が共通の兄弟車なので顔を入れ替えられ、車好きの持ち主たちの改造から広まりました。左右のドアが開くこのトミカは、青い車体に金色のホイールがよく似合います。",
+   "status": "current"
   },
   {
    "productCode": "4904810297796",
@@ -4739,8 +4779,8 @@
    "firstSeen": "2012",
    "isCurrent": true,
    "imageURL": "images/4904810162070.jpg",
-   "status": "current",
-   "detail": "「ハチロク」の愛称で親しまれる、1983年登場の小型スポーツカーです。軽い車体と後輪駆動の素直な走りで、今も多くのファンがいます。白と黒の塗り分けは「パンダトレノ」と呼ばれる人気の色。左右のドアが開きます。"
+   "detail": "「ハチロク」の愛称で親しまれる、1983年登場の小型スポーツカーです。軽い車体と後輪駆動の素直な走りで、今も多くのファンがいます。白と黒の塗り分けは「パンダトレノ」と呼ばれる人気の色。左右のドアが開きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810955375",
@@ -4882,11 +4922,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810919063.jpg",
    "detail": "リモコンの操作でトミカを自動で出し入れできる、タワー型の立体駐車場です。各階に明かりがともり、下の階は車を飾るショールームになっています。動かして楽しみ、並べて眺める、大人向けの大型ディスプレイです。",
-   "status": "current",
    "power": "motor",
    "battery": "本体：単2形アルカリ乾電池 4本／コントローラー：単4形アルカリ乾電池 2本（どちらも別売）",
    "powerNote": "コントローラーの操作で、トミカの入庫・出庫が電池で自動で動きます。LEDのライトも光ります。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "8000000207547",
@@ -4901,6 +4941,17 @@
    "status": "current"
   },
   {
+   "productCode": "8000000111111",
+   "source": "official",
+   "name": "DREAM TOMICA CONVERSE ALL STAR COLLECTION VOL.2",
+   "series": "ドリームトミカ",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/8000000111111.jpg"
+  },
+  {
    "productCode": "4904810298182",
    "source": "official",
    "name": "FERRARI 3 MODELS Collection",
@@ -4911,6 +4962,17 @@
    "imageURL": "images/4904810298182.jpg",
    "detail": "フェラーリの名車3台をひとつにまとめたセットです。1980年代を代表するテスタロッサとF40、サーキット専用のFXX Kという、時代のちがうスーパーカーを見くらべて楽しめます。",
    "status": "current"
+  },
+  {
+   "productCode": "4904810058618",
+   "source": "official",
+   "name": "FERRARI CARS 3 MODELS Collection",
+   "series": "トミカプレミアム",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810058618.jpg"
   },
   {
    "productCode": "4904810223931",
@@ -4972,8 +5034,8 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810143468.jpg",
-   "status": "current",
-   "detail": "トミカが1970年に生まれてから50年を記念し、ホンダが色と柄をデザインした特別な1台です。もとになったのは2017年登場のシビック タイプR。白い車体に金とグレーの模様、大きな「50」の数字が入り、タイヤのふちは赤くなっています。"
+   "detail": "トミカが1970年に生まれてから50年を記念し、ホンダが色と柄をデザインした特別な1台です。もとになったのは2017年登場のシビック タイプR。白い車体に金とグレーの模様、大きな「50」の数字が入り、タイヤのふちは赤くなっています。",
+   "status": "current"
   },
   {
    "productCode": "4904810077725",
@@ -5045,8 +5107,8 @@
    "firstSeen": "2003",
    "isCurrent": true,
    "imageURL": "images/4904810133933.jpg",
-   "status": "current",
-   "detail": "スヌーピーが登場するまんが「ピーナッツ」の70周年を祝う記念のコレクションです。スヌーピーの顔をかたどった車と、仲間たちを乗せたスクールバスが、色ちがいでそろいます。1950年に新聞で連載が始まった、長く愛される作品です。"
+   "detail": "スヌーピーが登場するまんが「ピーナッツ」の70周年を祝う記念のコレクションです。スヌーピーの顔をかたどった車と、仲間たちを乗せたスクールバスが、色ちがいでそろいます。1950年に新聞で連載が始まった、長く愛される作品です。",
+   "status": "current"
   },
   {
    "productCode": "4904810959847",
@@ -5235,11 +5297,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810073994.jpg",
    "detail": "大人向けの飾るガレージに、リモコン操作を加えた「スマート」版です。手元のリモコンでシャッターを開け閉めでき、室内を照らすLEDの色も切り替えられます。こちらは外装を黒でまとめた仕様です。",
-   "status": "current",
    "power": "motor",
    "battery": "本体：単3形アルカリ乾電池 3本／コントローラー：単4形アルカリ乾電池 1本（どちらも別売）",
    "powerNote": "シャッターが電池で開閉し、室内のライトが6色に光ります。付属のコントローラーで操作します。",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810080817",
@@ -5251,11 +5313,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810080817.jpg",
    "detail": "車のかぎのような形のリモコンで、シャッターの開け閉めや照明の色の切り替えができる、飾るためのガレージです。石を思わせる落ち着いたグレーの外装で、トミカを並べると自分だけの車庫の眺めが完成します。",
-   "status": "current",
    "power": "motor",
    "battery": "本体：単3形アルカリ乾電池 3本／コントローラー：単4形アルカリ乾電池 1本（どちらも別売）",
    "powerNote": "シャッターが電池で開閉し、室内のライトが6色に光ります。付属のコントローラーで操作します。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810074625",
@@ -5267,11 +5329,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810074625.jpg",
    "detail": "大人が飾って楽しむための情景シリーズで、セブン-イレブンの店舗を再現しています。店先にトミカを停めれば、日本のどこにでもある日常の風景ができあがります。ほかの情景と並べて街角を作る楽しみもあります。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 3本（別売）",
    "powerNote": "店内と看板のLEDライトが電池で光ります。ゆっくり明るくなる演出があります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810074632",
@@ -5283,11 +5345,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810074632.jpg",
    "detail": "自動販売機が並ぶ小さな駐車場を再現した、大人向けの情景ジオラマです。トミカを停めるだけで、街角の何気ない風景が仕上がります。同じシリーズの情景と並べて、街を広げていく楽しみもあります。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 1本（別売）",
    "powerNote": "自動販売機のLEDライトが電池で光ります。ゆっくり明るくなる演出があります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810081609",
@@ -5471,11 +5533,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810903598.jpg",
    "detail": "トミカとプラレールの世界を画面で楽しめる、タブレット型のおもちゃです。画面に並ぶメニューから遊びや学びの内容を選べ、本体にはカメラとレバーが付いています。車と電車の両方が好きな子に向けた内容です。",
-   "status": "current",
    "power": "sound",
    "battery": "リチウムイオン電池 1個（内蔵・充電式）",
    "powerNote": "内蔵の充電池で、画面の表示と音が出ます。充電は付属のUSBケーブルか、別売のACアダプターを使います。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810080688",
@@ -5499,8 +5561,8 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810156031.jpg",
-   "status": "current",
-   "detail": "魚市場ではたらく車を集めたギフトセットです。魚の箱を載せた台車を引っぱるターレットトラック、荷台に魚を積んだ小型トラック、大きなマグロを運ぶトラックという顔ぶれで、朝の市場のにぎやかさが伝わってきます。"
+   "detail": "魚市場ではたらく車を集めたギフトセットです。魚の箱を載せた台車を引っぱるターレットトラック、荷台に魚を積んだ小型トラック、大きなマグロを運ぶトラックという顔ぶれで、朝の市場のにぎやかさが伝わってきます。",
+   "status": "current"
   },
   {
    "productCode": "4904810187936",
@@ -5547,9 +5609,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810905554.jpg",
    "detail": "持ち手の付いたケースを開くと、駐車場のあるショッピングモールがあらわれます。付属の道路をつないでトミカを走らせ、買い物ごっこやドライブを楽しんだあとは、ケースを閉じて手早く片づけられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810112327",
@@ -5559,11 +5621,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810112327.jpg",
    "detail": "広げると道路や建物のある街があらわれる、音の出るタウンセットです。交差点や駐車場でトミカを走らせながら、サウンドで街のにぎわいを楽しめます。遊び終わったらたたんでしまえる、片づけやすい作りです。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "サウンドユニットのスイッチを押すと、音やおしゃべり、メロディが流れます。エレベーターは手で持ち上げます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810298519",
@@ -5586,8 +5648,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810163879.jpg",
-   "status": "current",
-   "detail": "トーマスがソドー島にやって来たころを描いた映画「トーマスのはじめて物語」の姿を集めたセットです。青くなる前の緑色のトーマス、赤くなる前の黒いジェームス、客車のアニーとクララベルがそろいます。"
+   "detail": "トーマスがソドー島にやって来たころを描いた映画「トーマスのはじめて物語」の姿を集めたセットです。青くなる前の緑色のトーマス、赤くなる前の黒いジェームス、客車のアニーとクララベルがそろいます。",
+   "status": "current"
   },
   {
    "productCode": "4904810224969",
@@ -5611,9 +5673,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810098515.jpg",
    "detail": "小さな子ども向けの「はじめてトミカ」から、パトカー・消防車・救急車の緊急車両3台を集めたギフトセットです。どれも角を丸く、大きめに作ってあり、手の小さな子でもにぎって走らせやすくなっています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810177036",
@@ -5625,11 +5687,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810177036.jpg",
    "detail": "電動ドライバーでねじを回し、車を運ぶキャリアカーと貨物機のカーゴジェットを組みかえて遊ぶセットです。ねじ回しそのものが遊びになり、積んだトミカを発車させる仕掛けも楽しめます。",
-   "status": "current",
    "power": "motor",
    "battery": "電動ドライバー：単3形アルカリ乾電池 2本（別売）",
    "powerNote": "電動ドライバーのビットが電池で回ります。スイッチで回る向き（しめる・ゆるめる）と切を選び、組み立てと発車に使います。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810941927",
@@ -5641,11 +5703,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810941927.jpg",
    "detail": "消防隊員が火災にそなえて腕をみがく「消火訓練所」がテーマのあそび場です。建物をぐるっと回して場面を切り替えながら、消防車のトミカで訓練ごっこが楽しめます。サウンドが現場の緊張感を伝えます。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 3本（別売）",
    "powerNote": "電池はサウンドとナレーションに使います。回転ハンドル、発車レバー、シューターは手で動かします。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810177401",
@@ -5657,11 +5719,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810177401.jpg",
    "detail": "青い塔のような建物が目を引く、大型の警察署です。名前のとおりぐるっと変形する仕掛けがあり、左右にのびるスロープからパトロールカーのトミカを出動させて遊べます。てっぺんには赤く光るランプがあります。",
-   "status": "current",
    "power": "motor",
    "battery": "単3形アルカリ乾電池 3本（別売）",
    "powerNote": "変形スイッチを押すと中央コアが電池で回って変形し、サウンドとボイスが流れます。パネルやスロープは手で閉じます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810499114",
@@ -5695,9 +5757,9 @@
    "detail": "たくさんのトミカを載せて運べる、白と青の大きなフェリーです。上下のデッキに車を並べて、港から港へ運ぶ船旅ごっこが楽しめます。車を積みこむ、降ろすという、フェリーならではの場面を再現できます。",
    "releaseDate": "2021年2月",
    "firstSeen": "2102",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810228844",
@@ -5732,9 +5794,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810457817.jpg",
    "detail": "ふた付きのバケツの中がらせん状の坂道になっていて、入れたトミカが下の出口から次々に出てきます。持ち手が付いているので、トミカを入れたまま持ち運んだり、しまっておいたりするのにも使えます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810186670",
@@ -5746,11 +5808,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810186670.jpg",
    "detail": "箱型のケースを開くと、トミカの整備基地があらわれます。電動ドライバーでねじを回すと仕掛けが動き、名前のとおり4つのアクションが楽しめます。整備士になったつもりで、車の点検や修理のごっこ遊びができます。",
-   "status": "current",
    "power": "motor",
    "battery": "電動ドライバー：単3形アルカリ乾電池 2本（別売）",
    "powerNote": "電動ドライバーのビットが電池で回り、差し込むとターンテーブル・ジャッキ・洗車機・エレベーターが動きます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810938736",
@@ -5762,11 +5824,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810938736.jpg",
    "detail": "テレビ東京系の子ども向けのりもの番組「トミプラワールド のりのりタイムズ」から生まれた、町のあそび場です。道路がえがかれた町でトミカを走らせ、名前のとおり音も楽しめます。箱にはスペシャルトミカつきと書かれています。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形乾電池 2本（別売）",
    "powerNote": "スイッチを押すと、番組の歌やボイスが流れます。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810199823",
@@ -5778,9 +5840,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810199823.jpg",
    "detail": "白と黒のツートンに赤色灯をのせた、おなじみのパトカーです。「はじめてトミカ」は1.5歳から遊べるように、ふつうのトミカより大きく、角を丸く作ったシリーズ。町の安全を守る車を、小さな手でも持ちやすい形にしています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810199854",
@@ -5792,9 +5854,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810199854.jpg",
    "detail": "大きなバケットで土や砂をすくい、ダンプカーに積みこむ建設機械がホイールローダーです。雪国では除雪にも使われます。このトミカは小さな子ども向けに、角を丸く、大きめに作ったシリーズの1台です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810199878",
@@ -5806,9 +5868,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810199878.jpg",
    "detail": "けがをした人や急病の人を、手当てをしながら病院へ運ぶ救急車です。白い車体に赤いラインが目じるし。「はじめてトミカ」は小さな子がにぎりやすい大きさで、角も丸く仕上げてあります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810199847",
@@ -5820,9 +5882,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810199847.jpg",
    "detail": "日産を代表するスポーツカー、GT-Rを小さな子ども向けにした1台です。低くかまえた姿と、丸い4つのテールランプが実車の特徴。角を丸く大きめに作ってあるので、小さな手でもしっかり持って転がせます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810199830",
@@ -5834,9 +5896,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810199830.jpg",
    "detail": "火事の現場にかけつけ、ホースで水をかけて火を消す消防車です。赤い車体は遠くからでもよく目立ちます。小さな子ども向けに大きめに作ってあり、角が丸いので、はじめてのミニカー遊びでも扱いやすい形です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810199861",
@@ -5848,9 +5910,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810199861.jpg",
    "detail": "家庭から出たごみを集めて回る清掃車（ごみ収集車）です。後ろの投入口からごみを入れ、中で押しこんで運びます。毎日の暮らしを支える身近なはたらく車を、角の丸い大きめのボディで再現しています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810228790",
@@ -5862,10 +5924,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810228790.jpg",
    "detail": "スロープやエレベーター、屋上のヘリポートがそろった立体駐車場のあそび場です。広げると大きなパーキングになり、トミカを上の階へ運んだり坂を走らせたりできます。遊んだあとは、たたんで片づけられます。",
-   "status": "current",
    "power": "none",
    "powerNote": "エレベーターやスロープなどは手で動かして遊びます。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810170846",
@@ -5877,9 +5939,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810170846.jpg",
    "detail": "大きな消防車が、ぱかっと開いて消防署に変形します。車庫に消防車のトミカを並べたり、ホースを使って消火ごっこをしたりと、消防のおしごとを体験できます。遊び終わったら消防車の形に戻せます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810176084",
@@ -5891,9 +5953,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810176084.jpg",
    "detail": "タンクローリーの形をした車体を開くと、エネオスのガソリンスタンドがあらわれます。給油機のノズルをトミカに向けて給油ごっこができ、洗車のコーナーもあります。スタンドの店員になりきって遊べるおしごとセットです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810189091",
@@ -5905,9 +5967,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810189091.jpg",
    "detail": "道路やトンネル、信号機、お店などがひとつになった、トミカタウンのセットです。道路パーツをつないで自分だけの街を作れ、トミカが付いているので、すぐに走らせて遊べます。別のトミカタウンを足せば街が広がります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810991106",
@@ -5954,12 +6016,12 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810155546.jpg",
-   "status": "current",
    "detail": "主人公の駆動ライガが変身するグランナーRの車です。赤い車体のボンネットに、ライオンのつめあとのような金色の飾りが付きます。ライトとサウンドのしかけがあり、別売りのガオグランナーレオに乗せて遊ぶこともできます。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810155553",
@@ -5970,12 +6032,12 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810155553.jpg",
-   "status": "current",
    "detail": "駆動クウガが変身するグランナーKのためのコアグランナーです。青と白の車体のボンネットを、ワシのくちばしを思わせる金色のパーツが走ります。相棒は、ジェット機のような姿をしたガオグランナーイーグルです。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135548",
@@ -5986,12 +6048,12 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810135548.jpg",
-   "status": "current",
    "detail": "燃える炎をイメージした、すきとおったオレンジ色のコアグランナーレオです。アニメではグランナーRがこのトミカで「タイプチェンジ」を行い、ロボのレオチータに炎の力を与えます。車体の後ろには炎がゆらめくような形が付いています。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135555",
@@ -6002,12 +6064,12 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810135555.jpg",
-   "status": "current",
    "detail": "風の力を表す、透明な緑色の車体が特徴です。グランナーKがこの1台でタイプチェンジをすると、ロボは風をあやつる「エアロトルネード」の姿に変わります。ボンネットの金色のパーツは、もとのコアグランナーイーグルと同じ形です。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135562",
@@ -6018,12 +6080,12 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810135562.jpg",
-   "status": "current",
    "detail": "岩や大地の力をイメージした、白くすきとおった車体のコアグランナーレオです。グランナーRがこのトミカでタイプチェンジすると、レオチータは大地の力を使う「トルクロック」の姿になります。岩のようにごつごつした表面の形が見どころです。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135579",
@@ -6034,12 +6096,12 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810135579.jpg",
-   "status": "current",
    "detail": "水しぶきのような透明の水色が涼しげな、コアグランナーイーグルのタイプチェンジ用トミカです。アニメではグランナーKが使い、ロボに水の力をさずけます。金色のくちばし形のパーツが、青い車体の上でよく映えます。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810161462",
@@ -6050,12 +6112,12 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810161462.jpg",
-   "status": "current",
    "detail": "黒い車体に金色のラインが走る、サーベルタイガーをイメージしたコアグランナーです。アニメでは、なぞの少年カケルが変身するグランナーXの車として登場します。きばのような銀色の飾りが、前のバンパーの両はしをかざります。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135586",
@@ -6066,12 +6128,12 @@
    "firstSeen": "2008",
    "isCurrent": true,
    "imageURL": "images/4904810135586.jpg",
-   "status": "current",
    "detail": "いなずまを思わせる、すきとおった黄色の車体を持つコアグランナーサーベルです。グランナーXがタイプチェンジに使うトミカで、ロボに雷の力を与えます。車体の後ろが、火花がはじけたような形になっているのが目印です。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810161479",
@@ -6082,12 +6144,12 @@
    "firstSeen": "2008",
    "isCurrent": true,
    "imageURL": "images/4904810161479.jpg",
-   "status": "current",
    "detail": "日産のスポーツカー、GT-Rの姿をしたコアグランナーレオです。赤い車体に金色のもようが入り、フロントガラスには緑色の車名ロゴが浮かびます。アニメではライガが乗りこむ1台で、ライトとサウンドのしかけも備えています。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135425",
@@ -6098,11 +6160,11 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810135425.jpg",
-   "status": "current",
    "detail": "ライオンのガオグランナーレオと、チーターのガオグランナーチータの2体が入ったセットです。2体が「キズナ合体」すると、レオが上半身、チータが足になった赤と黄色のロボが完成します。玩具シリーズの中心になるロボです。",
    "power": "none",
    "powerNote": "本体は電池を使いません。別売りのコアグランナートミカを組み込むと、対応サウンドが鳴ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135432",
@@ -6113,11 +6175,11 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810135432.jpg",
-   "status": "current",
    "detail": "ワシのガオグランナーイーグルと、サメのガオグランナーシャークが合体した青いロボです。乗りこむのはグランナーKの駆動クウガ。手には弓のような形の武器を持ち、赤いレオチータとならんで戦う、もう1体のヒーローロボです。",
    "power": "none",
    "powerNote": "本体は電池を使いません。別売りのコアグランナートミカを組み込むと、対応サウンドが鳴ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135449",
@@ -6128,11 +6190,11 @@
    "firstSeen": "2008",
    "isCurrent": true,
    "imageURL": "images/4904810135449.jpg",
-   "status": "current",
    "detail": "サーベルタイガーのガオグランナーサーベルに、ブラックパンサーとクロウの2機が加わり、3機で合体する黒と金のロボです。グランナーXの熊猫カケルが乗りこみます。背中から四方に広がる金色の大きなパーツが、ほかのロボにない姿を作っています。",
    "power": "none",
    "powerNote": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135197",
@@ -6143,11 +6205,11 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810135197.jpg",
-   "status": "current",
    "detail": "グランナーRの相棒で、ライオンをモチーフにした赤い大型ビークルです。別売りのコアグランナートミカを中に乗せることができ、ガオグランナーチータと合体すればロボのレオチータに変わります。金色のつめの飾りが目を引きます。",
    "power": "none",
    "powerNote": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135203",
@@ -6158,11 +6220,11 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810135203.jpg",
-   "status": "current",
    "detail": "ワシをモチーフにした青いガオグランナーで、大きなつばさを広げたジェット機のような姿をしています。グランナーKこと駆動クウガの相棒で、コアグランナートミカを乗せられます。合体の相手はガオグランナーシャークで、2体でロボのイーグルシャークを作ります。",
    "power": "none",
    "powerNote": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135210",
@@ -6173,10 +6235,10 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810135210.jpg",
-   "status": "current",
    "detail": "背中に大きな砲をのせたバギーのような、黄色いガオグランナーです。モチーフはチーター。ガオグランナーレオと合体するとロボの足になり、アースグランナーレオチータが完成します。型番のGGはガオグランナーに付く記号です。",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135227",
@@ -6187,10 +6249,10 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810135227.jpg",
-   "status": "current",
    "detail": "とがった鼻先にするどい歯が並ぶ、サメの姿をした水色のガオグランナーです。背中には大きな背びれと砲をそなえています。ガオグランナーイーグルと組む相棒で、この2体がキズナ合体したロボがアースグランナーイーグルシャークです。",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810144298",
@@ -6201,10 +6263,10 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810144298.jpg",
-   "status": "current",
    "detail": "赤と白のスーツに、ライオンのたてがみを思わせる金色の飾りが付いたヘルメット。主人公のひとり、駆動ライガが変身したヒーロー「グランナーR」を立体にしたソフビ人形です。ソフビとは、やわらかいソフトビニール製の人形のことです。",
    "power": "none",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810144281",
@@ -6215,10 +6277,10 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810144281.jpg",
-   "status": "current",
    "detail": "青いヒーロー、グランナーKを人形にしたソフビです。変身するのは駆動クウガ。ワシのくちばしのようにとがった金色の飾りを額につけ、青と白のスーツに銀色のブーツをはいています。グランナーRの人形と並べて、双子のヒーローとして飾れます。",
    "power": "none",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135517",
@@ -6229,12 +6291,12 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810135517.jpg",
-   "status": "current",
    "detail": "変身に使う腕輪型のアースブレスと、ハンドル型のアースハンドルをひとまとめにした、なりきり遊びのセットです。透明な青色のコアグランナーイーグルのトミカも付き、ライガやクウガの変身や運転の場面をまねて遊べます。",
    "power": "sound",
    "battery": "アースブレス：単4形アルカリ乾電池 2本（別売）／アースハンドル：単4形アルカリ乾電池 2本（別売）／コアグランナーイーグルトミカ：LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "アースブレスは音と光、アースハンドルは音が出ます。付属のトミカは音が鳴って紋章が光ります。動かすのは手です。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135524",
@@ -6245,12 +6307,12 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810135524.jpg",
-   "status": "current",
    "detail": "アニメでグランナーたちがコアグランナーを運転するときに握るハンドルを、なりきり玩具にしたものです。ハンドルの形から、剣の「ハンドルソード」、銃の「ハンドルガン」へと組みかえられ、形ごとにちがう音が鳴ります。",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "トリガーを押すと、走行音やクラクション音などが鳴ります。変形は手で行います。スイッチで電源の入・切ができます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135494",
@@ -6261,12 +6323,12 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810135494.jpg",
-   "status": "current",
    "detail": "ライガとクウガがグランナーに変身するときに使う、腕に巻くアイテムです。付属のコアグランナーレオトミカ（透明な赤の特別版）をセットし、ホイールを回してレバーを引くと音が鳴ります。別売りのコアグランナーをのせると音が変わります。",
    "power": "sound",
    "battery": "アースブレス：単4形アルカリ乾電池 2本（別売）／コアグランナーレオトミカ：LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "アースブレスは音が鳴ってメーターが光り、付属のトミカは音が鳴って紋章が光ります。動かすのは手です。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810161714",
@@ -6277,12 +6339,12 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810161714.jpg",
-   "status": "current",
    "detail": "ガオグランナーのレオ、イーグル、チータの3体をまとめた大きなセットです。チータはレオと合体すればレオチータに、イーグルと合体すればイーグルチータになるので、2種類のロボを組みかえて楽しめます。",
    "power": "sound",
    "battery": "コアグランナーレオトミカ：LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "電池を使うのは付属のコアグランナーレオトミカです。ボタンを押すと音が鳴り、紋章が光ります。変形は手で行います。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135234",
@@ -6293,11 +6355,11 @@
    "firstSeen": "2010",
    "isCurrent": true,
    "imageURL": "images/4904810135234.jpg",
-   "status": "current",
    "detail": "アニメ「トミカ絆合体 アースグランナー」に登場する、バッファローがモチーフの大型ビークルです。青緑の車体の前に金色のドリルを2本そなえた力強い姿で、ガオグランナーアリゲータと合体するとロボのバッファゲータになります。",
    "power": "none",
    "powerNote": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135418",
@@ -6308,10 +6370,10 @@
    "firstSeen": "2010",
    "isCurrent": true,
    "imageURL": "images/4904810135418.jpg",
-   "status": "current",
    "detail": "ワニをかたどったガオグランナーで、長くのびた口先に金色のきばが並びます。ガオグランナーバッファローの相棒にあたり、2体が「キズナ合体」するとアースグランナーバッファゲータが完成します。青緑と金の色づかいもおそろいです。",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810149149",
@@ -6322,10 +6384,10 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810149149.jpg",
-   "status": "current",
    "detail": "黒と銀のスーツに金色の肩当てをつけたヒーロー「グランナーX」のソフビ人形です。アニメでは熊猫カケルが変身し、はじめはライガたちの前に敵として立ちはだかります。首もとの金色のマフラーのような飾りも立体になっています。",
    "power": "none",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810907725",
@@ -6348,9 +6410,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810399148.jpg",
    "detail": "全日空（ANA）の塗装をまとった、トミカを運べる大きな貨物ジェット機です。機体の中にトミカを積みこんで、空港から空港へ運ぶ空輸ごっこが楽しめます。空ではたらく乗り物として、トミカの世界を広げてくれます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810189503",
@@ -6401,10 +6463,10 @@
    "actionOld": [
     "1rtg35eswehe2"
    ],
-   "status": "current",
    "detailOld": [
     "13px76pjymcwq"
-   ]
+   ],
+   "status": "current"
   },
   {
    "productCode": "4904810088967",
@@ -6887,9 +6949,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810088998.jpg",
    "detail": "カーズ トミカをしまっておける、ふたと取っ手のついた透明なバケツ形の入れ物です。95の数字といなずまのマークが目印。しまった車を下の出口から出して遊べるので、片づけも楽しくなります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810939832",
@@ -7095,8 +7157,8 @@
    "firstSeen": "2102",
    "isCurrent": true,
    "imageURL": "images/4904810166498.jpg",
-   "status": "current",
-   "detail": "ディズニー／ピクサー映画「カーズ」の主人公で、ゼッケン95をつけたレーシングカーです。クルージングタイプは、ラジエーター・スプリングスの町で塗り直してもらった姿で、深みのある赤い車体と白いふちどりのタイヤが目印です。"
+   "detail": "ディズニー／ピクサー映画「カーズ」の主人公で、ゼッケン95をつけたレーシングカーです。クルージングタイプは、ラジエーター・スプリングスの町で塗り直してもらった姿で、深みのある赤い車体と白いふちどりのタイヤが目印です。",
+   "status": "current"
   },
   {
    "productCode": "4904810166504",
@@ -7107,8 +7169,8 @@
    "firstSeen": "2102",
    "isCurrent": true,
    "imageURL": "images/4904810166504.jpg",
-   "status": "current",
-   "detail": "映画「カーズ」で、畑にのんびり集まっているトラクターです。作品の中では牛のような生きものとして描かれ、メーターとマックィーンが夜中におどろかせて引っくり返す場面でおなじみです。大きな後ろのタイヤと、前に立つ煙突を再現しています。"
+   "detail": "映画「カーズ」で、畑にのんびり集まっているトラクターです。作品の中では牛のような生きものとして描かれ、メーターとマックィーンが夜中におどろかせて引っくり返す場面でおなじみです。大きな後ろのタイヤと、前に立つ煙突を再現しています。",
+   "status": "current"
   },
   {
    "productCode": "4904810180630",
@@ -7215,8 +7277,8 @@
    "firstSeen": "2102",
    "isCurrent": true,
    "imageURL": "images/4904810166511.jpg",
-   "status": "current",
-   "detail": "マックィーンの親友、レッカー車のメーターが、まださびていない若いころの姿です。いつもの茶色いさび色ではなく、明るい水色の車体になっています。出っ歯の笑顔と、荷台のけん引クレーンはおなじみのままです。"
+   "detail": "マックィーンの親友、レッカー車のメーターが、まださびていない若いころの姿です。いつもの茶色いさび色ではなく、明るい水色の車体になっています。出っ歯の笑顔と、荷台のけん引クレーンはおなじみのままです。",
+   "status": "current"
   },
   {
    "productCode": "4904810210856",
@@ -7228,9 +7290,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810210856.jpg",
    "detail": "ハンドルを自分の手で動かして、コース上のトミカを運転する気分が味わえるあそび場です。らせん状の坂道など立体的なコースが組みこまれ、上へ下へとトミカを走らせることができます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810949923",
@@ -7279,10 +7341,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810919230.jpg",
    "detail": "らせん状のスロープと中央のエレベーター塔を備えた、大型の立体駐車場ビルです。たくさんのトミカを停めて、上の階から走り下ろす遊びが楽しめます。こちらはトミカの誕生55周年を記念した特別仕様です。",
-   "status": "current",
    "power": "",
    "notice": "メーカー（タカラトミー）が、2025年9月8日にこの商品の自主回収を告知しています。らせんエレベーターで子どもが指をはさむ事故があったためです。お持ちの方は、メーカーのお知らせをご確認ください。",
-   "noticeURL": "https://www.takaratomy.co.jp/support/information/grand0908.html"
+   "noticeURL": "https://www.takaratomy.co.jp/support/information/grand0908.html",
+   "status": "current"
   },
   {
    "productCode": "4904810919247",
@@ -7294,12 +7356,12 @@
    "isCurrent": true,
    "imageURL": "images/4904810919247.jpg",
    "detail": "赤い橋のかかる高速道路をイメージしたあそび場です。コースを長くのばすことができ、名前のとおり2通りの形で遊べます。坂道や駐車場にトミカを走らせて、にぎやかなドライブを楽しめます。",
-   "status": "current",
    "power": "motor",
    "battery": "単2形アルカリ乾電池 2本（別売）",
    "powerSwitch": "both",
    "powerNote": "エスカレーターが電池で動きます。スイッチを切れば、つまみを回して手動でも動かせます。電池がなくても手動で遊べます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810958123",
@@ -7312,9 +7374,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810958123.jpg",
    "detail": "アニメ「びーくるずー」で、いたずら好きのライバルとして登場するグータンと、相棒の車ゴロンのトミカです。ゴロンはいなずまマークをつけたむらさき色の車で、うしろに大きなウイングがあります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810936053",
@@ -7327,9 +7389,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810936053.jpg",
    "detail": "力持ちでのんびりやさしいぞうのパオと、ショベルのついた工事の車ガルンのコンビです。アニメ「びーくるずー」のなかまで、ガルンのショベルを動かして、土をほる工事ごっこが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810942481",
@@ -7341,9 +7403,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810942481.jpg",
    "detail": "動物と乗り物がいっしょに暮らす街をえがくアニメ「びーくるずー」から、のんびり屋のぞうパオと相棒ガルンのコンビです。「あなほりめいじん編」という名前がついた、通常版とは別の仕様のトミカです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810958116",
@@ -7356,9 +7418,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810958116.jpg",
    "detail": "ぞうのパオと相棒ガルンの、アニメ「のりものスター編」に合わせた仕様です。土をすくうバケットが動かせるので、パオといっしょに現場ではたらく場面を手もとで再現できます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810936046",
@@ -7371,9 +7433,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810936046.jpg",
    "detail": "ピンク色のうさぎミミィと、白い車体にピンクのラインが入った救急車のキュルンです。赤い大きなリボンと星のマークがかわいらしい1台で、アニメ「びーくるずー」のなかまとしてそろえられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810942474",
@@ -7385,9 +7447,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810942474.jpg",
    "detail": "しっかり者のうさぎミミィと、相棒の車キュルン。アニメ「びーくるずー」のなかよしコンビを、「おかしのくに編」の名前がついた仕様でトミカにしています。通常版と見くらべて集める楽しみがあります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810958109",
@@ -7400,9 +7462,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810958109.jpg",
    "detail": "しっかり者のうさぎミミィと相棒キュルンのコンビを、2025年のアニメ「のりものスター編」の姿でトミカにしています。最初に出た通常版とならべて、デザインのちがいを見くらべられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810959625",
@@ -7415,9 +7477,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810959625.jpg",
    "detail": "アニメ「びーくるずー」のなかま、モコと、消防車のファインのコンビです。ファインのはしごは伸び縮みと上げ下げができ、高いところへ助けに向かう場面を作って遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810948988",
@@ -7430,9 +7492,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810948988.jpg",
    "detail": "はしごを伸ばしたり、角度を変えたりできる消防車ファインと、相棒モコのトミカです。こちらはアニメ「のりものスター編」に合わせた仕様で、同じ編のレッツやミミィたちとチームを組めます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810936039",
@@ -7445,9 +7507,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810936039.jpg",
    "detail": "木登りとりんごが大好きな元気なレッサーパンダ、レッツと、足の速い相棒ブルンのコンビです。動物と乗り物がいっしょに暮らす街でパトロールに出かける、アニメ「びーくるずー」のなかまです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810958093",
@@ -7460,9 +7522,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810958093.jpg",
    "detail": "青い帽子をかぶったレッサーパンダのレッツが、白とグレーのパトロールカーの姿をしたブルンに乗っています。「のりものスター編」の仕様で、ブルンの目には星がかがやき、うしろには赤いライトが見えます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810942467",
@@ -7474,9 +7536,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810942467.jpg",
    "detail": "元気なレッサーパンダのレッツと相棒の車ブルンは、アニメ「びーくるずー」でおなじみのコンビです。街を見回るパトロールチームとしての姿を、1台のトミカにまとめています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810936206",
@@ -7488,9 +7550,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810936206.jpg",
    "detail": "びーくるずートミカと、ふつうのトミカをいっしょに走らせて遊ぶことを考えたセットです。「きょうはなにする？」という名前のとおり、その日の遊びを自分で決めて、動物と乗り物の世界を広げられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810933922",
@@ -7502,12 +7564,12 @@
    "isCurrent": true,
    "imageURL": "images/4904810933922.jpg",
    "detail": "アニメ「びーくるずー」のなかま、ゴットンが登場するセットです。名前に「プラレールといっしょ」とあるとおり、プラレールと組み合わせて遊ぶことを考えた商品で、線路の上の遊びにつなげられます。",
-   "status": "current",
    "power": "motor",
    "battery": "ゴットン（動力車）：単3形乾電池 1本（別売）",
    "powerSwitch": "both",
    "powerNote": "ゴットン（動力車）が電池で走ります。スイッチをOFFにすれば、手で押して走らせることもできます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810916598",
@@ -7519,9 +7581,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810916598.jpg",
    "detail": "びーくるずートミカのための基地のようなあそび場です。星のかざりがついた赤い屋根の建物に、ぐるりと回る青いスロープとオレンジ色のタワーが付いています。なかまの車を集めて出動ごっこができます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810193821",
@@ -7533,8 +7595,8 @@
    "firstSeen": "2208",
    "isCurrent": true,
    "imageURL": "images/4904810193821.jpg",
-   "status": "current",
-   "detail": "サッカー日本代表の選手たちが移動に使う、オフィシャルチームバスをモデルにしています。濃い青の車体に「サムライブルー」の文字と日本サッカー協会のエンブレムが入り、荷物室のドアを開け閉めして遊べます。"
+   "detail": "サッカー日本代表の選手たちが移動に使う、オフィシャルチームバスをモデルにしています。濃い青の車体に「サムライブルー」の文字と日本サッカー協会のエンブレムが入り、荷物室のドアを開け閉めして遊べます。",
+   "status": "current"
   },
   {
    "productCode": "4904810934479",
@@ -7624,11 +7686,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810074601.jpg",
    "detail": "電動で回る駐車場を備えた、塔のような警察署です。スロープなどからパトロールカーのトミカを次々に出動させる遊びが楽しめます。屋上にはヘリポートもあり、事件にかけつける警察の拠点を再現できます。",
-   "status": "current",
    "power": "motor",
    "battery": "単2形アルカリ乾電池 2本（別売）",
    "powerNote": "回転駐車場が電池で回ります。サウンドボタンを押すと指令のサウンドが流れます。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810057543",
@@ -7725,10 +7787,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810617150.jpg",
    "detail": "専用コースを速く走るために作られた、レース用のスーパースピードトミカです。トヨタのスポーツカー、GRスープラをもとに、前後に張り出したバンパーを備えます。チームTSRのマシンで、赤と黒の車体が目を引きます。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810617136",
@@ -7740,10 +7802,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810617136.jpg",
    "detail": "日産を代表するスポーツカー、GT-Rをレース仕様に仕立てたスーパースピードトミカです。チーム「シノビ」のマシンで、名前には「翔」の一字が入っています。専用のサーキットで、ほかのマシンと速さを競って遊べます。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810617143",
@@ -7755,10 +7817,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810617143.jpg",
    "detail": "ホンダの走りの象徴、シビック タイプRがベースのレース用トミカです。チーム「ウイング」に所属し、ワシを意味する「イーグル」の名を持ちます。スーパースピードトミカ専用のコースで、スピード感のある走りを楽しめます。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810617167",
@@ -7770,10 +7832,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810617167.jpg",
    "detail": "スバルの四輪駆動スポーツセダン、WRX STIをもとにしたスーパースピードトミカです。チーム「モンスター」の1台で、肉食恐竜ティラノサウルスにちなんだ「ティーレックス」の名が付いています。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810617280",
@@ -7785,10 +7847,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810617280.jpg",
    "detail": "イタリアのランボルギーニが作るスーパーカー、ウラカンの高性能版「ペルフォルマンテ」をもとにしたレース用トミカです。チーム「モンスター」のマシンで、オオカミを意味する「ウルフ」の名を持ちます。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810617174",
@@ -7800,10 +7862,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810617174.jpg",
    "detail": "ランボルギーニ ウラカン ペルフォルマンテを、チーム「シノビ」のレースマシンに仕立てたスーパースピードトミカです。名前には、風の吹くさまを表す「颯」の字が入っています。専用コースで速さを競う遊びに向いた作りです。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810146650",
@@ -7815,10 +7877,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810146650.jpg",
    "detail": "トヨタ GRスープラがベースのスーパースピードトミカで、チーム「ウイング」のマシンです。ハヤブサを意味する「ファルコン」の名のとおり、速さを追い求めたレース仕様の姿をしています。専用のサーキットと合わせて遊べます。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810143031",
@@ -7830,10 +7892,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810143031.jpg",
    "detail": "チームTSRが走らせる、日産 GT-Rベースのスーパースピードトミカです。名前の最後に付くギリシャ文字は「シグマ」と読みます。専用コースを速く走ることをめざした、レース用の作りが特長です。",
-   "status": "current",
    "power": "none",
    "powerNote": "NFCチップ内蔵ですが、車本体に電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810915409",
@@ -7893,8 +7955,8 @@
    "firstSeen": "2002",
    "isCurrent": true,
    "imageURL": "images/4904810148401.jpg",
-   "status": "current",
-   "detail": "フェラーリが1976年に送り出したスーパーカーです。平たい形の12気筒エンジンを座席の後ろに積み、スーパーカーブームの主役の1台になりました。タカラトミーモールだけの黒い車体で、ライトの出し入れとカウルの開閉ができます。"
+   "detail": "フェラーリが1976年に送り出したスーパーカーです。平たい形の12気筒エンジンを座席の後ろに積み、スーパーカーブームの主役の1台になりました。タカラトミーモールだけの黒い車体で、ライトの出し入れとカウルの開閉ができます。",
+   "status": "current"
   },
   {
    "productCode": "4904810170754",
@@ -7905,8 +7967,8 @@
    "firstSeen": "2102",
    "isCurrent": true,
    "imageURL": "images/4904810170754.jpg",
-   "status": "current",
-   "detail": "ランボルギーニを代表するスーパーカー3台をまとめた、タカラトミーモールのオリジナルセットです。黒いカウンタック、紫のディアブロ、白いガヤルドと、生まれた年代のちがう3車種を並べて見くらべられます。"
+   "detail": "ランボルギーニを代表するスーパーカー3台をまとめた、タカラトミーモールのオリジナルセットです。黒いカウンタック、紫のディアブロ、白いガヤルドと、生まれた年代のちがう3車種を並べて見くらべられます。",
+   "status": "current"
   },
   {
    "productCode": "4904810298250",
@@ -7918,8 +7980,8 @@
    "firstSeen": "2208",
    "isCurrent": true,
    "imageURL": "images/4904810298250.jpg",
-   "status": "current",
-   "detail": "初代インプレッサの2ドアクーペをもとに、スバルのモータースポーツ部門STiが仕上げた高性能モデルです。水平対向ターボと四輪駆動で、ラリーゆずりの走りを街でも味わえました。こちらはタカラトミーモールだけの白い車体です。"
+   "detail": "初代インプレッサの2ドアクーペをもとに、スバルのモータースポーツ部門STiが仕上げた高性能モデルです。水平対向ターボと四輪駆動で、ラリーゆずりの走りを街でも味わえました。こちらはタカラトミーモールだけの白い車体です。",
+   "status": "current"
   },
   {
    "productCode": "4904810072041",
@@ -7956,8 +8018,8 @@
    "firstSeen": "2002",
    "isCurrent": true,
    "imageURL": "images/4904810148432.jpg",
-   "status": "current",
-   "detail": "「ビートル」の愛称で世界中に親しまれたドイツの大衆車です。丸い車体の後ろに空冷エンジンを積み、長い年月で2000万台以上が作られました。タカラトミーモールのオリジナルで、落ち着いた青緑色の車体です。"
+   "detail": "「ビートル」の愛称で世界中に親しまれたドイツの大衆車です。丸い車体の後ろに空冷エンジンを積み、長い年月で2000万台以上が作られました。タカラトミーモールのオリジナルで、落ち着いた青緑色の車体です。",
+   "status": "current"
   },
   {
    "productCode": "4904810148388",
@@ -7969,8 +8031,8 @@
    "firstSeen": "2101",
    "isCurrent": true,
    "imageURL": "images/4904810148388.jpg",
-   "status": "current",
-   "detail": "ホンダのタイプRの歴史は、1992年に登場したNSXタイプRから始まりました。アルミ製の軽い車体をさらに軽くし、サーキットでの速さを追い求めたモデルです。タカラトミーモールだけの仕様は、黄色い車体に黒い屋根の組み合わせです。"
+   "detail": "ホンダのタイプRの歴史は、1992年に登場したNSXタイプRから始まりました。アルミ製の軽い車体をさらに軽くし、サーキットでの速さを追い求めたモデルです。タカラトミーモールだけの仕様は、黄色い車体に黒い屋根の組み合わせです。",
+   "status": "current"
   },
   {
    "productCode": "4904810912705",
@@ -7994,8 +8056,8 @@
    "firstSeen": "2108",
    "isCurrent": true,
    "imageURL": "images/4904810179214.jpg",
-   "status": "current",
-   "detail": "高回転まで回るエンジンと軽い車体で、前輪駆動スポーツの名作といわれる初代インテグラ タイプRです。白のイメージが強い車を、タカラトミーモールのオリジナルとして赤い車体で仕上げ、左右のドアも開くようにしています。"
+   "detail": "高回転まで回るエンジンと軽い車体で、前輪駆動スポーツの名作といわれる初代インテグラ タイプRです。白のイメージが強い車を、タカラトミーモールのオリジナルとして赤い車体で仕上げ、左右のドアも開くようにしています。",
+   "status": "current"
   },
   {
    "productCode": "4904810176039",
@@ -8007,8 +8069,8 @@
    "firstSeen": "2209",
    "isCurrent": true,
    "imageURL": "images/4904810176039.jpg",
-   "status": "current",
-   "detail": "レースに出るための条件を満たす目的で、1973年に作られた特別な911です。軽い車体と、アヒルの尾のように跳ね上がった「ダックテール」が目印。タカラトミーモールのオリジナルで、黄色い車体の横に黒い「カレラ」の文字が入ります。"
+   "detail": "レースに出るための条件を満たす目的で、1973年に作られた特別な911です。軽い車体と、アヒルの尾のように跳ね上がった「ダックテール」が目印。タカラトミーモールのオリジナルで、黄色い車体の横に黒い「カレラ」の文字が入ります。",
+   "status": "current"
   },
   {
    "productCode": "4904810912729",
@@ -8045,8 +8107,8 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810148425.jpg",
-   "status": "current",
-   "detail": "初代フェアレディZ（S30型）は1969年に登場しました。長い鼻先と流れるような屋根の形で、日本だけでなくアメリカでも大人気になった車です。タカラトミーモールのオリジナルで、オレンジの車体に黒いボンネット。そのボンネットを開けられます。"
+   "detail": "初代フェアレディZ（S30型）は1969年に登場しました。長い鼻先と流れるような屋根の形で、日本だけでなくアメリカでも大人気になった車です。タカラトミーモールのオリジナルで、オレンジの車体に黒いボンネット。そのボンネットを開けられます。",
+   "status": "current"
   },
   {
    "productCode": "4904810170716",
@@ -8058,8 +8120,8 @@
    "firstSeen": "2011",
    "isCurrent": true,
    "imageURL": "images/4904810170716.jpg",
-   "status": "current",
-   "detail": "1989年に登場した4代目フェアレディZです。V6ツインターボは国産車で初めて280馬力に届き、その後長く続いた馬力の上限のきっかけになりました。タカラトミーモールだけの黒に近い深い色の車体で、サスペンションが動きます。"
+   "detail": "1989年に登場した4代目フェアレディZです。V6ツインターボは国産車で初めて280馬力に届き、その後長く続いた馬力の上限のきっかけになりました。タカラトミーモールだけの黒に近い深い色の車体で、サスペンションが動きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810170747",
@@ -8071,8 +8133,8 @@
    "firstSeen": "2102",
    "isCurrent": true,
    "imageURL": "images/4904810170747.jpg",
-   "status": "current",
-   "detail": "流れるような低い車体で「スーパーカーの元祖」とも呼ばれるランボルギーニ ミウラ。その姿を大きめのサイズで作ったトミカプレミアムRSの、タカラトミーモールだけの黄色い仕様です。前のカウルと後ろのカウルが、それぞれ開きます。"
+   "detail": "流れるような低い車体で「スーパーカーの元祖」とも呼ばれるランボルギーニ ミウラ。その姿を大きめのサイズで作ったトミカプレミアムRSの、タカラトミーモールだけの黄色い仕様です。前のカウルと後ろのカウルが、それぞれ開きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810098737",
@@ -8160,8 +8222,8 @@
    "firstSeen": "2203",
    "isCurrent": true,
    "imageURL": "images/4904810212294.jpg",
-   "status": "current",
-   "detail": "シルビアの顔とワンエイティの車体を組み合わせた、走り好きの間で生まれた車です。名前も2台の呼び名を合わせたもの。タカラトミーモールのオリジナルは、紫色の車体に黒いホイールという組み合わせで、ドアを左右とも開けられます。"
+   "detail": "シルビアの顔とワンエイティの車体を組み合わせた、走り好きの間で生まれた車です。名前も2台の呼び名を合わせたもの。タカラトミーモールのオリジナルは、紫色の車体に黒いホイールという組み合わせで、ドアを左右とも開けられます。",
+   "status": "current"
   },
   {
    "productCode": "4904810221647",
@@ -8173,8 +8235,8 @@
    "firstSeen": "2205",
    "isCurrent": true,
    "imageURL": "images/4904810221647.jpg",
-   "status": "current",
-   "detail": "ロータリーエンジンを積むマツダのスポーツカー、2代目RX-7です。低い鼻先に収まるライトは、このトミカでも起こしたり収めたりできます。タカラトミーモールのオリジナルで、赤い車体に銀色のホイールを合わせています。"
+   "detail": "ロータリーエンジンを積むマツダのスポーツカー、2代目RX-7です。低い鼻先に収まるライトは、このトミカでも起こしたり収めたりできます。タカラトミーモールのオリジナルで、赤い車体に銀色のホイールを合わせています。",
+   "status": "current"
   },
   {
    "productCode": "4904810912712",
@@ -8199,12 +8261,12 @@
    "detail": "何層もの駐車場とらせん状のスロープを備えた、トミカの立体駐車場ビルです。たくさんのトミカを停めたり、上の階から走り下ろしたりして遊べます。屋上にはヘリポートがあり、街の中心に置きたくなる建物です。",
    "releaseDate": "2020年10月",
    "firstSeen": "2010",
-   "status": "current",
    "power": "motor",
    "battery": "単2形アルカリ乾電池 2本（別売）",
    "powerSwitch": "both",
    "powerNote": "エレベーターが電池で回ります。スイッチで電動と手動を切り替えでき、電池がなくても手動で遊べます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810915393",
@@ -8387,10 +8449,10 @@
    "actionOld": [
     "363zq787xgv09"
    ],
-   "status": "current",
    "detailOld": [
     "21x300teuuevo"
-   ]
+   ],
+   "status": "current"
   },
   {
    "productCode": "4904810908869",
@@ -8440,8 +8502,8 @@
    "firstSeen": "2102",
    "isCurrent": true,
    "imageURL": "images/4904810166733.jpg",
-   "status": "current",
-   "detail": "ミニーマウスをイメージした三輪の車「ドゥービー」の、2021年のホワイトデー向け特別仕様です。チョコレート色のお店をかたどった車体に、ピンクのリボンと日よけ、屋根のいちごを組み合わせた、甘い雰囲気の1台です。"
+   "detail": "ミニーマウスをイメージした三輪の車「ドゥービー」の、2021年のホワイトデー向け特別仕様です。チョコレート色のお店をかたどった車体に、ピンクのリボンと日よけ、屋根のいちごを組み合わせた、甘い雰囲気の1台です。",
+   "status": "current"
   },
   {
    "productCode": "4904810229049",
@@ -8591,10 +8653,10 @@
    "actionOld": [
     "9jt8uuyzsfy1"
    ],
-   "status": "current",
    "detailOld": [
     "4gwq3zeo9lh4"
-   ]
+   ],
+   "status": "current"
   },
   {
    "productCode": "4904810996767",
@@ -8606,9 +8668,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810996767.jpg",
    "detail": "のりもの番組「トミプラワールド のりのりタイムズ」のロゴを荷台に大きく入れた、赤と白のトラックです。番組のスタジオを思わせる名前のとおり、番組の世界をトミカで楽しめる1台です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810908753",
@@ -8620,9 +8682,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810908753.jpg",
    "detail": "12月1日からクリスマスまで、毎日ひとつずつ窓を開けていくカレンダー型のセットです。開けるたびにトミカの世界を広げる品が出てきて、クリスマスを待つ毎日が楽しみになります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810937982",
@@ -8634,9 +8696,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810937982.jpg",
    "detail": "クリスマスまでの日々を、小さな窓を1日ひとつ開けながら数えていく、2024年版のアドベントカレンダーです。何が出てくるかは開けるまでのお楽しみで、出てきた品でトミカあそびがにぎやかになっていきます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810991861",
@@ -8648,9 +8710,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810991861.jpg",
    "detail": "箱がトラックの形をした、2025年版のアドベントカレンダーです。日付の入った窓を毎日ひとつずつ開けると、クリスマス気分を高める品が出てきます。箱の前を開くとあそび用のマップが広がり、トミカを走らせて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810189121",
@@ -8662,9 +8724,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810189121.jpg",
    "detail": "クリスマスを指折り数えて待つための、2026年版のカレンダーです。12月に入ったら毎日ひとつずつ窓を開け、中の品を取り出していきます。サンタクロースやツリーなど、クリスマスらしい飾りでトミカの街を彩れます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810062387",
@@ -8679,9 +8741,9 @@
    "actionOld": [
     "1jx03ymg8z348"
    ],
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810064053",
@@ -8693,10 +8755,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810064053.jpg",
    "detail": "前に銀色のドリルを2本そなえた、クロスレスキューの大型ビークルです。手で転がすとドリルが回り、トミカを最大5台までしまって発車させられます。XR01のドラゴンと合体させる遊びもできます。",
-   "status": "current",
    "power": "none",
    "powerNote": "ドリルは、手で転がすのに合わせて回ります。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810062059",
@@ -8709,9 +8771,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810062059.jpg",
    "detail": "荷台に大きなライトをいくつも備えた、照明車タイプのクロスレスキュー車両です。ライトを支える照明装置を動かせるので、夜の災害現場を明るく照らし、仲間の救助を助ける役を演じられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810062318",
@@ -8724,9 +8786,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810062318.jpg",
    "detail": "「トミカ クロスレスキュー」シリーズの、ヘリコプターの形をしたトミカです。ローターを指で回せるほか、左側のドアが開きます。地上のレスキュー車両とならべると、空と陸の両方から現場へ向かう出動シーンになります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810062042",
@@ -8739,9 +8801,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810062042.jpg",
    "detail": "けが人を運ぶ救急車タイプのクロスレスキュー車両です。傷病者をのせる部屋が左右に広がるしくみがあり、現場で車内を広くして、おおぜいの手当てにあたるようすを再現できます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810062004",
@@ -8754,9 +8816,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810062004.jpg",
    "detail": "くさびのようにとがった形をした、クロスレスキューの赤いマシンです。左右のウイングを開くことができ、閉じた姿と広げた姿の両方を楽しめます。車体には03の番号が入っています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810062479",
@@ -8776,12 +8838,12 @@
    "actionOld": [
     "1aw68lv1g5ke3"
    ],
-   "status": "current",
    "detailOld": [
     "2ul6c9eon6a46"
    ],
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810062486",
@@ -8794,9 +8856,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810062486.jpg",
    "detail": "レスキュー隊の2つのチーム、ドラゴンとタイガーの名がついたトミカのセットです。はしごを伸ばして向きを変えたり、ブームやアームを開いたりできる車が入っていて、救助の場面を手元でつくれます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810064046",
@@ -8808,10 +8870,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810064046.jpg",
    "detail": "大型ビークルのドラゴンとタイガーが両方そろうセットです。2台を合体させると「ハイパークロスレスキュー」になり、中にしまったトミカを次々に発車させる遊びがいっそう広がります。",
-   "status": "current",
    "power": "none",
    "powerNote": "ドリルは、手で転がすのに合わせて回ります。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810061984",
@@ -8824,9 +8886,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810061984.jpg",
    "detail": "金色のキャノピー（運転席のおおい）が目をひく、スポーツカー型のクロスレスキュー車両です。キャノピーを回すことができ、赤い車体には04の番号とチームのマークが入っています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810229124",
@@ -8838,10 +8900,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810229124.jpg",
    "detail": "ANAのジェット旅客機からロボットに変形する、ジョブレイバーの大型モデルです。車が中心のシリーズのなかで、空を飛ぶ乗り物がもとになっているのが特徴で、旅客機がスカイブレイバーに姿を変えます。",
-   "status": "current",
    "power": "none",
    "powerNote": "乾電池は使いません。上部のボタンを押すと、格納したコンテナやアーマートミカが発射されます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229131",
@@ -8853,9 +8915,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229131.jpg",
    "detail": "全国の警察で使われているトヨタ クラウンのパトロールカーから変形します。白と黒のパトカーがアーマーになり、警察のおしごとロボットと合体すると、ポリスブレイバーの完成です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810186236",
@@ -8867,9 +8929,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810186236.jpg",
    "detail": "ジョブレイバーの第1号として登場した、警察のブレイバーです。日産 GT-R のパトロールカーがアーマーに変形し、小さなおしごとロボットと合体します。車とロボット、両方の姿で遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810209256",
@@ -8881,9 +8943,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209256.jpg",
    "detail": "街の消防署でよく見かける形のポンプ消防車が、ロボットになります。ホースで水を送り出して火を消す、消火の主役です。モリタ製の消防車がアーマーに変わり、ファイヤブレイバーに合体します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810914440",
@@ -8895,9 +8957,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810914440.jpg",
    "detail": "消防車メーカーのモリタがつくるMVFは、ポンプ車のはたらきに加えて、バスケットつきのブームで高い所の作業もこなす消防車です。その車体がアーマーになり、ファイヤブレイバーへと特装合体します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810189718",
@@ -8909,9 +8971,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810189718.jpg",
    "detail": "119番の通報でかけつける救急車が、救急のブレイバーに変形します。もとになったハイメディックは、トヨタ ハイエースをベースにした高規格救急車で、全国の消防で使われています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229162",
@@ -8923,9 +8985,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229162.jpg",
    "detail": "ハイメディックは、救急救命士が車内で処置をしやすいように設備を整えたトヨタの救急車です。その救急車がアーマーに変わり、救急の仕事をになうメディブレイバーへと変形します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229186",
@@ -8937,9 +8999,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229186.jpg",
    "detail": "トヨタの救急車ハイメディックから変形するメディブレイバーの、カスタムと名のついた仕様です。救急車の姿で走らせ、ロボットに組みかえて、けが人のもとへ急ぐ物語を楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229193",
@@ -8951,9 +9013,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229193.jpg",
    "detail": "コンビニのセブン-イレブンへ商品を届ける配送トラックが、ロボットに姿を変えます。店と同じマークをつけたトラックがアーマーになり、運ぶ仕事をになうキャリーブレイバーに生まれ変わります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810189732",
@@ -8965,9 +9027,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810189732.jpg",
    "detail": "川崎重工のヘリコプターBK117をもとにした消防ヘリが、ファイヤブレイバーに変形します。消防ヘリは、空からの消火や山での救助にあたる機体です。車ではなくヘリから変形するところが見どころです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810213635",
@@ -8979,9 +9041,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810213635.jpg",
    "detail": "医師と看護師をのせて現場へ飛ぶドクターヘリが、救急のロボット、メディブレイバーに変形します。もとになっているのは川崎重工のBK117で、日本各地のドクターヘリで使われている機種です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810189725",
@@ -8993,9 +9055,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810189725.jpg",
    "detail": "交通の取りしまりで活躍する白バイが、ポリスブレイバーに変形します。もとになっているのはホンダの大型バイクVFRで、バイクの姿からロボットへ組みかえる、車とはひと味ちがう変形が楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810207122",
@@ -9007,9 +9069,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810207122.jpg",
    "detail": "宅急便でおなじみ、ヤマト運輸の集配トラックがもとになっています。クロネコのマークをつけたトラックがアーマーに変形し、荷物を届ける仕事のロボット、キャリーブレイバーとして活躍します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810207047",
@@ -9021,9 +9083,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810207047.jpg",
    "detail": "パンダのマークで知られるサカイ引越センターの引越トラックが、キャリーブレイバーに変形します。家具や荷物を運ぶ頼もしいトラックの姿と、ロボットの姿の両方で遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810206941",
@@ -9035,9 +9097,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810206941.jpg",
    "detail": "コマツのPC200は、土を掘ったり積みこんだりする油圧ショベルで、工事現場でよく見かける定番の機種です。そのショベルが、建設の仕事をになうビルドブレイバーに変形します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810213598",
@@ -9049,9 +9111,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810213598.jpg",
    "detail": "日産のスーパースポーツ、GT-R の覆面パトロールカーから変形するポリスブレイバーです。エターナルの名を持つ1体で、ふだんは目立たない覆面車の姿からロボットへと変わります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810921172",
@@ -9063,9 +9125,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810921172.jpg",
    "detail": "荷台の大きな広告で店を知らせるアドトラックが、フードブレイバーになります。回転ずしのスシローとのコラボレーションで、食べ物の仕事がロボットになるという、シリーズのなかでも変わり種の1体です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229087",
@@ -9077,9 +9139,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229087.jpg",
    "detail": "日産のスポーツカー、フェアレディZの覆面パトロールカーが、NULLの名を持つポリスブレイバーに変形します。長いボンネットの2人乗りスポーツカーが、そのままロボットのよろいになります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810924029",
@@ -9091,9 +9153,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810924029.jpg",
    "detail": "黒と赤の体に金色のたてがみとつめを持つ、ライオンの姿をしたアーマーです。KOBANアーマーの名のとおり、ポリスブレイバーと組み合わせて大型の姿にパワーアップさせる相棒として遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229094",
@@ -9105,9 +9167,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229094.jpg",
    "detail": "交番（KOBAN）の建物から、白と黒の警察犬ワンワンマルに変形するアーマーです。別売りのジョブレイバーと合体させてパワーアップさせることもでき、交番、犬、よろいと、1つで3つの役をこなします。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810921202",
@@ -9119,9 +9181,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810921202.jpg",
    "detail": "パトロールカーと白バイ、同じ警察の乗り物どうしを合体させるセットです。パトロールカーがおしごとロボットと合体してポリスブレイバーになり、さらに白バイを加えるとユナイトポリスブレイバーになります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810945086",
@@ -9133,9 +9195,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810945086.jpg",
    "detail": "日産 GT-R のパトロールカーがアーマーに変形し、警察のおしごとロボット「ジョブロイド」と合体してポリスブレイバーになります。白バイなど、別売りのビークルとの合体にも広がる中心的な1体です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810945093",
@@ -9147,9 +9209,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810945093.jpg",
    "detail": "水を送るポンプと、人をのせて上がるバスケットつきブームの両方を備えた、モリタの消防車がもとになっています。その車体がアーマーに変わり、おしごとロボットと合体して、火事に立ち向かうファイヤブレイバーが完成します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810945130",
@@ -9161,9 +9223,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810945130.jpg",
    "detail": "けがや病気の人を病院へ運ぶトヨタの救急車、ハイメディックのブレイバーです。救急車がアーマーに変形し、おしごとロボットと合体すると、人命を守るメディブレイバーができあがります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810921189",
@@ -9175,9 +9237,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810921189.jpg",
    "detail": "ガソリンスタンドへ燃料を届けるENEOSのタンクローリーが、スタンドブレイバーに変形します。タンクを積んだ大型トラックの姿から、エネルギーを運ぶ仕事のロボットへと組みかえて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944928",
@@ -9189,9 +9251,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944928.jpg",
    "detail": "街で毎日見かけるヤマト運輸の集配トラックから変形する、キャリーブレイバーです。荷物を家まで届けるトラックの姿で走らせたあと、アーマーにしておしごとロボットと合体させられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995098",
@@ -9203,9 +9265,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995098.jpg",
    "detail": "スズキの軽自動車ハスラーのミニパトロールカーから変形します。ミニパトは、細い道にも入りやすい小さなパトカーです。丸いライトの親しみやすい車が、たのもしいポリスブレイバーに変わります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810993834",
@@ -9217,9 +9279,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810993834.jpg",
    "detail": "大きなジェット旅客機がまるごとロボットになる、スカイブレイバーのDXモデルです。ANAの旅客機の姿で空港の場面をつくり、変形させれば空の仕事をになうブレイバーとして活躍させられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810993858",
@@ -9231,9 +9293,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810993858.jpg",
    "detail": "ギガントの名を持つ大型の姿にパワーアップした、ポリスブレイバーZEROのDXセットです。OVER DRIVEの名のとおり、アーマーを重ねてひとまわり大きく力強い姿に組み上げる遊びが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944997",
@@ -9245,9 +9307,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944997.jpg",
    "detail": "大型の姿「ギガント」になったポリスブレイバーエターナルのDXセットです。警察のブレイバーにアーマーを合体させて、ひとまわり大きなロボットに組み上げていく手ごたえを味わえます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810993841",
@@ -9259,9 +9321,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810993841.jpg",
    "detail": "コマツの大型ダンプトラックとブルドーザーが、建設のおしごとロボットと合体してグランドビルドブレイバーになります。鉱山などで活躍する大きな建設機械2台を、1体のロボットに組み上げるセットです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944898",
@@ -9273,9 +9335,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944898.jpg",
    "detail": "名前のとおり、これからジョブレイバーで遊びはじめる人に向けたセットです。消防、警察、救急の3体のロボットがそろい、街を守るチームがこの1箱でできあがります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810945147",
@@ -9287,9 +9349,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810945147.jpg",
    "detail": "悪路を進める消防車レッドサラマンダーと、車体が広がって多くのけが人を手当てできる特殊救急車スーパーアンビュランス。大きな災害で活躍する2台を組み合わせ、ハイパーレスキューブレイバーにするセットです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995494",
@@ -9301,9 +9363,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995494.jpg",
    "detail": "警備にあたる機動隊と、交通の取りしまりをになう交通機動隊。警察のなかでも役目のちがう2つの部隊のポリスブレイバーを、1箱でそろえられるWセットです。2体をならべると、警察の仕事の広さが伝わります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810922001",
@@ -9315,9 +9377,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810922001.jpg",
    "detail": "陸の消防車と、水の上から放水する消防艇を合体させるセットです。消防車から変形したファイヤブレイバーに消防艇のユナイトビークルを重ねて、ユナイトファイヤブレイバーへとパワーアップさせられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810925347",
@@ -9329,9 +9391,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810925347.jpg",
    "detail": "救急車とドクターヘリ、命を救うために走る車と飛ぶヘリが力を合わせるセットです。救急車から変形したメディブレイバーにドクターヘリを合体させて、ユナイトメディブレイバーにできます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995081",
@@ -9343,9 +9405,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995081.jpg",
    "detail": "新しいポリスブレイバーと、大きな白バイのビークル「デカライドアーマー」がそろうDXセットです。白いロボットに車輪や大きな武器を身につけさせて、力強い姿に合体させて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944980",
@@ -9357,9 +9419,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944980.jpg",
    "detail": "アニメに登場する敵役のロボットを商品にしたDXセットです。黒と赤に金をあしらった体に大きな翼を広げた姿で、4枚のカードが武器に変形し、組み合わせを変えて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944911",
@@ -9371,9 +9433,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944911.jpg",
    "detail": "青い大型トレーラーの形をした、ジョブレイバーたちの移動基地です。後ろのスロープからパトロールカーや消防車、救急車を出動させる遊びができ、ビークルを運ぶ基地として活躍します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995500",
@@ -9385,9 +9447,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995500.jpg",
    "detail": "アイスキャンディーのガリガリ君を運ぶ輸送トラックが、アイスブレイバーに変形します。冷たいアイスを届けるトラックという身近な題材のコラボレーションモデルで、車とロボットの両方の姿で遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995487",
@@ -9399,9 +9461,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995487.jpg",
    "detail": "サンリオの人気キャラクター、ハローキティのトラックから変形するキャリーブレイバーです。かわいいキティのトラックと、かっこいいロボットという、意外な組み合わせが楽しい1体です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995517",
@@ -9413,9 +9475,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995517.jpg",
    "detail": "回転ずしのスシローの広告をのせて走るアドトラックが、食の仕事をになうフードブレイバーに変形します。トラックの姿で走らせたあと、アーマーにして合体させる、ジョブレイバーならではの遊びが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810229100",
@@ -9427,9 +9489,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229100.jpg",
    "detail": "消防車から変形するファイヤブレイバーと、消防署から変形する消防龍クロスニクスがそろうセットです。2体を合体させると、ひとまわり大きなギガントファイヤブレイバーになります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229070",
@@ -9441,9 +9503,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229070.jpg",
    "detail": "ポリスブレイバーと、交番から変形する警察犬ワンワンマルを合体させて、大型のギガントポリスブレイバーにできるセットです。車、ロボット、交番、犬と、いくつもの姿に組みかえて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229148",
@@ -9455,9 +9517,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229148.jpg",
    "detail": "背中に大きな翼を広げ、金色のつめを光らせた、黒と赤の大型ロボットです。ポリスブレイバーZEROにアーマーを合体させて組み上げるDXセットで、胸にはきばのような意匠も見えます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810921165",
@@ -9469,9 +9531,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810921165.jpg",
    "detail": "土砂を運ぶダンプトラックと、土を押しならすブルドーザー。工事現場の力持ち2台が合体して、建設の大型ロボット、グランドビルドブレイバーになります。重機らしいどっしりした姿が持ち味です。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810994732",
@@ -9483,9 +9545,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810994732.jpg",
    "detail": "大きな白バイのビークル「デカライドアーマー」に、警察犬ワンワンマルの名がついた商品です。別売りのポリスブレイバーと組み合わせて、いっしょに事件へ向かう相棒として遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810207030",
@@ -9497,9 +9559,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810207030.jpg",
    "detail": "ロボットたちを現場へ運ぶ、白と黒の大型トランスポーターです。車体にはポリスの文字が入り、荷台のデッキを起こしてジョブレイバーを立たせ、そのまま出動させる場面を再現できます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810921196",
@@ -9511,9 +9573,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810921196.jpg",
    "detail": "機動隊と交通機動隊、2種類のポリスブレイバーが入ったセットです。同じ警察でも装備や役目がちがう2体をくらべたり、ならべてチームで出動させたりと、1体だけでは味わえない遊び方ができます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810206934",
@@ -9525,9 +9587,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810206934.jpg",
    "detail": "黒いスポーツカーから変形するポリスブレイバーゼロが主役のセットです。車の姿とロボットの姿の両方で遊べ、ゼロの遊びに必要な物がひとそろいになっています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229216",
@@ -9539,9 +9601,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229216.jpg",
    "detail": "日産を代表する2台のスポーツカー、GT-R とフェアレディZが、それぞれレースブレイバーに変形します。サーキットで競い合うライバルのように、2体をならべて遊べるWセットです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944850",
@@ -9553,9 +9615,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944850.jpg",
    "detail": "メディブレイバーと合体させるためのドクターヘリです。医師をのせて飛ぶヘリコプターの姿で遊べ、別売りの救急車のブレイバーに合体させると、ユナイトメディブレイバーにパワーアップできます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944874",
@@ -9567,9 +9629,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944874.jpg",
    "detail": "海や川の火事で水上から放水する消防艇の形をしたユナイトビークルです。船の姿で遊べるほか、別売りのファイヤブレイバーに重ねて、ユナイトファイヤブレイバーへと合体させられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229117",
@@ -9581,9 +9643,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229117.jpg",
    "detail": "消防署の建物から、赤と白の龍「クロスニクス」に変形するアーマーです。別売りのファイヤブレイバーと合体させてパワーアップさせることもでき、建物、龍、よろいと姿を変えて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944867",
@@ -9595,9 +9657,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944867.jpg",
    "detail": "白バイの形をした、警察のユナイトビークルです。白バイの姿で走らせることができ、別売りのポリスブレイバーに合体させると、機動力を高めた白バイアーマーの姿になります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810189749",
@@ -9609,9 +9671,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810189749.jpg",
    "detail": "警察、消防、救急。街を守る3つの仕事のブレイバーをまとめたセットです。パトロールカー、消防車、救急車から変形し、事件、火事、けが人と、場面に合わせて出動するロボットを選べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810925330",
@@ -9623,9 +9685,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810925330.jpg",
    "detail": "警察のポリスブレイバー、消防のファイヤブレイバー、救急のメディブレイバーが一度にそろいます。スタートダッシュの名のとおり、3つの仕事のロボットで遊びはじめられるDXセットです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810229155",
@@ -9637,9 +9699,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810229155.jpg",
    "detail": "街の安全を守る警察、消防、救急のブレイバーを集めた入門向けのセットです。車の姿でならべて出動させ、現場に着いたらロボットに変形させる、という流れで遊べます。助け合う物語もつくりやすい顔ぶれです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810993759",
@@ -9651,9 +9713,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810993759.jpg",
    "detail": "東京の名所めぐりで親しまれている、はとバスの観光バスがモデルです。黄色い車体でおなじみのバスがアーマーになり、旅の仕事をになうトリップブレイバーへと姿を変えます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810944881",
@@ -9665,9 +9727,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810944881.jpg",
    "detail": "ライジングの名を持つポリスブレイバーZEROと、大きな黒バイのビークル「デカライドアーマー」をまとめたDXセットです。白バイのデカライドアーマーに続く黒バイ版で、ロボットと黒バイを組み合わせて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810993735",
@@ -9679,9 +9741,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810993735.jpg",
    "detail": "JALのジェット旅客機が、空の仕事をになうスカイブレイバーに変形する大型のDXモデルです。飛行機の姿で飛ばすように遊んだあと、ロボットに組みかえる大きな変化を楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810298496",
@@ -9693,9 +9755,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810298496.jpg",
    "detail": "すべり台のように幅の広いスロープから、トミカを何台も並べて走らせられる立体パーキングです。らせん状の坂道もあり、停める、運ぶ、走らせるをくり返し楽しめます。何台も一気にすべり下りるようすは迫力があります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810954002",
@@ -9758,9 +9820,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810098478.jpg",
    "detail": "馬や豚などの動物がくらす牧場を再現した情景セットです。赤い屋根の小屋やサイロ、小川にかかる橋があり、動物を運ぶトラックのトミカを走らせて、牧場のおしごとごっこが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810097631",
@@ -9797,9 +9859,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810061311.jpg",
    "detail": "アーチが3つ連なる、緑色の大きな鉄橋です。両はしの坂道からトミカを上らせて、橋をわたる場面を楽しめます。川や線路をまたぐ情景づくりに使え、トミカも付いています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810217329",
@@ -9822,10 +9884,10 @@
    "firstSeen": "2003",
    "isCurrent": true,
    "imageURL": "images/4904810155522.jpg",
-   "status": "current",
    "detail": "東京観光でおなじみの黄色い「はとバス」の形をした、トミカ用の収納ケースです。屋根に取っ手が付いたカバンになっていて、遊び終わったトミカをしまい、そのまま持ち運べます。お出かけにトミカを連れて行くときにも使えます。",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810613572",
@@ -9835,12 +9897,12 @@
    "isCurrent": true,
    "imageURL": "images/4904810613572.jpg",
    "detail": "バスが街をぐるぐると回る、円い形のタウンセットです。高架の道路や坂道、バス乗り場がひとつにまとまり、バスと一緒にトミカを走らせて遊べます。にぎやかな街のようすを、これひとつで楽しめます。",
-   "status": "current",
    "power": "motor",
    "battery": "バス：単3形アルカリ乾電池 1本（別売）",
    "powerSwitch": "both",
    "powerNote": "付属のバスが電池で走り、スロープベルトも動きます。バスは手で転がしても遊べ、スロープはダイヤルを手で回せます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810916871",
@@ -9852,11 +9914,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810916871.jpg",
    "detail": "手持ちのトミカを本体にセットし、ハンドルやシフトレバーを動かして運転気分を味わえるおもちゃです。ゲーム用のシートを入れ替えると、警察や消防などのおしごとを体験するミッションにも挑戦できます。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 3本（別売）",
    "powerNote": "電池で声や音が鳴り、画面に指示が出ます。ハンドルとシフトレバーは手で操作します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810940968",
@@ -9906,8 +9968,8 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810143253.jpg",
-   "status": "current",
-   "detail": "ジムニーは、軽自動車でありながら本格的な四輪駆動の仕組みを持つスズキの人気車です。山道や雪道に強く、仕事にも遊びにも使われます。トミカショップだけの色で、からし色の車体に白い屋根を組み合わせています。"
+   "detail": "ジムニーは、軽自動車でありながら本格的な四輪駆動の仕組みを持つスズキの人気車です。山道や雪道に強く、仕事にも遊びにも使われます。トミカショップだけの色で、からし色の車体に白い屋根を組み合わせています。",
+   "status": "current"
   },
   {
    "productCode": "4904810908180",
@@ -9931,8 +9993,8 @@
    "firstSeen": "2202",
    "isCurrent": true,
    "imageURL": "images/4904810212256.jpg",
-   "status": "current",
-   "detail": "WRX S4は、水平対向ターボエンジンと四輪駆動を組み合わせたスバルのスポーツセダンです。「STI Sport #」は2020年に500台だけ売られた特別仕様車。トミカショップのオリジナルで、赤い車体に黒いホイールを合わせています。"
+   "detail": "WRX S4は、水平対向ターボエンジンと四輪駆動を組み合わせたスバルのスポーツセダンです。「STI Sport #」は2020年に500台だけ売られた特別仕様車。トミカショップのオリジナルで、赤い車体に黒いホイールを合わせています。",
+   "status": "current"
   },
   {
    "productCode": "4904810296188",
@@ -9943,8 +10005,8 @@
    "firstSeen": "2112",
    "isCurrent": true,
    "imageURL": "images/4904810296188.jpg",
-   "status": "current",
-   "detail": "医師や看護師を現場へ運ぶ「ドクターカー」に、スバルのワゴン車レヴォーグを仕立てたトミカショップのオリジナルです。白い車体に赤い警光灯をのせ、横には英語の大きな文字と赤いラインが描かれています。"
+   "detail": "医師や看護師を現場へ運ぶ「ドクターカー」に、スバルのワゴン車レヴォーグを仕立てたトミカショップのオリジナルです。白い車体に赤い警光灯をのせ、横には英語の大きな文字と赤いラインが描かれています。",
+   "status": "current"
   },
   {
    "productCode": "4904810171287",
@@ -9955,8 +10017,8 @@
    "firstSeen": "2012",
    "isCurrent": true,
    "imageURL": "images/4904810171287.jpg",
-   "status": "current",
-   "detail": "荷台に赤い屋根のラーメン屋台をのせた小さなトラックで、トミカショップだけのオリジナル品です。看板には「元祖 とみから〜めん」の文字。屋台の中に並ぶ道具まで作られていて、ながめて楽しい1台です。"
+   "detail": "荷台に赤い屋根のラーメン屋台をのせた小さなトラックで、トミカショップだけのオリジナル品です。看板には「元祖 とみから〜めん」の文字。屋台の中に並ぶ道具まで作られていて、ながめて楽しい1台です。",
+   "status": "current"
   },
   {
    "productCode": "4904810994039",
@@ -9980,8 +10042,8 @@
    "firstSeen": "2212",
    "isCurrent": true,
    "imageURL": "images/4904810225430.jpg",
-   "status": "current",
-   "detail": "トミカの街「トミカタウン」を走るタクシーをイメージした、トミカショップのオリジナルです。白いワゴン車の屋根に黄色い行灯をのせ、車体の横には赤い市松模様。サスペンションも付いた、街あそび向きの1台です。"
+   "detail": "トミカの街「トミカタウン」を走るタクシーをイメージした、トミカショップのオリジナルです。白いワゴン車の屋根に黄色い行灯をのせ、車体の横には赤い市松模様。サスペンションも付いた、街あそび向きの1台です。",
+   "status": "current"
   },
   {
    "productCode": "4904810225386",
@@ -9993,8 +10055,8 @@
    "firstSeen": "2208",
    "isCurrent": true,
    "imageURL": "images/4904810225386.jpg",
-   "status": "current",
-   "detail": "災害の現場で、消防の無線がとぎれないように電波を中継する車をイメージした、トミカショップのオリジナルです。赤いワゴン車の屋根に白いアンテナをのせ、このアンテナを動かせます。横には「消防本部」の文字が入ります。"
+   "detail": "災害の現場で、消防の無線がとぎれないように電波を中継する車をイメージした、トミカショップのオリジナルです。赤いワゴン車の屋根に白いアンテナをのせ、このアンテナを動かせます。横には「消防本部」の文字が入ります。",
+   "status": "current"
   },
   {
    "productCode": "4904810940975",
@@ -10019,8 +10081,8 @@
    "firstSeen": "2110",
    "isCurrent": true,
    "imageURL": "images/4904810193685.jpg",
-   "status": "current",
-   "detail": "日本の名車として名高い、1960年代生まれのトヨタ 2000GTを、トミカショップだけのピンク色で仕上げた1台です。実車のイメージとはちがうやさしい色で、ドアにはショップのロゴ入り。左右のドアを開け閉めして遊べます。"
+   "detail": "日本の名車として名高い、1960年代生まれのトヨタ 2000GTを、トミカショップだけのピンク色で仕上げた1台です。実車のイメージとはちがうやさしい色で、ドアにはショップのロゴ入り。左右のドアを開け閉めして遊べます。",
+   "status": "current"
   },
   {
    "productCode": "4904810905110",
@@ -10048,10 +10110,10 @@
    "actionOld": [
     "9jt8uuyzsfy1"
    ],
-   "status": "current",
    "detailOld": [
     "3c3pv2hf1chtq"
-   ]
+   ],
+   "status": "current"
   },
   {
    "productCode": "4904810908272",
@@ -10088,8 +10150,8 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810143260.jpg",
-   "status": "current",
-   "detail": "スポーツカーのトヨタ86を、ヨーロッパの消防で使う指揮車に見立てたトミカショップのオリジナルです。深い赤の車体に青い警光灯をのせ、ドアには外国語の文字が入ります。そのドアは左右とも開けられます。"
+   "detail": "スポーツカーのトヨタ86を、ヨーロッパの消防で使う指揮車に見立てたトミカショップのオリジナルです。深い赤の車体に青い警光灯をのせ、ドアには外国語の文字が入ります。そのドアは左右とも開けられます。",
+   "status": "current"
   },
   {
    "productCode": "4904810143246",
@@ -10101,8 +10163,8 @@
    "firstSeen": "2002",
    "isCurrent": true,
    "imageURL": "images/4904810143246.jpg",
-   "status": "current",
-   "detail": "前輪駆動のスポーツカーとして知られるシビック タイプRの、2017年に登場したモデルです。2リッターのターボエンジンを積み、大きなリアウイングと3本出しのマフラーが特徴。トミカショップのオリジナルで、赤い車体の横にショップのロゴが入ります。"
+   "detail": "前輪駆動のスポーツカーとして知られるシビック タイプRの、2017年に登場したモデルです。2リッターのターボエンジンを積み、大きなリアウイングと3本出しのマフラーが特徴。トミカショップのオリジナルで、赤い車体の横にショップのロゴが入ります。",
+   "status": "current"
   },
   {
    "productCode": "4904810221630",
@@ -10114,8 +10176,8 @@
    "firstSeen": "2206",
    "isCurrent": true,
    "imageURL": "images/4904810221630.jpg",
-   "status": "current",
-   "detail": "ジョン・クーパー・ワークスは、ミニの中でもいちばん走りを重視したモデルです。名前は、昔のミニをレースで活躍させた技術者ジョン・クーパーから。トミカショップのオリジナルで、赤い車体に白い屋根と白いラインが入ります。"
+   "detail": "ジョン・クーパー・ワークスは、ミニの中でもいちばん走りを重視したモデルです。名前は、昔のミニをレースで活躍させた技術者ジョン・クーパーから。トミカショップのオリジナルで、赤い車体に白い屋根と白いラインが入ります。",
+   "status": "current"
   },
   {
    "productCode": "4904810225447",
@@ -10139,8 +10201,8 @@
    "firstSeen": "2106",
    "isCurrent": true,
    "imageURL": "images/4904810179122.jpg",
-   "status": "current",
-   "detail": "1996年に登場したランサーエボリューションⅣを、火事の現場で指示を出す消防指揮車に仕立てたトミカショップのオリジナルです。真っ赤な車体に白い帯と「消防本部」の文字が入り、屋根には赤い警光灯がのります。"
+   "detail": "1996年に登場したランサーエボリューションⅣを、火事の現場で指示を出す消防指揮車に仕立てたトミカショップのオリジナルです。真っ赤な車体に白い帯と「消防本部」の文字が入り、屋根には赤い警光灯がのります。",
+   "status": "current"
   },
   {
    "productCode": "4904810143277",
@@ -10151,8 +10213,8 @@
    "firstSeen": "2008",
    "isCurrent": true,
    "imageURL": "images/4904810143277.jpg",
-   "status": "current",
-   "detail": "エアロスターは、三菱ふそうが作る大型の路線バスです。街でよく見かける形のバスを、トミカショップのオリジナルデザインにしました。青と銀の車体に黄緑のラインが入り、行き先表示にも「トミカショップ」と書かれています。"
+   "detail": "エアロスターは、三菱ふそうが作る大型の路線バスです。街でよく見かける形のバスを、トミカショップのオリジナルデザインにしました。青と銀の車体に黄緑のラインが入り、行き先表示にも「トミカショップ」と書かれています。",
+   "status": "current"
   },
   {
    "productCode": "4904810169611",
@@ -10163,8 +10225,8 @@
    "firstSeen": "2102",
    "isCurrent": true,
    "imageURL": "images/4904810169611.jpg",
-   "status": "current",
-   "detail": "1988年に登場した5代目シルビア（S13型）を、白と黒のパトロールカーに仕立てたトミカショップのオリジナルです。屋根に赤い警光灯をのせ、ドアには「警視庁」の文字。後ろの窓のあたりにショップのロゴが入っています。"
+   "detail": "1988年に登場した5代目シルビア（S13型）を、白と黒のパトロールカーに仕立てたトミカショップのオリジナルです。屋根に赤い警光灯をのせ、ドアには「警視庁」の文字。後ろの窓のあたりにショップのロゴが入っています。",
+   "status": "current"
   },
   {
    "productCode": "4904810940951",
@@ -10189,11 +10251,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810154655.jpg",
    "detail": "スーパースピードトミカを走らせる、2車線のサーキットです。手元のアクセルで速さを加減しながら、相手のマシンと順位を競います。レースのようすを伝える実況サウンドが、勝負を盛り上げます。",
-   "status": "current",
    "power": "sound",
    "battery": "デジタルラップカウンター：単3形アルカリ乾電池 3本（別売）",
    "powerNote": "電池はデジタルラップカウンターの実況の音・光・表示に使います。トミカはアクセルボタンを連打して走らせます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810078005",
@@ -10218,9 +10280,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810228820.jpg",
    "detail": "ファミリーレストランの「ガスト」を再現した、トミカタウンの建物です。お店に車で乗りつけて食事に行く場面を演じられ、トミカが付いています。道路パーツでほかの建物とつなげば、街がにぎやかになります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810913337",
@@ -10232,10 +10294,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810913337.jpg",
    "detail": "日産の車をあつかうカーディーラー（販売店）を、街の一角に建てられるセットです。ショールームにトミカを飾ったり、お客さんに車を引きわたす場面を演じたりして遊べます。トミカが付いているので、すぐにお店を開けます。",
-   "status": "current",
    "power": "none",
    "powerNote": "ターンテーブルは、ダイヤルを手で回して動かします。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209621",
@@ -10259,9 +10321,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810913207.jpg",
    "detail": "道路工事のようすを再現できるセットです。工事現場の雰囲気を出す情景パーツとトミカが付いていて、工事中の道路の場面を作って遊べます。街の道路に置くと、はたらく車の出番が増えます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810948926",
@@ -10273,9 +10335,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810948926.jpg",
    "detail": "子どもたちが通う保育園を、トミカタウンの街に加えられるセットです。ほいくえんバスのトミカが付いていて、朝のお迎えや帰りの送りの場面を演じて遊べます。身近な場所なので、ごっこ遊びが広がります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810903871",
@@ -10287,9 +10349,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810903871.jpg",
    "detail": "街でおなじみのエネオスのガソリンスタンドを再現した建物です。トミカを給油機の横に停めて、給油ごっこが楽しめます。道路パーツでつなぐと、ドライブの途中に立ち寄る場所として活躍します。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810228783",
@@ -10301,9 +10363,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810228783.jpg",
    "detail": "ツリーやお店のある街に道路と橋を組み合わせて、クリスマスの情景を作れるセットです。サンタクロースの人形とトナカイの形をしたバスが付いていて、プレゼントを届けるごっこ遊びが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810152859",
@@ -10315,11 +10377,11 @@
    "detail": "音と光で列車が来ることを知らせる踏切です。道路の途中に置けば、トミカを踏切の手前で一時停止させる、交通ルールのごっこ遊びができます。街に線路のある風景を加えたいときに役立ちます。",
    "releaseDate": "2021年2月",
    "firstSeen": "2102",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "ボタンを押すと遮断機が下がり、カンカンと音が鳴ってライトが点滅します。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209669",
@@ -10331,9 +10393,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209669.jpg",
    "detail": "コンビニエンスストアのセブン-イレブンが、トミカタウンのお店になりました。店の前に車を停めて買い物に行く場面や、商品を届ける場面を演じられます。トミカが付いていて、街角のごっこ遊びをすぐに始められます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209676",
@@ -10345,10 +10407,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810209676.jpg",
    "detail": "黄色い看板でおなじみの時間貸し駐車場「タイムズ」を再現したセットです。トミカを枠に停めて、入庫から出庫までの流れをまねして遊べます。街の中に置くと、車を停める場所ができて街づくりが進みます。",
-   "status": "current",
    "power": "none",
    "powerNote": "トミカが通るとゲートバーが開閉します。電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810948995",
@@ -10360,11 +10422,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810948995.jpg",
    "detail": "車に乗ったまま注文して受け取る、ドライブスルー付きのハンバーガーショップです。トミカを窓口の前まで進めて、注文や受け取りのやり取りを演じて遊べます。おでかけごっこの途中に寄る場所として使えます。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "注文口にトミカを置いたり屋根のボタンを押したりすると、店員さんやお客さんの声が流れます。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209652",
@@ -10376,10 +10438,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810209652.jpg",
    "detail": "車に乗ったまま通り抜けて洗う、ドライブスルー式の洗車場です。エネオスのセルフ式スタンド「エネジェット」がモデルで、トミカを通して洗車ごっこが楽しめます。ガソリンスタンドの建物と並べると、より本物らしくなります。",
-   "status": "current",
    "power": "none",
    "powerNote": "洗車機が前後に動いて洗車遊びができます。電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209614",
@@ -10391,9 +10453,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209614.jpg",
    "detail": "街の道路ぞいに置けるバス停のセットです。トミカが付いているので、停留所に停めてお客さんの乗り降りを演じる遊びをすぐに始められます。路線バスの走る街を作る最初の一歩になります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810933977",
@@ -10405,9 +10467,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810933977.jpg",
    "detail": "バスを待つ乗客の人形が付いた、バス停のセットです。人形を並べて待たせたり、バスが来たら乗せるまねをしたりと、人の動きのあるごっこ遊びができます。道路パーツにつないで街に置けます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810906629",
@@ -10419,9 +10481,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810906629.jpg",
    "detail": "宅配ピザのチェーン「ピザーラ」のお店を、トミカタウンで再現しています。焼きたてのピザを届けに出発する場面を、付属のトミカを使って演じられます。街のあちこちへ配達に向かわせると、道路あそびに目的が生まれます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810978350",
@@ -10431,9 +10493,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810978350.jpg",
    "detail": "トミカを積んで運べる、青い大型トレーラーです。上下2段の荷台に車を載せる、カートランスポーター（車を運ぶトラック）として遊べます。トミカタウンの道路を走らせれば、街に車を届ける役になります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810228813",
@@ -10445,9 +10507,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810228813.jpg",
    "detail": "ドーナツでおなじみの「ミスタードーナツ」のお店を、街に加えられるセットです。車でドーナツを買いに行く場面を演じたり、ほかのお店と並べて商店街のようにしたりして遊べます。道路パーツで街に組みこめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810086826",
@@ -10459,9 +10521,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810086826.jpg",
    "detail": "宅急便で知られるヤマト運輸の営業所を再現したセットです。トミカと配達員の人形、小物が付いていて、荷物を積みこんで配達に出発するまでの流れを演じて遊べます。街に荷物を届けるおしごとごっこが広がります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810189114",
@@ -10473,10 +10535,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810189114.jpg",
    "detail": "パトロールカーが待機する、大きな警察の基地です。建物の各階に車を停める場所があり、事件の知らせから出動、解決までを演じて遊べます。トミカタウンの道路とつなげて、街を守る拠点にできます。",
-   "status": "current",
    "power": "none",
    "powerNote": "ボタンを押したり、シャッターやつまみを上げたりすると、トミカが出動します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810209638",
@@ -10488,9 +10550,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209638.jpg",
    "detail": "街の安全を見守る交番を再現したセットで、警察官の人形が付いています。交番の前に立たせたり、パトロールカーのトミカと組み合わせたりして、おまわりさんごっこが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810595861",
@@ -10500,11 +10562,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810595861.jpg",
    "detail": "ランプが光る信号機です。交差点に置いて、赤なら止まる、青なら進むという交通ルールを、トミカで遊びながら身につけられます。街の交差点を本物らしくしてくれる、小さな名わき役です。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "車両用と歩行者用の信号が光り、自動で切り替わります。ボタンでも切り替えできます。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810209683",
@@ -10516,9 +10578,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209683.jpg",
    "detail": "消防車や救急車が出動する、消防と救助の基地です。はしごや炎のパーツを使って、燃える建物へかけつけて火を消す場面を演じられます。出動から消火、救助までを、ひと続きのお話として遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810916956",
@@ -10530,9 +10592,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810916956.jpg",
    "detail": "牛丼チェーンの吉野家が、トミカタウンのお店として登場します。車で立ち寄って食事をする場面を、付属のトミカと一緒に演じて遊べます。ほかの飲食店と並べれば、街道ぞいのにぎやかな風景になります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209584",
@@ -10544,9 +10606,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209584.jpg",
    "detail": "回転寿司のチェーン店「スシロー」を再現した建物です。家族で車に乗っておすしを食べに行く場面を、トミカで演じて遊べます。ほかのお店と道路でつなぐと、食事どころの並ぶ通りができあがります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810933533",
@@ -10558,10 +10620,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810933533.jpg",
    "detail": "高速道路の入口や出口にある料金所のセットです。ゲートの前でトミカを止めて、通行料を払うやり取りや、ゲートを通り抜ける場面を演じられます。高速道路のあそび場と組み合わせると雰囲気が出ます。",
-   "status": "current",
    "power": "none",
    "powerNote": "屋根のボタンを押すとバーが上がり、手を離すと下がります。電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810949435",
@@ -10573,9 +10635,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810949435.jpg",
    "detail": "魚や海の生き物に会える水族館を、トミカタウンの街に建てられるセットです。車でおでかけして見学する場面を演じられ、トミカが付いています。遊びに行く場所ができると、ドライブごっこの行き先が増えます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810933984",
@@ -10587,9 +10649,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810933984.jpg",
    "detail": "消防車が出動を待つ消防署のセットで、消防士の人形が付いています。建物は組みかえて形を変えることができ、置く場所に合わせて街に組みこめます。消防車のトミカを車庫に入れて、出動ごっこが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810907183",
@@ -10601,10 +10663,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810907183.jpg",
    "detail": "線路と道路が交わる踏切を、トミカタウンの道路に組みこめるパーツです。踏切の前で一時停止して左右を確かめるという、交通ルールのごっこ遊びができます。列車の通る街の風景づくりに役立ちます。",
-   "status": "current",
    "power": "none",
    "powerNote": "トミカを手で転がして踏切を通すと遮断機が上がります。電池は使いません。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209577",
@@ -10616,9 +10678,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209577.jpg",
    "detail": "踏切、道路をまたぐ陸橋、交差点という、街の道に変化をつける3種類の道路がそろったセットです。基本の道路セットに足すと、立体交差や一時停止のある、より本物らしい街並みを作れます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810209645",
@@ -10630,9 +10692,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810209645.jpg",
    "detail": "手紙や荷物をあつかう郵便局を再現したセットです。付属のトミカで、集めた郵便物を街へ届けに行く場面を演じて遊べます。くらしに身近な建物がひとつ加わると、街がぐっと本物らしくなります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810078081",
@@ -10657,9 +10719,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810955795.jpg",
    "detail": "2階だてバスの形をした大きな車体が、バスの集まるロータリーに変形するあそび場です。バスの形のまま走らせても、広げて街の一部にしても遊べます。ロータリーを走らせるトミカも付いています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810996514",
@@ -10671,9 +10733,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810996514.jpg",
    "detail": "はしご車の形をした大きな車が、広げるとトミカで遊べる建物に変形します。車の姿で出動させてから、現場で基地に早変わりさせる遊び方ができます。いっしょに遊べるトミカが付いています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810996521",
@@ -10685,9 +10747,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810996521.jpg",
    "detail": "ショベルカーがそのまま街の一部に変形する、ビークルタウンのひとつです。はたらく車として動かす遊びと、広げて情景にする遊びの両方を楽しめます。付属のトミカと一緒に遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810996507",
@@ -10699,9 +10761,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810996507.jpg",
    "detail": "パトロールカーの形をした大きな車体を開くと、トミカで遊べる街の建物になります。車の形と、広げた街の形の両方で遊べるのが、ビークルタウンの面白さです。トミカが付いたセットです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "8000000207371",
@@ -10713,11 +10775,11 @@
    "isCurrent": true,
    "imageURL": "images/8000000207371.jpg",
    "detail": "手に持った送信機から「トミカビーム」を送ると、消防署の仕掛けが動く大型のあそび場です。中央の部分が大きく回転し、待機していた消防車や救急車のトミカをいっせいに発進させられます。",
-   "status": "current",
    "power": "motor",
    "battery": "単3形アルカリ乾電池 3本（別売）",
    "powerNote": "変形スイッチを押すと中央コアが電池で回転して変形し、サウンドやボイスも流れます。別売のトミカビームでも変形できます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810159629",
@@ -10728,8 +10790,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810159629.jpg",
-   "status": "current",
-   "detail": "フェラーリがサーキットを走るためだけに作ったFXX-Kを、さらに進化させたのがEVOです。大きな固定式のリアウイングで、車体を地面に押しつける力を高めました。イタリア生まれのブラーゴによる1/18の大きなモデルで、青い特別色です。"
+   "detail": "フェラーリがサーキットを走るためだけに作ったFXX-Kを、さらに進化させたのがEVOです。大きな固定式のリアウイングで、車体を地面に押しつける力を高めました。イタリア生まれのブラーゴによる1/18の大きなモデルで、青い特別色です。",
+   "status": "current"
   },
   {
    "productCode": "4904810159612",
@@ -10740,8 +10802,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810159612.jpg",
-   "status": "current",
-   "detail": "2013年に発表された、フェラーリ初の市販ハイブリッド車です。V12エンジンにモーターを組み合わせ、合わせて963馬力を生み出します。1/18という大きな縮尺で、赤い車体に黒い屋根という実車らしい姿をじっくり見られます。"
+   "detail": "2013年に発表された、フェラーリ初の市販ハイブリッド車です。V12エンジンにモーターを組み合わせ、合わせて963馬力を生み出します。1/18という大きな縮尺で、赤い車体に黒い屋根という実車らしい姿をじっくり見られます。",
+   "status": "current"
   },
   {
    "productCode": "4904810159636",
@@ -10752,8 +10814,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810159636.jpg",
-   "status": "current",
-   "detail": "488 GTBは、2015年に登場したフェラーリのスポーツカーです。座席の後ろに積んだV8エンジンにターボを2つ組み合わせ、670馬力を発生します。赤のイメージが強いフェラーリを、白い車体で楽しめる1/43のモデルです。"
+   "detail": "488 GTBは、2015年に登場したフェラーリのスポーツカーです。座席の後ろに積んだV8エンジンにターボを2つ組み合わせ、670馬力を発生します。赤のイメージが強いフェラーリを、白い車体で楽しめる1/43のモデルです。",
+   "status": "current"
   },
   {
    "productCode": "4904810162926",
@@ -10764,8 +10826,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162926.jpg",
-   "status": "current",
-   "detail": "ラ フェラーリをもとにしたサーキット専用車、FXX Kの特別色です。青い車体に黄色のラインとゼッケン「81」が入ります。実車は公道を走れず、レースにも出ない、持ち主が開発テストに加わるための特別な車として作られました。"
+   "detail": "ラ フェラーリをもとにしたサーキット専用車、FXX Kの特別色です。青い車体に黄色のラインとゼッケン「81」が入ります。実車は公道を走れず、レースにも出ない、持ち主が開発テストに加わるための特別な車として作られました。",
+   "status": "current"
   },
   {
    "productCode": "4904810159643",
@@ -10776,8 +10838,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810159643.jpg",
-   "status": "current",
-   "detail": "2014年に発表された、フェラーリのサーキット専用マシンです。名前の「K」は、ブレーキの力を電気に変えてためる仕組み「KERS」から取られました。赤い車体に黒い屋根、ゼッケンは「88」。ブラーゴによる1/43の品です。"
+   "detail": "2014年に発表された、フェラーリのサーキット専用マシンです。名前の「K」は、ブレーキの力を電気に変えてためる仕組み「KERS」から取られました。赤い車体に黒い屋根、ゼッケンは「88」。ブラーゴによる1/43の品です。",
+   "status": "current"
   },
   {
    "productCode": "4904810159650",
@@ -10788,8 +10850,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810159650.jpg",
-   "status": "current",
-   "detail": "アペルタはイタリア語で「開いた」という意味で、ラ フェラーリの屋根を取り外せるようにしたオープン版です。フェラーリの創業70周年を記念して2016年に発表されました。このモデルも屋根を外した姿で作られています。"
+   "detail": "アペルタはイタリア語で「開いた」という意味で、ラ フェラーリの屋根を取り外せるようにしたオープン版です。フェラーリの創業70周年を記念して2016年に発表されました。このモデルも屋根を外した姿で作られています。",
+   "status": "current"
   },
   {
    "productCode": "4904810162957",
@@ -10800,8 +10862,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162957.jpg",
-   "status": "current",
-   "detail": "V8エンジンを座席の後ろに積むフェラーリ、458 イタリアのオープン版が458 スパイダーです。実車は金属製の屋根が折りたたまれて車体に収まります。黄色い車体のこのモデルは、屋根を開けた姿になっています。"
+   "detail": "V8エンジンを座席の後ろに積むフェラーリ、458 イタリアのオープン版が458 スパイダーです。実車は金属製の屋根が折りたたまれて車体に収まります。黄色い車体のこのモデルは、屋根を開けた姿になっています。",
+   "status": "current"
   },
   {
    "productCode": "4904810163176",
@@ -10812,8 +10874,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810163176.jpg",
-   "status": "current",
-   "detail": "ディーノは、フェラーリの創業者エンツォが、若くして亡くなった息子の愛称から名づけた車です。V6エンジンを座席の後ろに積み、丸みのある小さな車体で今も愛されています。跳ね馬ではなくディーノのマークを付けて売られました。"
+   "detail": "ディーノは、フェラーリの創業者エンツォが、若くして亡くなった息子の愛称から名づけた車です。V6エンジンを座席の後ろに積み、丸みのある小さな車体で今も愛されています。跳ね馬ではなくディーノのマークを付けて売られました。",
+   "status": "current"
   },
   {
    "productCode": "4904810162971",
@@ -10824,8 +10886,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162971.jpg",
-   "status": "current",
-   "detail": "2012年に登場した、V12エンジンを車体の前に積む2人乗りのフェラーリです。740馬力の力を後ろのタイヤに伝えます。ベルリネッタはイタリア語で小さなクーペのこと。長いボンネットを持つ赤い車体を、1/43で再現しています。"
+   "detail": "2012年に登場した、V12エンジンを車体の前に積む2人乗りのフェラーリです。740馬力の力を後ろのタイヤに伝えます。ベルリネッタはイタリア語で小さなクーペのこと。長いボンネットを持つ赤い車体を、1/43で再現しています。",
+   "status": "current"
   },
   {
    "productCode": "4904810162940",
@@ -10836,8 +10898,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162940.jpg",
-   "status": "current",
-   "detail": "F40は、フェラーリの創業40周年を記念して1987年に生まれたスーパーカーです。これはそのレース向け仕様で、名前の後ろの言葉はイタリア語で「競技」を意味します。背中に大きなリアウイングを立てた姿が、1/43でよく分かります。"
+   "detail": "F40は、フェラーリの創業40周年を記念して1987年に生まれたスーパーカーです。これはそのレース向け仕様で、名前の後ろの言葉はイタリア語で「競技」を意味します。背中に大きなリアウイングを立てた姿が、1/43でよく分かります。",
+   "status": "current"
   },
   {
    "productCode": "4904810162988",
@@ -10848,8 +10910,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162988.jpg",
-   "status": "current",
-   "detail": "ピスタはイタリア語で「サーキット」のこと。V8ターボを積む488を軽くして力を高めた高性能版で、2018年に発表されました。赤い車体の中央を、白と青のストライプが前から後ろまで走っています。"
+   "detail": "ピスタはイタリア語で「サーキット」のこと。V8ターボを積む488を軽くして力を高めた高性能版で、2018年に発表されました。赤い車体の中央を、白と青のストライプが前から後ろまで走っています。",
+   "status": "current"
   },
   {
    "productCode": "4904810162933",
@@ -10860,8 +10922,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162933.jpg",
-   "status": "current",
-   "detail": "合わせて1050馬力という力を、サーキットを走るためだけに注ぎ込んだフェラーリです。ラ フェラーリのハイブリッド技術をもとに、V12エンジンとモーター、大きな空力パーツを組み合わせました。こちらは赤い車体にゼッケン「10」を付けた仕様です。"
+   "detail": "合わせて1050馬力という力を、サーキットを走るためだけに注ぎ込んだフェラーリです。ラ フェラーリのハイブリッド技術をもとに、V12エンジンとモーター、大きな空力パーツを組み合わせました。こちらは赤い車体にゼッケン「10」を付けた仕様です。",
+   "status": "current"
   },
   {
    "productCode": "4904810162964",
@@ -10872,8 +10934,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162964.jpg",
-   "status": "current",
-   "detail": "車名はイタリア語で「ザ・フェラーリ」にあたり、会社を代表する1台として2013年に発表されました。実車の生産は499台だけ。低く流れるような形を、赤い車体と黒い屋根の組み合わせで1/43にまとめています。"
+   "detail": "車名はイタリア語で「ザ・フェラーリ」にあたり、会社を代表する1台として2013年に発表されました。実車の生産は499台だけ。低く流れるような形を、赤い車体と黒い屋根の組み合わせで1/43にまとめています。",
+   "status": "current"
   },
   {
    "productCode": "4904810162995",
@@ -10884,8 +10946,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162995.jpg",
-   "status": "current",
-   "detail": "創業者エンツォ・フェラーリの名前をもらった、2002年発表のスーパーカーです。F1マシンを思わせるとがった鼻先が特徴で、デザインには日本人の奥山清行さんが関わりました。3インチの小さなサイズで、黒い車体です。"
+   "detail": "創業者エンツォ・フェラーリの名前をもらった、2002年発表のスーパーカーです。F1マシンを思わせるとがった鼻先が特徴で、デザインには日本人の奥山清行さんが関わりました。3インチの小さなサイズで、黒い車体です。",
+   "status": "current"
   },
   {
    "productCode": "4904810163039",
@@ -10896,8 +10958,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810163039.jpg",
-   "status": "current",
-   "detail": "角ばった赤い車体と、背中の大きなウイングが目を引く、F40のレース仕様です。F40は、創業者エンツォ・フェラーリが最後に世に送り出した車として知られます。3インチ（約7.6センチ）の手のひらサイズで作られています。"
+   "detail": "角ばった赤い車体と、背中の大きなウイングが目を引く、F40のレース仕様です。F40は、創業者エンツォ・フェラーリが最後に世に送り出した車として知られます。3インチ（約7.6センチ）の手のひらサイズで作られています。",
+   "status": "current"
   },
   {
    "productCode": "4904810163022",
@@ -10908,8 +10970,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810163022.jpg",
-   "status": "current",
-   "detail": "F50は、フェラーリの創業50周年を記念して1995年に発表されました。F1マシンのエンジンをもとにしたV12を積み、屋根を外してオープンでも走れる車です。車体と一体になった大きなリアウイングが、3インチの小ささでも分かります。"
+   "detail": "F50は、フェラーリの創業50周年を記念して1995年に発表されました。F1マシンのエンジンをもとにしたV12を積み、屋根を外してオープンでも走れる車です。車体と一体になった大きなリアウイングが、3インチの小ささでも分かります。",
+   "status": "current"
   },
   {
    "productCode": "4904810163008",
@@ -10920,8 +10982,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810163008.jpg",
-   "status": "current",
-   "detail": "サーキットで磨いた技術を注ぎ込んだ、フェラーリのV8ミッドシップ車です。ターボ付きのエンジンは720馬力。レース車両ゆずりの空力デザインと、車体の中央を走るストライプを、3インチの小さなボディに詰め込んでいます。"
+   "detail": "サーキットで磨いた技術を注ぎ込んだ、フェラーリのV8ミッドシップ車です。ターボ付きのエンジンは720馬力。レース車両ゆずりの空力デザインと、車体の中央を走るストライプを、3インチの小さなボディに詰め込んでいます。",
+   "status": "current"
   },
   {
    "productCode": "4904810163046",
@@ -10932,8 +10994,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810163046.jpg",
-   "status": "current",
-   "detail": "カリフォルニア Tは、エンジンを前に積み、金属の屋根を電動で開け閉めできるフェラーリです。名前の「T」はターボのこと。後ろにも小さな席があります。屋根を開けた姿の3インチモデルで、深みのある赤い色です。"
+   "detail": "カリフォルニア Tは、エンジンを前に積み、金属の屋根を電動で開け閉めできるフェラーリです。名前の「T」はターボのこと。後ろにも小さな席があります。屋根を開けた姿の3インチモデルで、深みのある赤い色です。",
+   "status": "current"
   },
   {
    "productCode": "4904810163015",
@@ -10944,8 +11006,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810163015.jpg",
-   "status": "current",
-   "detail": "エンツォ フェラーリの後を継いだ、フェラーリの特別な限定車です。実車は、走りながら後ろの羽根などが動いて空気の流れを調える仕組みを持ちます。赤が定番のこの車を、白い車体に黒い屋根で仕上げた3インチモデルです。"
+   "detail": "エンツォ フェラーリの後を継いだ、フェラーリの特別な限定車です。実車は、走りながら後ろの羽根などが動いて空気の流れを調える仕組みを持ちます。赤が定番のこの車を、白い車体に黒い屋根で仕上げた3インチモデルです。",
+   "status": "current"
   },
   {
    "productCode": "4904810179979",
@@ -10980,8 +11042,8 @@
    "firstSeen": "2112",
    "isCurrent": true,
    "imageURL": "images/4904810179955.jpg",
-   "status": "current",
-   "detail": "ローマは2019年に発表された、V8ターボを前に積むフェラーリのクーペです。1950〜60年代のローマの、のびやかで楽しい暮らしをイメージして作られました。飾りの少ないなめらかな形が持ち味で、深い赤の車体になっています。"
+   "detail": "ローマは2019年に発表された、V8ターボを前に積むフェラーリのクーペです。1950〜60年代のローマの、のびやかで楽しい暮らしをイメージして作られました。飾りの少ないなめらかな形が持ち味で、深い赤の車体になっています。",
+   "status": "current"
   },
   {
    "productCode": "4904810193555",
@@ -11004,8 +11066,8 @@
    "firstSeen": "2112",
    "isCurrent": true,
    "imageURL": "images/4904810179993.jpg",
-   "status": "current",
-   "detail": "V12エンジンとモーターを組み合わせ、最高時速は350キロを超えるフェラーリのハイブリッドスーパーカーです。黒い屋根と赤い車体の組み合わせは、実車でもおなじみの姿。3インチなので、トミカに近い大きさで並べられます。"
+   "detail": "V12エンジンとモーターを組み合わせ、最高時速は350キロを超えるフェラーリのハイブリッドスーパーカーです。黒い屋根と赤い車体の組み合わせは、実車でもおなじみの姿。3インチなので、トミカに近い大きさで並べられます。",
+   "status": "current"
   },
   {
    "productCode": "4904810193579",
@@ -11064,8 +11126,8 @@
    "firstSeen": "2112",
    "isCurrent": true,
    "imageURL": "images/4904810179986.jpg",
-   "status": "current",
-   "detail": "アヴェンタドールは、V12エンジンを背中に積むランボルギーニの旗艦モデルです。ロードスターは屋根のパネルを取り外せるオープン版で、実車のドアは上に跳ね上がるように開きます。ブラーゴの1/43で、あざやかな黄色です。"
+   "detail": "アヴェンタドールは、V12エンジンを背中に積むランボルギーニの旗艦モデルです。ロードスターは屋根のパネルを取り外せるオープン版で、実車のドアは上に跳ね上がるように開きます。ブラーゴの1/43で、あざやかな黄色です。",
+   "status": "current"
   },
   {
    "productCode": "4904810179962",
@@ -11133,8 +11195,8 @@
    "firstSeen": "2112",
    "isCurrent": true,
    "imageURL": "images/4904810180005.jpg",
-   "status": "current",
-   "detail": "ポルシェ 911ターボのエンジンを使いながら、四輪駆動をやめて後輪駆動にした硬派なモデルが911 GT2です。軽さと力強さを両立し、大きなリアウイングが目印。2008年式を、黄色い車体の3インチサイズで再現しています。"
+   "detail": "ポルシェ 911ターボのエンジンを使いながら、四輪駆動をやめて後輪駆動にした硬派なモデルが911 GT2です。軽さと力強さを両立し、大きなリアウイングが目印。2008年式を、黄色い車体の3インチサイズで再現しています。",
+   "status": "current"
   },
   {
    "productCode": "4904810936565",
@@ -11158,8 +11220,8 @@
    "firstSeen": "2209",
    "isCurrent": true,
    "imageURL": "images/4904810298199.jpg",
-   "status": "current",
-   "detail": "ホンダの「タイプR」が1992年に生まれてから30年を記念した3台セットです。黄色のインテグラ、黒のシビック、赤いNSXと、初期のタイプRがそろいます。インテグラとシビックは左右のドアが開き、3台ともサスペンションが動きます。"
+   "detail": "ホンダの「タイプR」が1992年に生まれてから30年を記念した3台セットです。黄色のインテグラ、黒のシビック、赤いNSXと、初期のタイプRがそろいます。インテグラとシビックは左右のドアが開き、3台ともサスペンションが動きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810996699",
@@ -11312,8 +11374,8 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810162056.jpg",
-   "status": "current",
-   "detail": "ミウラは1966年に登場し、V12エンジンを座席のすぐ後ろに横向きに積んだことで世界を驚かせました。P400Sはその改良型です。1/43スケールのトミカプレミアムRSで、赤い車体。前と後ろのカウルを開け閉めできます。"
+   "detail": "ミウラは1966年に登場し、V12エンジンを座席のすぐ後ろに横向きに積んだことで世界を驚かせました。P400Sはその改良型です。1/43スケールのトミカプレミアムRSで、赤い車体。前と後ろのカウルを開け閉めできます。",
+   "status": "current"
   },
   {
    "productCode": "4904810162049",
@@ -11325,8 +11387,8 @@
    "firstSeen": "2101",
    "isCurrent": true,
    "imageURL": "images/4904810162049.jpg",
-   "status": "current",
-   "detail": "フェラーリが2013年に送り出した、限定499台のハイブリッドスーパーカーです。1/43スケールのトミカプレミアムRSらしく動く所が多く、ボンネット、左右のドア、エンジンを覆うリアカウルがそれぞれ開きます。"
+   "detail": "フェラーリが2013年に送り出した、限定499台のハイブリッドスーパーカーです。1/43スケールのトミカプレミアムRSらしく動く所が多く、ボンネット、左右のドア、エンジンを覆うリアカウルがそれぞれ開きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810951209",
@@ -11693,6 +11755,18 @@
    "status": "current"
   },
   {
+   "productCode": "4904810058984",
+   "source": "official",
+   "name": "トミカプレミアムＲａｃｉｎｇ マツダ 787B テストカー",
+   "series": "タカラトミーモールオリジナル",
+   "action": "カウル脱着",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810058984.jpg"
+  },
+  {
    "productCode": "4904810904243",
    "source": "official",
    "name": "トミカプレミアムＲａｃｉｎｇ レイブリック NSX-GT",
@@ -11779,8 +11853,8 @@
    "firstSeen": "2209",
    "isCurrent": true,
    "imageURL": "images/4904810211358.jpg",
-   "status": "current",
-   "detail": "映画「ワイルド・スピードX2」で、ブライアンが任務のために乗った、三菱のラリー育ちのセダンです。黄緑色の車体に青い模様、背の高いリアウイングと、映画そのままの派手な姿を楽しめます。"
+   "detail": "映画「ワイルド・スピードX2」で、ブライアンが任務のために乗った、三菱のラリー育ちのセダンです。黄緑色の車体に青い模様、背の高いリアウイングと、映画そのままの派手な姿を楽しめます。",
+   "status": "current"
   },
   {
    "productCode": "4904810297666",
@@ -11981,8 +12055,8 @@
    "firstSeen": "2209",
    "isCurrent": true,
    "imageURL": "images/4904810211365.jpg",
-   "status": "current",
-   "detail": "漫画「湾岸ミッドナイト」で主人公の朝倉アキオが乗る、初代フェアレディZ（S30型）です。首都高速を舞台に速さを追い求める物語の主役で、「悪魔のZ」と恐れられます。深い青の車体で、左右のドアが開き、サスペンションも動きます。"
+   "detail": "漫画「湾岸ミッドナイト」で主人公の朝倉アキオが乗る、初代フェアレディZ（S30型）です。首都高速を舞台に速さを追い求める物語の主役で、「悪魔のZ」と恐れられます。深い青の車体で、左右のドアが開き、サスペンションも動きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810096818",
@@ -12345,8 +12419,8 @@
    "firstSeen": "2211",
    "isCurrent": true,
    "imageURL": "images/4904810223566.jpg",
-   "status": "current",
-   "detail": "ガンダムを助けるために作られた支援メカで、アニメ「機動戦士ガンダム」に登場します。空を飛ぶ戦闘機でありながら、下にはキャタピラ、上には2門のビームキャノンを備えます。青・赤・黄の色分けもアニメの姿そのままです。"
+   "detail": "ガンダムを助けるために作られた支援メカで、アニメ「機動戦士ガンダム」に登場します。空を飛ぶ戦闘機でありながら、下にはキャタピラ、上には2門のビームキャノンを備えます。青・赤・黄の色分けもアニメの姿そのままです。",
+   "status": "current"
   },
   {
    "productCode": "4904810223559",
@@ -12357,8 +12431,8 @@
    "firstSeen": "2211",
    "isCurrent": true,
    "imageURL": "images/4904810223559.jpg",
-   "status": "current",
-   "detail": "アニメ「機動戦士ガンダム」で、アムロたちが乗る小型戦闘機です。翼をたたむとガンダムのお腹に収まり、そのまま操縦席になるという設定が有名。白い機体に青い機首、赤い翼という色分けを再現しています。"
+   "detail": "アニメ「機動戦士ガンダム」で、アムロたちが乗る小型戦闘機です。翼をたたむとガンダムのお腹に収まり、そのまま操縦席になるという設定が有名。白い機体に青い機首、赤い翼という色分けを再現しています。",
+   "status": "current"
   },
   {
    "productCode": "4904810223542",
@@ -12383,10 +12457,10 @@
    "actionOld": [
     "1rtg35eswehe2"
    ],
-   "status": "current",
    "detailOld": [
     "2f8ge9iwsvhd2"
-   ]
+   ],
+   "status": "current"
   },
   {
    "productCode": "4904810946571",
@@ -12741,8 +12815,8 @@
    "firstSeen": "2206",
    "isCurrent": true,
    "imageURL": "images/4904810186915.jpg",
-   "status": "current",
-   "detail": "映画「バック・トゥ・ザ・フューチャー」で、科学者のドクが作ったタイムマシンです。銀色に光るステンレスの車体に、時間旅行のための装置がびっしり。時速88マイルに達すると時を超える、あの名場面を思い出せます。"
+   "detail": "映画「バック・トゥ・ザ・フューチャー」で、科学者のドクが作ったタイムマシンです。銀色に光るステンレスの車体に、時間旅行のための装置がびっしり。時速88マイルに達すると時を超える、あの名場面を思い出せます。",
+   "status": "current"
   },
   {
    "productCode": "4904810210733",
@@ -12754,8 +12828,8 @@
    "firstSeen": "2206",
    "isCurrent": true,
    "imageURL": "images/4904810210733.jpg",
-   "status": "current",
-   "detail": "銀色の車体に青いラインが走る、映画「ワイルド・スピードX2」のスカイラインGT-Rです。主人公ブライアンが物語の始めに乗り、シリーズを代表する1台になりました。左右のドアを開けて遊べます。"
+   "detail": "銀色の車体に青いラインが走る、映画「ワイルド・スピードX2」のスカイラインGT-Rです。主人公ブライアンが物語の始めに乗り、シリーズを代表する1台になりました。左右のドアを開けて遊べます。",
+   "status": "current"
   },
   {
    "productCode": "4904810944195",
@@ -12779,11 +12853,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810935865.jpg",
    "detail": "トミカを載せて、ドリフト走行の動きを再現できる電動のターンテーブルです。峠のバトルを描く漫画「頭文字D」の仕様で、光の演出とともに、横すべりしながら曲がる車の姿を眺められます。飾る台としても使えます。",
-   "status": "current",
    "power": "motor",
    "battery": "単4形アルカリ乾電池 3本（別売）",
    "powerNote": "ターンテーブルが電池で回ります。エンジン音やBGMが鳴り、LEDが光り、ミストが出ます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810175988",
@@ -12795,9 +12869,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810175988.jpg",
    "detail": "パトロールカーを何台も載せて運べる、警察仕様の青いキャリアカーです。上の段と荷台の中に車を積みこみ、現場に着いたら次々に降ろして出動させる遊びができます。警察ごっこの移動基地になります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810991359",
@@ -12821,9 +12895,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810919087.jpg",
    "detail": "駐車場ビルなどの大きなトミカワールドのあそび場と、トミカタウンの街をつなぐための道路セットです。マイホーム（家）の建物が付いていて、家から車でおでかけする場面を作れます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810959694",
@@ -12835,9 +12909,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810959694.jpg",
    "detail": "トミカワールドの大きなあそび場とトミカタウンをひと続きにできる、道路パーツのセットです。「ティーくん」のおうちが付いていて、家を出発点にした街づくりが楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810994831",
@@ -12849,9 +12923,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810994831.jpg",
    "detail": "ブロックで空港の場面をつくれるセットです。ANAの旅客機、管制塔、飛行機を引っぱるけん引車を組み立てられ、出発前の飛行機を動かす空港の仕事を、自分でつくった乗り物で再現できます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810996477",
@@ -12863,9 +12937,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810996477.jpg",
    "detail": "東北新幹線を走る緑色の新幹線、E5系はやぶさをブロックで組み立てます。長い鼻先が特徴の車両を少ないパーツで形にでき、完成したらプラレールの青いレールにのせて走らせられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810994770",
@@ -12877,9 +12951,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810994770.jpg",
    "detail": "電気で走る乗り物をテーマにしたブロックのセットです。バスや黄色いタクシー、電車、屋根つきのバス停を組み立てられ、車と電車の両方が入るので、乗りかえのある街の場面をつくれます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810994862",
@@ -12891,9 +12965,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810994862.jpg",
    "detail": "道路や建物の土台になるプレートとブロックが入った、街づくり用のボックスです。乗り物やお店のような建物を組み立てられ、組み直していろいろな形をつくれます。遊び方のガイドブックつきです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810902614",
@@ -12905,9 +12979,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810902614.jpg",
    "detail": "トミカ・プラレールブロックをはじめて遊ぶ人に向けたセットです。赤い電車、はしご消防車、清掃車、パトロールカー、緑のショベルカーなど、車も電車もブロックで組み立てて楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810991090",
@@ -12919,9 +12993,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810991090.jpg",
    "detail": "引っ越しの荷物を運ぶサカイ引越センターのトラックを、ブロックで再現したキットです。少ないパーツで形になるので小さな子でも取り組みやすく、できあがったらトミカタウンの道路を走らせて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810994800",
@@ -12933,9 +13007,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810994800.jpg",
    "detail": "お客さんを目的地まで送りとどけるタクシーを、ブロックで組み立てるキットです。パーツをはめていくだけで車の形になり、組みかえて自分だけのタクシーにすることもできます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810902652",
@@ -12947,9 +13021,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810902652.jpg",
    "detail": "トヨタのスポーツカー、GR スープラがブロックになりました。長いボンネットと丸みのある屋根が特徴の車を、少ないパーツで形にできます。完成後は、トミカのように手で転がして遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810902690",
@@ -12961,9 +13035,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810902690.jpg",
    "detail": "街の安全を見守るパトロールカーを、ブロックでつくります。屋根に赤色灯をのせた姿に組み上げたら、トミカタウンの道路を手で走らせて、街の見回りに出発です。少ないパーツで、小さな子でも形にしやすいキットです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810095958",
@@ -12975,9 +13049,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810095958.jpg",
    "detail": "警察をテーマにしたブロックのセットです。警察署の建物、形のちがうパトロールカー2台、青いヘリコプターを組み立てられ、立入禁止のバリケードやコーンのブロックで事件現場の場面も作れます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810095965",
@@ -12989,9 +13063,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810095965.jpg",
    "detail": "消防と救助をテーマにしたブロックのセットです。火事の現場へ急ぐ消防の乗り物を自分の手で組み立て、出動から消火、救助までの流れを思いえがきながら、何度でも組み直して遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810059912",
@@ -13003,9 +13077,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810059912.jpg",
    "detail": "青い飛行機を組み立てられるブロックのセットです。同じパーツを組みかえると、「ビッグウイング」や「ダブルウイング」という別の形の飛行機にもつくり直せるので、1つのセットで何通りも楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810080206",
@@ -13017,9 +13091,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810080206.jpg",
    "detail": "アームで土を掘るショベルカーをつくれるブロックのセットです。フリースタイルの名のとおり、決まった形だけでなく、パーツを自由に組みかえて好きな乗り物をつくる楽しみがあります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810059929",
@@ -13031,9 +13105,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810059929.jpg",
    "detail": "大きなタイヤで障害物を乗りこえるモンスタートラックがテーマのブロックセットです。見本どおりに組み立てるだけでなく、パーツを入れかえて自分で考えた形の車につくりかえられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810946328",
@@ -13045,9 +13119,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810946328.jpg",
    "detail": "前についた大きな板（ブレード）で土を押してならすブルドーザーを、ブロックで形にします。工事現場ではたらく車がどんなつくりをしているのか、組み立てながら自然と覚えられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810902706",
@@ -13059,9 +13133,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810902706.jpg",
    "detail": "空を飛ぶヘリコプターをブロックでつくるキットです。機体の上のローターや後ろにのびた尾の形など、ヘリコプターらしい特徴を自分の手で組み上げ、手に持って空を飛ぶ場面を楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810990987",
@@ -13073,9 +13147,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810990987.jpg",
    "detail": "白い車体に黄色いラインが入った、列車の形のブロックです。プラレールの青いレールの上を走らせたり、プラレールの車両と連結したりして遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810902683",
@@ -13087,9 +13161,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810902683.jpg",
    "detail": "ホンダのスポーツモデル、シビック TYPE R のブロック版です。大きなリアウイングをつけた、サーキットも走れる高性能な車を自分の手で組み立て、できあがったら手で転がして楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995777",
@@ -13101,9 +13175,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995777.jpg",
    "detail": "山での事故や遭難の現場へ向かう山岳救助車を、ブロックで組み上げます。険しい山道を進んで人を助けに行く、たのもしい車を自分の手で完成させる楽しさがあり、ほかのレスキュー車両とならべても遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810994855",
@@ -13115,9 +13189,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810994855.jpg",
    "detail": "工事現場の場面をブロックでつくれるセットです。はたらく車を組み立てて、土を掘る、運ぶといった作業のようすを再現でき、ブロックを組みかえれば現場の形も自分の好きなように変えられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810946311",
@@ -13129,9 +13203,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810946311.jpg",
    "detail": "けがや急病の人を病院へ運ぶ救急車が、ブロックのキットになりました。パーツの数が少なく、小さな子でも完成させやすいつくりです。できあがったらトミカタウンの道路を走らせて、病院へ急ぐ場面を再現できます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810991083",
@@ -13143,9 +13217,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810991083.jpg",
    "detail": "空から火事の現場へ向かう消防ヘリコプターをブロックでつくります。山火事の消火や、高い所に取り残された人の救助にあたる機体で、消防車とならべるとレスキューの場面が広がります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810994848",
@@ -13157,9 +13231,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810994848.jpg",
    "detail": "荷物を運ぶ貨物列車をブロックで組み立てるセットです。プラレールの車両とつないで走らせることもでき、たくさんの荷物を遠くの街へ届ける鉄道の仕事を思いえがいて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810990994",
@@ -13171,9 +13245,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810990994.jpg",
    "detail": "決まった道順を走ってお客さんを運ぶ路線バスの、ブロックのキットです。四角い車体に窓がならぶ形はブロックでも表しやすく、できあがったら停留所にとまる場面をつくって遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810902621",
@@ -13185,9 +13259,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810902621.jpg",
    "detail": "たくさんの人をのせて空を飛ぶ飛行機を、ブロックで組み立てます。胴体に翼や尾翼をはめていくと飛行機の形になり、できあがったら手に持って、離陸や着陸のまねをして遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810995784",
@@ -13199,9 +13273,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810995784.jpg",
    "detail": "高速道路を見回る高速パトロールカーを、ブロックでつくるキットです。事故や故障車のもとへかけつける車を自分で組み立てたら、ほかの車のブロックとならべて高速道路の場面を広げられます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810902645",
@@ -13213,9 +13287,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810902645.jpg",
    "detail": "線路や架線を走りながら点検する黄色い新幹線、ドクターイエローがブロックになりました。できあがったら青いレールにのせて、プラレールの車両といっしょに走らせて遊べます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810956570",
@@ -13344,8 +13418,8 @@
    "firstSeen": "2006",
    "isCurrent": true,
    "imageURL": "images/4904810143482.jpg",
-   "status": "current",
-   "detail": "トヨタのスポーツカー、GRスープラは、2019年に17年ぶりに復活しました。その車体にトミカ50周年を祝う柄をまとわせた記念仕様で、デザインはトヨタ自身が担当。白と黒の車体に水玉のような模様が広がり、記念のロゴが大きく入っています。"
+   "detail": "トヨタのスポーツカー、GRスープラは、2019年に17年ぶりに復活しました。その車体にトミカ50周年を祝う柄をまとわせた記念仕様で、デザインはトヨタ自身が担当。白と黒の車体に水玉のような模様が広がり、記念のロゴが大きく入っています。",
+   "status": "current"
   },
   {
    "productCode": "4904810143567",
@@ -13372,8 +13446,8 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810148357.jpg",
-   "status": "current",
-   "detail": "1967年に発売された、日本を代表する名車です。トヨタとヤマハ発動機が力を合わせて作り、生産はわずか337台でした。左右のドアが開く1/43スケールのトミカプレミアムRSで、こちらは定番の白い車体です。"
+   "detail": "1967年に発売された、日本を代表する名車です。トヨタとヤマハ発動機が力を合わせて作り、生産はわずか337台でした。左右のドアが開く1/43スケールのトミカプレミアムRSで、こちらは定番の白い車体です。",
+   "status": "current"
   },
   {
    "productCode": "4904810148364",
@@ -13385,8 +13459,8 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810148364.jpg",
-   "status": "current",
-   "detail": "長いボンネットと低い屋根が美しい、1960年代のトヨタを代表するスポーツカーです。映画「007は二度死ぬ」に登場したことでも知られます。大きめに作られたトミカプレミアムRSの赤い仕様で、ドアを開けて中をのぞけます。"
+   "detail": "長いボンネットと低い屋根が美しい、1960年代のトヨタを代表するスポーツカーです。映画「007は二度死ぬ」に登場したことでも知られます。大きめに作られたトミカプレミアムRSの赤い仕様で、ドアを開けて中をのぞけます。",
+   "status": "current"
   },
   {
    "productCode": "4904810143444",
@@ -13398,8 +13472,8 @@
    "firstSeen": "2003",
    "isCurrent": true,
    "imageURL": "images/4904810143444.jpg",
-   "status": "current",
-   "detail": "トヨタが2019年の東京モーターショーで公開した、4人乗りの電気自動車のコンセプトカーです。人工知能「YUI」が乗る人の気持ちや好みをくみ取り、話しかけながら移動を助けるという、未来の愛車を形にしました。"
+   "detail": "トヨタが2019年の東京モーターショーで公開した、4人乗りの電気自動車のコンセプトカーです。人工知能「YUI」が乗る人の気持ちや好みをくみ取り、話しかけながら移動を助けるという、未来の愛車を形にしました。",
+   "status": "current"
   },
   {
    "productCode": "4904810144229",
@@ -13410,12 +13484,12 @@
    "firstSeen": "2004",
    "isCurrent": true,
    "imageURL": "images/4904810144229.jpg",
-   "status": "current",
    "detail": "緑の山をかたどった大きなあそび場です。山のまわりをぐるぐる回る坂道や、山をくぐるトンネルがあり、トミカを走らせて山道のドライブごっこが楽しめます。坂のとちゅうには建物もあり、山あいの町のような景色が広がります。",
    "power": "motor",
    "battery": "単2形アルカリ乾電池 2本（別売）",
    "powerNote": "電動スロープが電池で動き、トミカが自動でのぼってコースを回ります。メインスイッチで入・切します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810188599",
@@ -13635,10 +13709,10 @@
    "firstSeen": "2103",
    "isCurrent": true,
    "imageURL": "images/4904810163138.jpg",
-   "status": "current",
    "detail": "ミッキーマウスが乗りこむ「ドライブセーバー」シリーズの、ポリスの車です。黒一色のオープンカーに大きなリアウイングを立て、ヘルメットをかぶったミッキーマウスが運転席に座っています。車体の横には番号の06が入ります。",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810162223",
@@ -13649,10 +13723,10 @@
    "firstSeen": "2103",
    "isCurrent": true,
    "imageURL": "images/4904810162223.jpg",
-   "status": "current",
    "detail": "ピンクのリボンをつけたミニーマウスが運転する、黒いオフロード車のパトロールカーです。屋根には青くすきとおった大きなレーダーのアンテナをのせ、名前のとおり遠くまで見張れそうな姿をしています。ごつごつした太いタイヤも特徴です。",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810902218",
@@ -13664,10 +13738,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810902218.jpg",
    "detail": "ゲーム「マリオカート」のキャラクターでドリフト走行を楽しむ、ドリフトトミカの入門セットです。こちらはキノコ王国の住人キノピオが、基本の形のスタンダードカートに乗っています。",
-   "status": "current",
    "power": "none",
    "powerNote": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810902225",
@@ -13679,10 +13753,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810902225.jpg",
    "detail": "キノコ王国のお姫さま、ピーチがスタンダードカートに乗ったドリフトトミカです。カーブで車体を横にすべらせるドリフトの動きを楽しむシリーズの、はじめての人向けスターターセットです。",
-   "status": "current",
    "power": "none",
    "powerNote": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810902157",
@@ -13694,10 +13768,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810902157.jpg",
    "detail": "赤い帽子でおなじみのマリオが、スタンダードカートに乗ったドリフトトミカのスターターセットです。「マリオカート」のように、コーナーをすべりながら曲がる走りを手もとで楽しめます。",
-   "status": "current",
    "power": "none",
    "powerNote": "付属のシューターでカートを発射します。パワーは3段階です。",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810902171",
@@ -13709,10 +13783,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810902171.jpg",
    "detail": "マリオの頼れる相棒、みどり色のヨッシーがカートに乗ったスターターセットです。ドリフトトミカは横すべりしながら曲がる動きが持ち味で、ほかのキャラクターのカートと競わせて遊べます。",
-   "status": "current",
    "power": "none",
    "powerNote": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810902164",
@@ -13724,10 +13798,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810902164.jpg",
    "detail": "マリオのふたごの弟、緑の帽子のルイージがスタンダードカートに乗っています。ドリフト走行で遊ぶドリフトトミカの入門用セットで、兄のマリオのセットとならべてレースごっこができます。",
-   "status": "current",
    "power": "none",
    "powerNote": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
-   "powerSource": "series"
+   "powerSource": "series",
+   "status": "current"
   },
   {
    "productCode": "4904810902188",
@@ -13739,10 +13813,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810902188.jpg",
    "detail": "「マリオカート」のドリフトトミカで、いろいろな技に挑戦するための大きなセットです。ブロックのゲートやジャンプ台、かたむいたカーブ、トンネルなどを組み合わせたコースで、ドリフト走行を楽しめます。",
-   "status": "current",
    "power": "none",
    "powerNote": "シューターのレバーを押し込み、ボタンを押してカートを発射します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810956914",
@@ -13754,9 +13828,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810956914.jpg",
    "detail": "ドリフトトミカ マリオカートのカートを走らせる、ステージのセットです。名前のとおり、いくつかの種類のステージで遊び方を変えられるのが持ち味で、スターターセットのカートと組み合わせて楽しめます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810128069",
@@ -13768,8 +13842,8 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810128069.jpg",
-   "status": "current",
-   "detail": "オレンジ色のトヨタ スープラは、映画「ワイルド・スピード」の1作目で主人公のブライアンが乗った車です。車体の横の大きな絵がらと、高くそびえるリアウイングが目印。屋根を外したオープンの姿で再現されています。"
+   "detail": "オレンジ色のトヨタ スープラは、映画「ワイルド・スピード」の1作目で主人公のブライアンが乗った車です。車体の横の大きな絵がらと、高くそびえるリアウイングが目印。屋根を外したオープンの姿で再現されています。",
+   "status": "current"
   },
   {
    "productCode": "4904810162391",
@@ -13781,8 +13855,8 @@
    "firstSeen": "2007",
    "isCurrent": true,
    "imageURL": "images/4904810162391.jpg",
-   "status": "current",
-   "detail": "しげの秀一さんのまんが「MFゴースト」で、主人公のカナタ・リヴィントンが乗る赤いトヨタ 86です。公道レース「MFG」で、はるかにパワーのある外国のスーパーカーを相手に戦います。ドアにはゼッケンの86が入り、左右のドアが開きます。"
+   "detail": "しげの秀一さんのまんが「MFゴースト」で、主人公のカナタ・リヴィントンが乗る赤いトヨタ 86です。公道レース「MFG」で、はるかにパワーのある外国のスーパーカーを相手に戦います。ドアにはゼッケンの86が入り、左右のドアが開きます。",
+   "status": "current"
   },
   {
    "productCode": "4904810162131",
@@ -13794,8 +13868,8 @@
    "firstSeen": "2009",
    "isCurrent": true,
    "imageURL": "images/4904810162131.jpg",
-   "status": "current",
-   "detail": "まんが「ドラえもん」の連載開始50周年を記念したバスです。青い車体の正面がドラえもんの顔になっていて、首の鈴も付いています。横のピンクのドアは「どこでもドア」を思わせるデザインで、記念のロゴも入っています。"
+   "detail": "まんが「ドラえもん」の連載開始50周年を記念したバスです。青い車体の正面がドラえもんの顔になっていて、首の鈴も付いています。横のピンクのドアは「どこでもドア」を思わせるデザインで、記念のロゴも入っています。",
+   "status": "current"
   },
   {
    "productCode": "4904810926849",
@@ -13894,6 +13968,17 @@
    "imageURL": "images/4904810915522.jpg",
    "detail": "パレードの主役、ミッキーマウスが乗るフロート（山車）の形をしたトミカです。ディズニートミカパレードは、別売りのフロートをつなげて長い行列にできるシリーズ。その顔ともいえるミッキーのフロートです。",
    "status": "current"
+  },
+  {
+   "productCode": "4904810067771",
+   "source": "official",
+   "name": "ドリームトミカ No.179 ディズニーモータース エクスクルーザー ドナルドダック",
+   "series": "ディズニートミカ",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810067771.jpg"
   },
   {
    "productCode": "4904810993919",
@@ -14089,8 +14174,8 @@
    "firstSeen": "2005",
    "isCurrent": true,
    "imageURL": "images/4904810614470.jpg",
-   "status": "current",
-   "detail": "シリーズ9作目の映画「ワイルド・スピード／ジェットブレイク」に登場する、トヨタ GRスープラです。オレンジの車体に黒いボンネットと黒いラインを組み合わせた色づかいで、劇中ではハンがハンドルを握ります。"
+   "detail": "シリーズ9作目の映画「ワイルド・スピード／ジェットブレイク」に登場する、トヨタ GRスープラです。オレンジの車体に黒いボンネットと黒いラインを組み合わせた色づかいで、劇中ではハンがハンドルを握ります。",
+   "status": "current"
   },
   {
    "productCode": "4904810186380",
@@ -14725,10 +14810,10 @@
    "actionOld": [
     "9jt8uuyzsfy1"
    ],
-   "status": "current",
    "detailOld": [
     "16699xndjgena"
-   ]
+   ],
+   "status": "current"
   },
   {
    "productCode": "4904810099741",
@@ -15405,8 +15490,8 @@
    "firstSeen": "2010",
    "isCurrent": true,
    "imageURL": "images/4904810160779.jpg",
-   "status": "current",
-   "detail": "ひとつ目のミニオン、スチュアートの顔をそのまま車にしたトラックです。映画「ミニオンズ フィーバー」でカンフーにいどむ姿をイメージした色づかいで、荷台には緑のバナナを積んでいます。車体には雲のもようも描かれています。"
+   "detail": "ひとつ目のミニオン、スチュアートの顔をそのまま車にしたトラックです。映画「ミニオンズ フィーバー」でカンフーにいどむ姿をイメージした色づかいで、荷台には緑のバナナを積んでいます。車体には雲のもようも描かれています。",
+   "status": "current"
   },
   {
    "productCode": "4904810144137",
@@ -15418,8 +15503,8 @@
    "firstSeen": "2010",
    "isCurrent": true,
    "imageURL": "images/4904810144137.jpg",
-   "status": "current",
-   "detail": "飛行機のパイロットになったスチュアートがモチーフです。紺色の屋根はパイロットの帽子に見立ててあり、つばさのマークが付いています。荷台には黄色いバナナをのせ、横にはミニオンの航空会社を思わせるロゴが入ります。"
+   "detail": "飛行機のパイロットになったスチュアートがモチーフです。紺色の屋根はパイロットの帽子に見立ててあり、つばさのマークが付いています。荷台には黄色いバナナをのせ、横にはミニオンの航空会社を思わせるロゴが入ります。",
+   "status": "current"
   },
   {
    "productCode": "4904810399124",
@@ -15431,8 +15516,8 @@
    "firstSeen": "2010",
    "isCurrent": true,
    "imageURL": "images/4904810399124.jpg",
-   "status": "current",
-   "detail": "ミニオンの中でも小柄で甘えんぼうのボブが、パジャマを着た姿をイメージした1台です。水玉もようの水色の車体に、ふたつ目のゴーグルと透明なドーム形の屋根を組み合わせています。後ろの茶色い飾りは、ボブが大事にしているくまのぬいぐるみを思わせます。"
+   "detail": "ミニオンの中でも小柄で甘えんぼうのボブが、パジャマを着た姿をイメージした1台です。水玉もようの水色の車体に、ふたつ目のゴーグルと透明なドーム形の屋根を組み合わせています。後ろの茶色い飾りは、ボブが大事にしているくまのぬいぐるみを思わせます。",
+   "status": "current"
   },
   {
    "productCode": "4904810194385",
@@ -15508,8 +15593,8 @@
    "firstSeen": "2211",
    "isCurrent": true,
    "imageURL": "images/4904810223511.jpg",
-   "status": "current",
-   "detail": "白・青・赤・黄の色分けと、屋根にのった頭の形でひと目で分かる、ガンダムを車にした1台です。アニメ「機動戦士ガンダム」でモビルスーツのデザインを手がけた大河原邦男さんが、このトミカのデザインも担当しました。"
+   "detail": "白・青・赤・黄の色分けと、屋根にのった頭の形でひと目で分かる、ガンダムを車にした1台です。アニメ「機動戦士ガンダム」でモビルスーツのデザインを手がけた大河原邦男さんが、このトミカのデザインも担当しました。",
+   "status": "current"
   },
   {
    "productCode": "4904810223528",
@@ -15520,8 +15605,8 @@
    "firstSeen": "2211",
    "isCurrent": true,
    "imageURL": "images/4904810223528.jpg",
-   "status": "current",
-   "detail": "シャア・アズナブルが乗る赤いザクを、スポーツカーのような形にまとめたドリームトミカです。ひとつ目のモノアイを運転席の窓に見立て、屋根には撃墜マークの星が並びます。デザインは大河原邦男さんによるものです。"
+   "detail": "シャア・アズナブルが乗る赤いザクを、スポーツカーのような形にまとめたドリームトミカです。ひとつ目のモノアイを運転席の窓に見立て、屋根には撃墜マークの星が並びます。デザインは大河原邦男さんによるものです。",
+   "status": "current"
   },
   {
    "productCode": "4904810228905",
@@ -15532,8 +15617,8 @@
    "firstSeen": "2211",
    "isCurrent": true,
    "imageURL": "images/4904810228905.jpg",
-   "status": "current",
-   "detail": "ジオン軍の主力モビルスーツ、緑色の量産型ザクを車にした1台です。ピンク色のモノアイを描いた黒い窓と、丸みのある車体にザクらしさが出ています。シャア専用ザクとは色ちがいで、こちらには屋根の星のマークがありません。"
+   "detail": "ジオン軍の主力モビルスーツ、緑色の量産型ザクを車にした1台です。ピンク色のモノアイを描いた黒い窓と、丸みのある車体にザクらしさが出ています。シャア専用ザクとは色ちがいで、こちらには屋根の星のマークがありません。",
+   "status": "current"
   },
   {
    "productCode": "4904810934042",
@@ -15693,8 +15778,8 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/8000000001343.jpg",
-   "status": "current",
-   "detail": "ハローキティ、マイメロディ、シナモロール、ポムポムプリン、クロミ、ぐでたまなど、サンリオの10キャラクターを小さな車にしたコレクションです。車の正面がそれぞれの顔になっています。どれが入っているかは開けるまで分かりません。"
+   "detail": "ハローキティ、マイメロディ、シナモロール、ポムポムプリン、クロミ、ぐでたまなど、サンリオの10キャラクターを小さな車にしたコレクションです。車の正面がそれぞれの顔になっています。どれが入っているかは開けるまで分かりません。",
+   "status": "current"
   },
   {
    "productCode": "8000000207346",
@@ -15718,8 +15803,8 @@
    "firstSeen": "2101",
    "isCurrent": true,
    "imageURL": "images/8000000001980.jpg",
-   "status": "current",
-   "detail": "サンリオのキャラクターを丸っこい車にしたコレクションの第2弾です。ハローキティ、シナモロール、ポムポムプリン、ポチャッコに、バッドばつ丸とあひるのペックルが加わった全6種で、どれが入っているかは選べないくじ形式です。"
+   "detail": "サンリオのキャラクターを丸っこい車にしたコレクションの第2弾です。ハローキティ、シナモロール、ポムポムプリン、ポチャッコに、バッドばつ丸とあひるのペックルが加わった全6種で、どれが入っているかは選べないくじ形式です。",
+   "status": "current"
   },
   {
    "productCode": "8100000000571",
@@ -16208,8 +16293,8 @@
    "firstSeen": "2211",
    "isCurrent": true,
    "imageURL": "images/4904810223535.jpg",
-   "status": "current",
-   "detail": "「機動戦士ガンダム」で主人公のアムロが乗る、オレンジ色のバギーをトミカにしました。アムロとシャアの小さなフィギュアが付き、バギーに乗せて遊べます。モビルスーツではなく、人が乗る車を取り上げた1台です。"
+   "detail": "「機動戦士ガンダム」で主人公のアムロが乗る、オレンジ色のバギーをトミカにしました。アムロとシャアの小さなフィギュアが付き、バギーに乗せて遊べます。モビルスーツではなく、人が乗る車を取り上げた1台です。",
+   "status": "current"
   },
   {
    "productCode": "4904810128052",
@@ -16220,8 +16305,8 @@
    "firstSeen": "2010",
    "isCurrent": true,
    "imageURL": "images/4904810128052.jpg",
-   "status": "current",
-   "detail": "映画「怪盗グルー」シリーズで、グルーが乗り回す銀色の大きな車をトミカにしました。運転席にはミニオンのデイブのフィギュアが乗っています。ライドオンは、キャラクターの人形を車に乗せて遊べるドリームトミカのシリーズです。"
+   "detail": "映画「怪盗グルー」シリーズで、グルーが乗り回す銀色の大きな車をトミカにしました。運転席にはミニオンのデイブのフィギュアが乗っています。ライドオンは、キャラクターの人形を車に乗せて遊べるドリームトミカのシリーズです。",
+   "status": "current"
   },
   {
    "productCode": "4904810088929",
@@ -16305,11 +16390,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810934035.jpg",
    "detail": "おしゃべりやサウンドが流れる、広げて遊ぶタウンセットです。道路や建物の並ぶ街の上で、名前のとおりバスを主役に、音といっしょにバスごっこや街あそびを楽しめます。バスに乗っておでかけする気分を味わえます。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "スイッチやボタンを押すと、バスの案内の声やサイレンの音、メロディが流れます。",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810820932",
@@ -16319,9 +16404,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810820932.jpg",
    "detail": "オレンジ色のケースを開くと、立体駐車場と、道路の描かれたシートが広がります。トミカをしまって持ち運べ、出先でもすぐに街あそびを始められます。遊びと片づけがひとつで済む収納ケースです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810494775",
@@ -16331,9 +16416,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810494775.jpg",
    "detail": "トミカを24台しまえる引き出し式のケースに、あそべる駐車場を組み合わせたパーキングです。屋上の駐車場からスロープで走らせることができ、片づけそのものが駐車ごっこになります。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810996675",
@@ -16345,9 +16430,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810996675.jpg",
    "detail": "トミカを並べておける、駐車場の形をしたトレイです。枠の中に1台ずつ停めていくと、すっきりと整とんできます。棚に置いて、お気に入りを並べておく場所としても使えます。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810121763",
@@ -16357,11 +16442,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810121763.jpg",
    "detail": "ふだんはパトロールカーの姿をしていて、左右に開くと警察の基地に変形します。中にはトミカを停める場所やスロープがあり、パトロールカーを次々に出動させて遊べます。車の形に戻すと、ひとつにまとまります。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "電源を入れるとライトが光り、サウンドが鳴ります。変形はスイッチを押して行い、閉じるのは手です。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810170556",
@@ -16385,8 +16470,8 @@
    "firstSeen": "2208",
    "isCurrent": true,
    "imageURL": "images/4904810291893.jpg",
-   "status": "current",
-   "detail": "小さな車体に力強いターボエンジンを積んだ、1983年登場のホンダの人気車です。大きくふくらんだフェンダーの姿から「ブルドッグ」の愛称で呼ばれました。銀色の車体の横に入る、車名のロゴも見どころです。"
+   "detail": "小さな車体に力強いターボエンジンを積んだ、1983年登場のホンダの人気車です。大きくふくらんだフェンダーの姿から「ブルドッグ」の愛称で呼ばれました。銀色の車体の横に入る、車名のロゴも見どころです。",
+   "status": "current"
   },
   {
    "productCode": "4904810916352",
@@ -16728,6 +16813,17 @@
    "status": "current"
   },
   {
+   "productCode": "4904810078999",
+   "source": "official",
+   "name": "ランボルギーニ スペシャルコレクション",
+   "series": "ギフトセット",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810078999.jpg"
+  },
+  {
    "productCode": "4904810936503",
    "source": "official",
    "name": "ランボルギーニコレクション",
@@ -16773,8 +16869,8 @@
    "firstSeen": "2012",
    "isCurrent": true,
    "imageURL": "images/8000000001966.jpg",
-   "status": "current",
-   "detail": "お正月に合わせて出る「初春トミカ」シリーズの1つで、全6種のどれが入っているかは開けるまで分からない、くじ形式のトミカです。2021年の干支の丑をはじめ、アマビエ、お節、金魚、豚、鶴と、縁起のよいモチーフを車に描いています。"
+   "detail": "お正月に合わせて出る「初春トミカ」シリーズの1つで、全6種のどれが入っているかは開けるまで分からない、くじ形式のトミカです。2021年の干支の丑をはじめ、アマビエ、お節、金魚、豚、鶴と、縁起のよいモチーフを車に描いています。",
+   "status": "current"
   },
   {
    "productCode": "4904810223078",
@@ -16811,12 +16907,12 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810146520.jpg",
-   "status": "current",
    "detail": "白と黒に塗り分けた、警視庁のパトロールカーです。もとになったのはトヨタの高級セダン、クラウン。このトミカはライトが光って音も鳴るので、現場へ急ぐ場面を再現して遊べます。サスペンションも付いています。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "押し込むとエンジン音が鳴り、手で転がすと警光灯が光ってサイレン音やセリフが流れます。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810146537",
@@ -16828,12 +16924,12 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810146537.jpg",
-   "status": "current",
    "detail": "ポンプ消防車は、火事の現場でホースをつなぎ、水を勢いよく送り出す消防の主力です。消火栓や防火水そうの水をポンプで吸い上げて放水します。このトミカは光と音のしかけ付きで、出動のようすを再現できます。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "押し込むとエンジン音が鳴り、手で転がすと警光灯が光ってサイレン音やセリフが流れます。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810146551",
@@ -16845,12 +16941,12 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810146551.jpg",
-   "status": "current",
    "detail": "イタリアのランボルギーニが作るスーパーカー、ウラカンの高性能版です。車体を軽くし、走りながら空気の流れを切りかえるしくみを備えました。このトミカは「ブルー・ルマン」という青い車体色で、ライトが光り、音も鳴ります。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "押し込むとエンジン音が鳴り、手で転がすとヘッドライトが光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810146544",
@@ -16862,12 +16958,12 @@
    "firstSeen": "2001",
    "isCurrent": true,
    "imageURL": "images/4904810146544.jpg",
-   "status": "current",
    "detail": "ペルフォルマンテは、V10エンジンを積むウラカンをさらに速くした特別なモデルで、ドイツの難コース、ニュルブルクリンクで当時の市販車最速タイムを出したことで知られます。こちらは赤い「ロッソ・マルス」の車体色で、光と音のしかけ付きです。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "押し込むとエンジン音が鳴り、手で転がすとヘッドライトが光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810223894",
@@ -16892,11 +16988,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810089353.jpg",
    "detail": "白と青の大きなパトロールカーが、警察の基地「ポリスベース」に変形します。赤色灯が光る迫力のある姿で、基地にしたあとはトミカのパトロールカーを出動させて遊べます。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 2本（別売）",
    "powerNote": "電源を入れるとライトが光り、サウンドが鳴ります。変形はスイッチを押して行い、閉じるのは手です。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810189107",
@@ -16908,11 +17004,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810189107.jpg",
    "detail": "大きな消防車「ビッグファイヤー」と、指令基地の「コマンドステーション」が組になったあそび場です。変形させて消防の基地を作り、消防車や救急車のトミカを出動させて、消火や救助のごっこ遊びができます。",
-   "status": "current",
    "power": "motor",
    "battery": "コマンドステーション：単3形アルカリ乾電池 3本（別売）",
    "powerNote": "建物ユニットが電池で自動開閉し、セリフや音が鳴ってライトが光ります。ビッグファイヤー以外のトミカは手で発車します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810187974",
@@ -16937,11 +17033,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810186274.jpg",
    "detail": "リモコンで走らせることができる、大きなオレンジ色のキャリアカーです。荷台にトミカを何台も積み、リモコンの操作で発車させる仕掛けを楽しめます。運ぶ遊びと走らせる遊びを一度に味わえます。",
-   "status": "current",
    "power": "motor",
    "battery": "本体：単3形アルカリ乾電池 3本／コントローラー：単4形アルカリ乾電池 2本（どちらも別売）",
    "powerNote": "コントローラーで走らせます。スイッチを押すと上フロアが回転し、積んだトミカが一斉に発車します。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "8000000207686",
@@ -17020,10 +17116,10 @@
    "isCurrent": true,
    "imageURL": "images/4904810298564.jpg",
    "detail": "岩山を切り開く工事現場をイメージした、大型のあそび場です。岩に見立てたボールが坂をゴロゴロと転がり、クレーンやダンプカーのトミカと組み合わせて、はたらく車のごっこ遊びが楽しめます。",
-   "status": "current",
    "power": "none",
    "powerNote": "ダイヤルを回すと土砂玉が上がり、ハンドルを回すとクレーンのバケットが上下します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810257103",
@@ -17033,9 +17129,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810257103.jpg",
    "detail": "クレーンのある建設現場を再現したあそび場です。岩に見立てた玉を運んだり落としたりして、ダンプカーなど工事ではたらく車のトミカと一緒に遊べます。土の色をした山の形が、現場の雰囲気を出しています。",
-   "status": "current",
    "power": "none",
-   "powerSource": "retail"
+   "powerSource": "retail",
+   "status": "current"
   },
   {
    "productCode": "4904810079842",
@@ -17072,8 +17168,8 @@
    "firstSeen": "2008",
    "isCurrent": true,
    "imageURL": "images/4904810143475.jpg",
-   "status": "current",
-   "detail": "日産を代表するスーパースポーツ、GT-Rのトミカ50周年記念仕様で、日産がデザインを手がけました。左右のドアを開け閉めできる車体は、赤と黒の塗り分け。そこに白い文字でメーカー名とトミカのロゴが並びます。"
+   "detail": "日産を代表するスーパースポーツ、GT-Rのトミカ50周年記念仕様で、日産がデザインを手がけました。左右のドアを開け閉めできる車体は、赤と黒の塗り分け。そこに白い文字でメーカー名とトミカのロゴが並びます。",
+   "status": "current"
   },
   {
    "productCode": "4904810223160",
@@ -17145,8 +17241,8 @@
    "firstSeen": "2112",
    "isCurrent": true,
    "imageURL": "images/4904810189688.jpg",
-   "status": "current",
-   "detail": "新年を祝うトミカとして出た、全6種のうち1台が入っているくじ形式の商品です。2022年の干支の虎に、鷹、龍、狛犬、招き猫、亀を加えた縁起のよい動物たちを、つや消しの塗装と金色のかざりでスポーツカーなどに表しています。"
+   "detail": "新年を祝うトミカとして出た、全6種のうち1台が入っているくじ形式の商品です。2022年の干支の虎に、鷹、龍、狛犬、招き猫、亀を加えた縁起のよい動物たちを、つや消しの塗装と金色のかざりでスポーツカーなどに表しています。",
+   "status": "current"
   },
   {
    "productCode": "8000000207685",
@@ -17191,10 +17287,10 @@
    "actionOld": [
     "1rtg35eswehe2"
    ],
-   "status": "current",
    "detailOld": [
     "1gvrzqefiy3vn"
-   ]
+   ],
+   "status": "current"
   },
   {
    "productCode": "4904810097402",
@@ -17622,8 +17718,8 @@
    "firstSeen": "2206",
    "isCurrent": true,
    "imageURL": "images/4904810270737.jpg",
-   "status": "current",
-   "detail": "日本で初めて「スープラ」を名乗ったモデルで、1986年に登場しました。それまでのセリカXXの後を継ぎ、直列6気筒エンジンを積む上級スポーツカーとして人気を集めました。黒い車体で、ライトの出し入れと左右ドアの開閉ができます。"
+   "detail": "日本で初めて「スープラ」を名乗ったモデルで、1986年に登場しました。それまでのセリカXXの後を継ぎ、直列6気筒エンジンを積む上級スポーツカーとして人気を集めました。黒い車体で、ライトの出し入れと左右ドアの開閉ができます。",
+   "status": "current"
   },
   {
    "productCode": "4904810173045",
@@ -17648,9 +17744,9 @@
    "isCurrent": true,
    "imageURL": "images/4904810178903.jpg",
    "detail": "大きめの「はじめてトミカ」に合わせて作られた、駐車場のあそび場です。坂道を走らせる立体の形と、広げて遊ぶ形の2通りに組み替えられるのが、名前にある「2WAY」。対象は1.5歳からです。",
-   "status": "current",
    "power": "none",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135593",
@@ -17661,12 +17757,12 @@
    "firstSeen": "2009",
    "isCurrent": true,
    "imageURL": "images/4904810135593.jpg",
-   "status": "current",
    "detail": "青緑の車体に金色の角のような飾りをのせた、バッファローがモチーフのコアグランナーです。車高が高く、がっしりした形をしています。アニメではジョーが変身するグランナーJの車で、ガオグランナーバッファローと組んで戦います。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135609",
@@ -17677,12 +17773,12 @@
    "firstSeen": "2009",
    "isCurrent": true,
    "imageURL": "images/4904810135609.jpg",
-   "status": "current",
    "detail": "氷のかたまりのようにカットされた、透明な紫色の車体が特徴です。グランナーXがこのトミカでタイプチェンジすると、ロボは氷の力を使う「グリップブリザード」の姿になります。雷のドリフトサンダーと対になる、サーベルのもう1つの力です。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810161486",
@@ -17693,12 +17789,12 @@
    "firstSeen": "2009",
    "isCurrent": true,
    "imageURL": "images/4904810161486.jpg",
-   "status": "current",
    "detail": "実在の車、トヨタのスープラをもとにしたコアグランナーイーグルです。青い車体のボンネットに金色のもようが入り、フロントガラスに車名のロゴが緑に浮かびます。アニメではクウガの新しいタイプチェンジ用トミカとして登場しました。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810161493",
@@ -17709,12 +17805,12 @@
    "firstSeen": "2010",
    "isCurrent": true,
    "imageURL": "images/4904810161493.jpg",
-   "status": "current",
    "detail": "ホンダのスーパースポーツ、NSXの姿をしたコアグランナーサーベルです。銀色の車体に金色のラインを入れ、フロントガラスには車名の文字が緑に浮かびます。単体でもライトとサウンドで遊べる、トミカと同じ大きさのミニカーです。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810166429",
@@ -17725,12 +17821,12 @@
    "firstSeen": "2011",
    "isCurrent": true,
    "imageURL": "images/4904810166429.jpg",
-   "status": "current",
    "detail": "金色の車体の前後に、きばのようなギザギザの飾りが並ぶコアグランナーです。ティラノサウルスがモチーフのガオグランナーティラノに対応します。アニメでティラノと組むのは、スーパーレーサーのマッハ・ゴウが変身するグランナーGです。",
    "power": "sound",
    "battery": "LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "天井のボタンを押すと、セリフや走行音が鳴り、紋章が光ります。長押しで音声モードが切り替わります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810135616",
@@ -17741,12 +17837,12 @@
    "firstSeen": "2011",
    "isCurrent": true,
    "imageURL": "images/4904810135616.jpg",
-   "status": "current",
    "detail": "赤い炎もようのレオと、青い炎もようのイーグル。どちらも金色の車体をした、コアグランナー2台のセットです。アニメでレオチータが「レッドカスタム」、イーグルシャークが「ブルーカスタム」という強化された姿になるのに合わせた特別な色です。",
    "power": "sound",
    "battery": "1台につき LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "2台とも、天井のボタンを押すとセリフや走行音が鳴り、紋章が光ります。",
-   "powerSource": "official"
+   "powerSource": "official",
+   "status": "current"
   },
   {
    "productCode": "4904810154167",
@@ -17757,11 +17853,11 @@
    "firstSeen": "2009",
    "isCurrent": true,
    "imageURL": "images/4904810154167.jpg",
-   "status": "current",
    "detail": "バッファローとアリゲータ、2体のガオグランナーが合体した青緑のロボです。両肩に金色のドリルをかかげ、手にはおののような武器を持つ、力じまんの姿をしています。名前は2体の動物の名を合わせたもので、グランナーJが乗りこみます。",
    "power": "none",
    "powerNote": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135500",
@@ -17772,11 +17868,11 @@
    "firstSeen": "2011",
    "isCurrent": true,
    "imageURL": "images/4904810135500.jpg",
-   "status": "current",
    "detail": "ティラノサウルスとトリケラトプスをかたどった2体が合体する、金色のロボ「ティラノトプス」のセットです。赤と青の2機のプテラも加わり、すべてを合わせた「フルカスタム」の姿まで組み上げられます。",
    "power": "none",
    "powerNote": "別売のコアグランナートミカを組み込むと、音と光の遊びができます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135456",
@@ -17787,12 +17883,12 @@
    "firstSeen": "2101",
    "isCurrent": true,
    "imageURL": "images/4904810135456.jpg",
-   "status": "current",
    "detail": "レオチータが「ゴッドチェンジ」した究極の姿を再現したロボです。白と赤の体に金色のつばさを広げ、大きな剣を持っています。白い車体に金のホイールをはいたコアグランナーゴッドレオトミカが付属し、光と音のしかけもあります。",
    "power": "sound",
    "battery": "コアグランナーゴッドレオトミカ：LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "電池を使うのは付属のコアグランナーゴッドレオトミカです。ボタンを押すと音が鳴り、紋章が光ります。変形は手で行います。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810135463",
@@ -17803,12 +17899,24 @@
    "firstSeen": "2101",
    "isCurrent": true,
    "imageURL": "images/4904810135463.jpg",
-   "status": "current",
    "detail": "アニメの終盤、宇宙での戦いに合わせて登場した、イーグルシャークがゴッドチェンジした姿です。白い体に青と金をあしらい、背中に金色のつばさを広げます。専用のコアグランナーゴッドイーグルトミカが1台付属します。",
    "power": "sound",
    "battery": "コアグランナーゴッドイーグルトミカ：LR44 ボタン電池 2個（テスト用が付属）",
    "powerNote": "電池を使うのは付属のコアグランナーゴッドイーグルトミカです。ボタンを押すと音が鳴り、紋章が光ります。変形は手で行います。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
+  },
+  {
+   "productCode": "4904810050599",
+   "source": "official",
+   "name": "ＴＯＭＩＣＡ ＲＥＢＯＲＮ 三菱 コルト ギャランGTO",
+   "series": "タカラトミーモールオリジナル",
+   "action": "サスペンション、左右ドア開閉",
+   "releaseDate": "2027年2月",
+   "firstSeen": "2702",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810050599.jpg"
   },
   {
    "productCode": "4904810203827",
@@ -17820,11 +17928,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810203827.jpg",
    "detail": "トミカをライトで照らして飾るディスプレイ台です。後ろにスマートフォンを立てると、画面に映した景色が背景になり、情景写真のような眺めを作れます。こちらは白を基調にしたクールホワイトです。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 3本（別売）",
    "powerNote": "スイッチを入れるとLEDライトが電池で光ります。明るさは2段階から選べます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810178477",
@@ -17836,11 +17944,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810178477.jpg",
    "detail": "お気に入りのトミカを主役にできる、照明付きのステージです。スマートフォンの画面を背景として使う仕組みで、街や海辺など好きな景色の中に車を置けます。黒でまとめたソリッドブラックは、車の色を引き立てます。",
-   "status": "current",
    "power": "sound",
    "battery": "単4形アルカリ乾電池 3本（別売）",
    "powerNote": "スイッチを入れるとLEDライトが電池で光ります。明るさは2段階から選べます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810936824",
@@ -17852,11 +17960,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810936824.jpg",
    "detail": "イタリアのスーパーカーメーカー、ランボルギーニの紋章をあしらった、大人向けの飾るガレージです。シャッターが開き、明かりのともった室内にトミカを置くと、ショールームのような眺めになります。",
-   "status": "current",
    "power": "motor",
    "battery": "単3形アルカリ乾電池 3本（別売）",
    "powerNote": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとガレージ内のライトが点きます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810919070",
@@ -17868,11 +17976,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810919070.jpg",
    "detail": "黒い外装と石積み風の壁が落ち着いた雰囲気を出す、大人向けのガレージ型ディスプレイです。シャッターを開けると照明に照らされたトミカがあらわれ、自宅に愛車をしまう場面を小さく再現できます。",
-   "status": "current",
    "power": "motor",
    "battery": "単3形アルカリ乾電池 3本（別売）",
    "powerNote": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとガレージ内のライトが点きます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810088844",
@@ -17884,11 +17992,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810088844.jpg",
    "detail": "黒を基調にした外装の、ガレージの形をしたディスプレイです。こちらは「スタンダード」版で、棚や机の上に置いてトミカを飾れば、愛車の車庫をながめるような気分を楽しめます。",
-   "status": "current",
    "power": "motor",
    "battery": "単3形アルカリ乾電池 3本（別売）",
    "powerNote": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとライトが点灯します。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810098492",
@@ -17900,11 +18008,11 @@
    "isCurrent": true,
    "imageURL": "images/4904810098492.jpg",
    "detail": "シルバーホワイトの明るい外装をまとった、飾るためのガレージです。トミカを中に置くと、新しい車庫に愛車をおさめたような眺めになります。黒い仕様と並べて、色ちがいの雰囲気を楽しむこともできます。",
-   "status": "current",
    "power": "motor",
    "battery": "単3形アルカリ乾電池 3本（別売）",
    "powerNote": "操作パネルにタッチすると、シャッターが電池で開閉します。開ききるとガレージ内のライトが点きます。",
-   "powerSource": "manual"
+   "powerSource": "manual",
+   "status": "current"
   },
   {
    "productCode": "4904810064657",
