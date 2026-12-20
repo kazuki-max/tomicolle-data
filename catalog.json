@@ -1,7 +1,7 @@
 {
- "version": "20261219.a534e549",
- "generatedAt": "2026-12-19T21:48:41+00:00",
- "count": 1355,
+ "version": "20261220.5d3c5349",
+ "generatedAt": "2026-12-20T21:18:38+00:00",
+ "count": 1359,
  "items": [
   {
    "number": 1,
@@ -727,9 +727,9 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "upcoming",
    "replaces": "4904810228431",
-   "imageURL": "images/4904810092261.jpg"
+   "imageURL": "images/4904810092261.jpg",
+   "status": "upcoming"
   },
   {
    "productCode": "4904810175360",
@@ -2708,9 +2708,9 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "upcoming",
    "replaces": "4904810270089",
-   "imageURL": "images/4904810053033.jpg"
+   "imageURL": "images/4904810053033.jpg",
+   "status": "upcoming"
   },
   {
    "productCode": "4904810798651",
@@ -4715,8 +4715,8 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810065319.jpg"
+   "imageURL": "images/4904810065319.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810140573",
@@ -4948,8 +4948,8 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/8000000111111.jpg"
+   "imageURL": "images/8000000111111.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810298182",
@@ -4971,8 +4971,8 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810058618.jpg"
+   "imageURL": "images/4904810058618.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810223931",
@@ -11763,8 +11763,8 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810058984.jpg"
+   "imageURL": "images/4904810058984.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810904243",
@@ -13977,8 +13977,8 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810067771.jpg"
+   "imageURL": "images/4904810067771.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810993919",
@@ -15380,6 +15380,50 @@
    "imageURL": "images/4904810959168.jpg",
    "detail": "せりふにほとんど頼らず、動きと音楽で笑わせるアニメ「トムとジェリー」のラッピングバスです。車体の色は青。国や言葉がちがっても楽しめる作りが、世界中で愛されてきた理由のひとつです。",
    "status": "current"
+  },
+  {
+   "productCode": "4904810074151",
+   "source": "official",
+   "name": "ドリームトミカ SP ハイキュー!! 伊達工業高校 (青根 高伸）",
+   "series": "ドリームトミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810074151.jpg"
+  },
+  {
+   "productCode": "4904810077879",
+   "source": "official",
+   "name": "ドリームトミカ SP ハイキュー!! 烏野高校 (日向 翔陽）",
+   "series": "ドリームトミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810077879.jpg"
+  },
+  {
+   "productCode": "4904810074144",
+   "source": "official",
+   "name": "ドリームトミカ SP ハイキュー!! 白鳥沢学園高校 (牛島 若利）",
+   "series": "ドリームトミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810074144.jpg"
+  },
+  {
+   "productCode": "4904810074137",
+   "source": "official",
+   "name": "ドリームトミカ SP ハイキュー!! 青葉城西高校 (及川 徹）",
+   "series": "ドリームトミカ",
+   "releaseDate": "2027年3月",
+   "firstSeen": "2703",
+   "isCurrent": true,
+   "status": "current",
+   "imageURL": "images/4904810074137.jpg"
   },
   {
    "productCode": "4904810934547",
@@ -16820,8 +16864,8 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810078999.jpg"
+   "imageURL": "images/4904810078999.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810936503",
@@ -17915,8 +17959,8 @@
    "releaseDate": "2027年2月",
    "firstSeen": "2702",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810050599.jpg"
+   "imageURL": "images/4904810050599.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810203827",
