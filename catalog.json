@@ -1,6 +1,6 @@
 {
- "version": "20261226.5d3c5349",
- "generatedAt": "2026-12-26T22:34:09+00:00",
+ "version": "20261227.5d3c5349",
+ "generatedAt": "2026-12-27T22:00:01+00:00",
  "count": 1359,
  "items": [
   {
@@ -15389,8 +15389,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810074151.jpg"
+   "imageURL": "images/4904810074151.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810077879",
@@ -15400,8 +15400,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810077879.jpg"
+   "imageURL": "images/4904810077879.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810074144",
@@ -15411,8 +15411,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810074144.jpg"
+   "imageURL": "images/4904810074144.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810074137",
@@ -15422,8 +15422,8 @@
    "releaseDate": "2027年3月",
    "firstSeen": "2703",
    "isCurrent": true,
-   "status": "current",
-   "imageURL": "images/4904810074137.jpg"
+   "imageURL": "images/4904810074137.jpg",
+   "status": "current"
   },
   {
    "productCode": "4904810934547",
